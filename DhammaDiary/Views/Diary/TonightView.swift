@@ -419,13 +419,25 @@ struct PassageView: View {
                             .frame(maxWidth: .infinity)
                             .accessibilityLabel("Passage continues later in the sutta")
                     }
-                    ForEach(Array(block.enumerated()), id: \.offset) { _, segment in
-                        Text(segment)
+                    ForEach(Array(block.enumerated()), id: \.offset) { segmentIndex, segment in
+                        let isHighlight = highlightSpot == SegmentSpot(block: index, segment: segmentIndex)
+                        Text(isHighlight ? highlighted(segment) : AttributedString(segment))
+                            .foregroundStyle(Self.restOfPassage)
                             .fixedSize(horizontal: false, vertical: true)
+                            .overlay(alignment: .leading) {
+                                if isHighlight {
+                                    // A robe-brown bar in the margin, so the line is found at a glance.
+                                    Capsule()
+                                        .fill(accent)
+                                        .frame(width: 3)
+                                        .offset(x: -11)
+                                        .accessibilityHidden(true)
+                                }
+                            }
                     }
                 }
             }
-            .font(.system(.body, design: .serif).italic())
+            .font(Self.passageFont)
             .lineSpacing(3)
             .textSelection(.enabled)
 
@@ -436,6 +448,38 @@ struct PassageView: View {
                     .foregroundStyle(accent)
             }
         }
+    }
+
+    // MARK: - The highlight (spec 8.9, 8.10)
+
+    private static let passageFont = Font.system(.body, design: .serif).italic()
+    /// The passage around the highlight, a little dimmer so the line stands out.
+    private static let restOfPassage = Color.primary.opacity(0.72)
+
+    private struct SegmentSpot: Equatable {
+        let block: Int
+        let segment: Int
+    }
+
+    /// The first segment holding the highlight (it's copied verbatim from one).
+    private var highlightSpot: SegmentSpot? {
+        guard !passage.highlight.isEmpty else { return nil }
+        for (b, block) in passage.blocks.enumerated() {
+            if let s = block.firstIndex(where: { $0.contains(passage.highlight) }) {
+                return SegmentSpot(block: b, segment: s)
+            }
+        }
+        return nil
+    }
+
+    /// The segment with just the highlight's words full white and bold.
+    private func highlighted(_ segment: String) -> AttributedString {
+        var text = AttributedString(segment)
+        if let range = text.range(of: passage.highlight) {
+            text[range].foregroundColor = .primary
+            text[range].font = Self.passageFont.bold()
+        }
+        return text
     }
 }
 
