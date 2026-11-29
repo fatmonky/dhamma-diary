@@ -40,6 +40,10 @@
   #list .filters { padding: 10px; display: flex; flex-wrap: wrap; gap: 5px; border-bottom: 1px solid var(--line); }
   #list .filters button { font-size: 12px; padding: 3px 8px; }
   #list .filters input { margin-top: 4px; }
+  #list form.add { display: flex; gap: 5px; width: 100%; margin-top: 4px; }
+  #list form.add input { margin-top: 0; flex: 1; }
+  #list form.add .note { flex-basis: 100%; font-size: 12px; }
+  #list form.add { flex-wrap: wrap; }
   #list ol { list-style: none; margin: 0; padding: 4px; overflow: auto; flex: 1; }
   #list li button { width: 100%; text-align: left; border: 0; background: none; border-radius: 6px; padding: 6px 8px; display: grid; grid-template-columns: 12px 1fr auto; gap: 8px; align-items: baseline; }
   #list li button:hover { background: var(--card); }
@@ -138,6 +142,7 @@ let filter = "all";
 let query = "";
 let mode = "ranges";   // or "excerpt"
 let pending = null;    // segment index of a half-made range
+let addMsg = null;     // { text, warn } after "Add sutta"
 
 const $ = (sel, el = document) => el.querySelector(sel);
 const h = (tag, attrs = {}, ...kids) => {
@@ -275,10 +280,14 @@ function renderList() {
     oninput: e => { query = e.target.value; const pos = e.target.selectionStart; render(); const i = $("#list input"); i.focus(); i.setSelectionRange(pos, pos); } });
   const items = visibleKeys().map(k => { const c = cOf(k); return h("li", {}, h("button", { "aria-current": k === current, onclick: () => open(k) },
     h("span", { class: "dot " + statusOf(k) }),
-    h("span", {}, label(k), S.suttas[k] && S.suttas[k].shipped ? h("span", { class: "badge" }, "in app") : null, h("span", { class: "title" }, c.title)),
+    h("span", {}, label(k), S.suttas[k] && S.suttas[k].shipped ? h("span", { class: "badge" }, "in app") : c.added ? h("span", { class: "badge", title: "Added with “Add sutta”" }, "added") : null, h("span", { class: "title" }, c.title)),
     h("span", { class: "meta", title: "notes mentioning it · words in the sutta" }, `${c.mentions.length}✎ ${c.words}w`))); });
   return h("nav", { id: "list" },
-    h("div", { class: "filters" }, f("all", "All"), f("todo", "To look at"), f("include", "In the set"), f("maybe", "Maybe"), f("skip", "Skipped"), search),
+    h("div", { class: "filters" }, f("all", "All"), f("todo", "To look at"), f("include", "In the set"), f("maybe", "Maybe"), f("skip", "Skipped"), search,
+      h("form", { class: "add", onsubmit: e => { e.preventDefault(); addSutta(e.target.elements.ref.value); } },
+        h("input", { type: "text", name: "ref", placeholder: "Add sutta: MN 21, SN 56.11, Snp 1.8", title: "Any sutta with a Sujato translation" }),
+        h("button", { type: "submit" }, "Add"),
+        addMsg ? h("div", { class: addMsg.warn ? "warn" : "note" }, addMsg.text) : null)),
     items.length ? h("ol", {}, items) : h("div", { class: "empty-state" }, "Nothing here."));
 }
 
@@ -383,7 +392,7 @@ function renderPanel() {
       field("note", h("textarea", { rows: 2, placeholder: "Anything to remember (not shipped)" }))),
     h("section", {}, h("h3", {}, `In your vault (${c.mentions.length} notes)`),
       c.mentions.length ? c.mentions.map(m => h("div", { class: "mention" }, h("b", {}, m.note), m.lines.map(l => h("p", {}, l))))
-        : h("div", { class: "note" }, "Not mentioned in the vault.")));
+        : h("div", { class: "note" }, c.added ? "Not mentioned in the vault: added with “Add sutta”." : "Not mentioned in the vault.")));
 }
 
 function refreshPreview() {
@@ -439,7 +448,30 @@ function renderSequence() {
     S.order.length ? list : h("div", { class: "empty-state" }, "Nothing in the set yet."));
 }
 
-function open(key) { current = key; pending = null; location.hash = key; render(); $("#text") && ($("#text").scrollTop = 0); refreshPreview(); }
+async function addSutta(ref) {
+  if (!ref.trim()) return;
+  let body;
+  try {
+    const res = await fetch("/api/add", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ref }) });
+    body = await res.json();
+    if (!res.ok) throw new Error(body.error || res.statusText);
+  } catch (e) {
+    addMsg = { text: e.message.startsWith("Failed to fetch") ? "Couldn't reach server.py. Is it running?" : e.message, warn: true };
+    render(); const i = $("#list form.add input"); if (i) { i.value = ref; i.focus(); }
+    return;
+  }
+  const c = body.sutta;
+  if (!byUid[c.uid]) { C.suttas.push(c); byUid[c.uid] = c; }
+  sel(c.uid); save(); // a selections entry keeps it in the list when build_candidates.py runs again
+  addMsg = { text: body.existing ? `${c.ref} was already in the list.` : `Added ${c.ref} · ${c.title}.`, warn: false };
+  filter = "all"; query = "";
+  open(c.uid);
+}
+
+function open(key) {
+  current = key; pending = null; location.hash = key; render(); $("#text") && ($("#text").scrollTop = 0); refreshPreview();
+  const item = $('#list li button[aria-current="true"]'); if (item) item.scrollIntoView({ block: "nearest" });
+}
 
 // ---------- events ----------
 $("#tab-suttas").onclick = () => { view = "suttas"; render(); refreshPreview(); };

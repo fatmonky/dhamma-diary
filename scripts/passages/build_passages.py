@@ -5,8 +5,10 @@ Usage (from the repo root):
     python3 -I scripts/passages/build_passages.py <bilara-data checkout>
 
 The checkout must be bilara-data's `published` branch; a sparse checkout of
-`translation/en/sujato/sutta` is enough:
+`translation/en/sujato/sutta` is enough. Keep it at scripts/passages/bilara-data
+(git-ignored), where the review page's "Add sutta" looks for it:
 
+    cd scripts/passages
     git clone --depth 1 --branch published --filter=blob:none --sparse \
         https://github.com/suttacentral/bilara-data.git
     git -C bilara-data sparse-checkout set translation/en/sujato/sutta
