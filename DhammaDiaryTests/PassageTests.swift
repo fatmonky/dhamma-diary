@@ -14,7 +14,7 @@ final class PassageSetTests: XCTestCase {
         XCTAssertEqual(set.source.branch, "published")
         XCTAssertEqual(set.source.translator, "sujato")
         XCTAssertFalse(set.source.commit.isEmpty)
-        XCTAssertEqual(set.passages.count, 86)
+        XCTAssertEqual(set.passages.count, 156)
     }
 
     func testIDsAreUnique() {

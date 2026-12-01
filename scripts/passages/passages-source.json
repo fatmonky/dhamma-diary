@@ -332,7 +332,7 @@
         "end": "5.2"
       },
       "highlight": "Choices produce conditioned phenomena; that’s why they’re called ‘choices’.",
-      "question": "What did you keep choosing to dwell on today? How did that shape what you felt and saw?"
+      "question": "What did you keep choosing to dwell on today?"
     },
     {
       "id": "mn128-corruptions",
@@ -349,7 +349,7 @@
         "end": "12.4"
       },
       "highlight": "I consistently treat these venerables with kindness by way of body, speech, and mind",
-      "question": "Who did you spend the day alongside? Where could you have set aside your own ideas and gone along with theirs?"
+      "question": "Who do you treat with kindness by body, speech and mind, both in public and in private? Do you set aside your own ideas and go along with theirs?"
     },
     {
       "id": "mn41-people-sala",
@@ -366,7 +366,7 @@
         "end": "14.3"
       },
       "highlight": "May these sentient beings live free of enmity and ill will, untroubled and happy!",
-      "question": "Did you want something of someone else's today, or wish anyone ill? What kind intentions did you have?"
+      "question": "What kind intentions did you have today? Did you want something of someone else's today, or wish anyone ill?"
     },
     {
       "id": "sn45.8-analysis",
@@ -417,7 +417,7 @@
         "end": "14.3"
       },
       "highlight": "suffering, its origin, its cessation, and the practice that leads to its cessation.",
-      "question": "Where did you meet suffering today? Could you see where it came from, and what would bring it to an end?"
+      "question": "Where did you meet suffering today? What did you want that led to the suffering, and how can you let go of that wanting?"
     },
     {
       "id": "sn45.2-half-spiritual-life",
@@ -434,7 +434,7 @@
         "end": "2.3"
       },
       "highlight": "Good friends, companions, and associates are the whole of the spiritual life.",
-      "question": "Who were your good friends today? How did their company, or its absence, shape your practice?"
+      "question": "Who are your good friends today in your life? How did their company, or its absence, shape your practice?"
     },
     {
       "id": "an10.76-three-things",
@@ -476,7 +476,7 @@
         "end": "3.6"
       },
       "highlight": "to contentment, not lack of contentment;",
-      "question": "What did you do today that led to contentment, fewer desires or seclusion? What led the other way?"
+      "question": "What did you do today that led to contentment, fewer desires or seclusion?"
     },
     {
       "id": "dn16-great-discourse-buddha",
@@ -561,7 +561,7 @@
         "end": "1.4"
       },
       "highlight": "skillful qualities arise.",
-      "question": "Which of the four efforts did you make today: preventing, giving up, arousing or keeping? Which did you neglect?"
+      "question": "Which of the four efforts did you make today: preventing unskillful qualities, giving up arisen unskillful qualities, arousing skillful qualities or keeping arisen skillful qualities?"
     },
     {
       "id": "dhp100-115-8-thousands",
@@ -595,7 +595,7 @@
         "end": "dhp55:4"
       },
       "highlight": "the fragrance of virtue is supreme.",
-      "question": "Whose virtue did you notice today, your own or someone else's? How did it reach you?"
+      "question": "Whose virtue did you notice today, your own or someone else's? How did your mind react to it?"
     },
     {
       "id": "dn29-impressive-discourse",
@@ -604,15 +604,19 @@
       "ranges": [
         {
           "start": "24.5",
-          "end": "24.9"
+          "end": "24.8"
         },
         {
-          "start": "24.11",
-          "end": "24.11"
+          "start": "24.10",
+          "end": "24.10"
         },
         {
-          "start": "24.13",
-          "end": "24.13"
+          "start": "24.12",
+          "end": "24.12"
+        },
+        {
+          "start": "24.14",
+          "end": "24.14"
         },
         {
           "start": "24.16",
@@ -624,7 +628,7 @@
         "end": "24.19"
       },
       "highlight": "The ascetics who follow the Sakyan live indulging in pleasure in these four ways",
-      "question": "What pleasure did you indulge in today? Did it lead towards peace, or away from it?"
+      "question": "What pleasure did you indulge in today: did it lead towards peace, or away from it?"
     },
     {
       "id": "mn48-mendicants-kosambi",
@@ -752,19 +756,19 @@
       "ranges": [
         {
           "start": "1.4",
-          "end": "2.4"
+          "end": "1.7"
         },
         {
-          "start": "4.1",
-          "end": "4.4"
+          "start": "13.1",
+          "end": "13.4"
         }
       ],
       "excerpt": {
-        "start": "2.1",
-        "end": "2.2"
+        "start": "13.1",
+        "end": "13.4"
       },
-      "highlight": "when it has arisen, makes it increase and grow",
-      "question": "Which hindrance did you feed today by going back to it again and again? What was the thing you kept returning to?"
+      "highlight": "feature of ugliness",
+      "question": "What did you find attractive today, and how often did your mind go back to it? Was there another way of seeing it that cooled the wanting?"
     },
     {
       "id": "sn46.6-kundaliya",
@@ -819,7 +823,7 @@
         "end": "10.1"
       },
       "highlight": "what sort of person am I becoming?",
-      "question": "As today passed, what sort of person were you becoming? What would you like tomorrow to add?"
+      "question": "As you reflect on these statements, what sort of person are you becoming over time?"
     },
     {
       "id": "an5.43-likable",
@@ -848,7 +852,7 @@
         "end": "3.2"
       },
       "highlight": "these five things are not got by supplication or wishing for them",
-      "question": "What did you wish or hope for today without doing anything towards it? What would practising the way to it look like?"
+      "question": "What did you wish or hope for today without doing anything towards it? What would practising the way to what you wished for look like?"
     },
     {
       "id": "an8.40-results-misconduct",
@@ -1018,7 +1022,7 @@
         "end": "11.2"
       },
       "highlight": "Whatever a mendicant frequently thinks about and considers becomes their heart’s inclination",
-      "question": "What did you think about most today? Which way is it inclining your heart?"
+      "question": "What did you think about most today? Which way is it inclining your heart: towards letting go, kindness and gentleness, or towards sensuality, ill will and cruelty?"
     },
     {
       "id": "an4.14-restraint-2",
@@ -1052,7 +1056,7 @@
         "end": "3.9"
       },
       "highlight": "rely on seclusion, fading away, and cessation, and ripen as letting go",
-      "question": "Which awakening factor did you develop today: mindfulness, investigation, energy, rapture, tranquility, immersion or equanimity? Which was missing?"
+      "question": "Which awakening factor did you develop today: mindfulness, investigation, energy, rapture, tranquility, immersion or equanimity?"
     },
     {
       "id": "sn46.55-sangarava-2",
@@ -1069,7 +1073,7 @@
         "end": "6.3"
       },
       "highlight": "ill will",
-      "question": "When was your mind boiling with ill will today? What couldn't you see clearly while it was?"
+      "question": "Was your mind boiling with ill will today? What couldn't you see clearly while it was?"
     },
     {
       "id": "sn46.55-sangarava-3",
@@ -1154,7 +1158,7 @@
         "end": "6.12"
       },
       "highlight": "Sense restraint.",
-      "question": "Where did mindfulness guard your senses today? What good conduct came from that?"
+      "question": "Where did mindfulness guard your senses today? What good conduct came from that restraint?"
     },
     {
       "id": "an5.162-getting-rid-resentment-3",
@@ -1205,7 +1209,7 @@
         "end": "4.8"
       },
       "highlight": "eight things lead to the cutting off of business in the Noble One’s training",
-      "question": "Which of these did you rely on today: not harming, not stealing, truthful speech, not backbiting, not greed, not blaming, not anger, not arrogance? Which did you slip on?"
+      "question": "Which of these did you rely on today: not harming, not stealing, truthful speech, not backbiting, not greed, not blaming, not anger, not arrogance?"
     },
     {
       "id": "mn54-potaliya-householder-4",
@@ -1273,7 +1277,7 @@
         "end": "4.2"
       },
       "highlight": "the disliked is suffering; separation from the liked is suffering; not getting what you wish for",
-      "question": "Where did you meet the disliked today, lose the liked, or not get what you wished for? How did you hold that suffering?"
+      "question": "Where did you meet the disliked today, lose the liked, or not get what you wished for?"
     },
     {
       "id": "sn56.11-rolling-forth-wheel-3",
@@ -1290,7 +1294,7 @@
         "end": "4.5"
       },
       "highlight": "craving for sensual pleasures, craving for continued existence, and craving for nonexistence",
-      "question": "What did you crave today: a pleasure, to become something, or for something to stop? Where did the craving alight?"
+      "question": "What did you crave today: a pleasure, to become something, or for something to stop?"
     },
     {
       "id": "sn56.11-rolling-forth-wheel-5",
@@ -1324,7 +1328,7 @@
         "end": "3.6"
       },
       "highlight": "Knowing this, pursue inner pleasure.",
-      "question": "Did you flatter, rebuke, talk behind someone's back or speak in a hurry today? What would speaking without strife have sounded like?"
+      "question": "What sensual pleasure or self-mortification did you avoid? And what inner pleasure did you pursue instead?"
     },
     {
       "id": "sn22.59-characteristic-not-self-2",
@@ -1341,7 +1345,7 @@
         "end": "6.18"
       },
       "highlight": "This is not mine, I am not this, this is not my self",
-      "question": "What did you take personally today, as mine, as me, as my self? How does it look if you see it as not mine?"
+      "question": "What did you take personally today, as mine, as me, as my self? How does it feel if you see it as not mine?"
     },
     {
       "id": "mn128-corruptions-2",
@@ -1375,7 +1379,7 @@
         "end": "16.1"
       },
       "highlight": "work out the basis of that",
-      "question": "What disturbed your calm today? Can you work out its basis, so it doesn't arise again?"
+      "question": "What brings light and energy to your mind when you meditate? And what diminishes that light and energy of your mind?"
     },
     {
       "id": "mn41-people-sala-2",
@@ -1443,7 +1447,7 @@
         "end": "3.2"
       },
       "highlight": "Knowing about suffering, the origin of suffering, the cessation of suffering",
-      "question": "What did you understand today about your own suffering that you hadn't seen before? How did it change what you did?"
+      "question": "What did you understand today about your own suffering that you hadn't seen before? What did you want, that led to that suffering?"
     },
     {
       "id": "sn45.8-analysis-4",
@@ -1460,7 +1464,7 @@
         "end": "8.3"
       },
       "highlight": "skillful qualities arise",
-      "question": "What skillful quality did you try to bring about today? What effort did you put into keeping it going?"
+      "question": "What skillful quality did you try to bring about today? How did that feel in your mind?"
     },
     {
       "id": "mn9-right-view-2",
@@ -1528,7 +1532,1265 @@
         "end": "58.4"
       },
       "highlight": "Consciousness originates from choices. Consciousness ceases when choices cease.",
-      "question": "What choices did you make today that shaped what you noticed? What did you miss because of them?"
+      "question": "What choices did you make today that shaped what you noticed?"
+    },
+    {
+      "id": "sn46.55-sangarava-5",
+      "ref": "SN 46.55",
+      "uid": "sn46.55",
+      "ranges": [
+        {
+          "start": "12.1",
+          "end": "12.3"
+        }
+      ],
+      "excerpt": {
+        "start": "12.1",
+        "end": "12.2"
+      },
+      "highlight": "doubt",
+      "question": "When were you unsure or in two minds today? What couldn't you see clearly while the doubt lasted?"
+    },
+    {
+      "id": "mn78-uggahamana-samanamandikaputta",
+      "ref": "MN 78",
+      "uid": "mn78",
+      "ranges": [
+        {
+          "start": "10.1",
+          "end": "10.13"
+        }
+      ],
+      "excerpt": {
+        "start": "10.8",
+        "end": "10.9"
+      },
+      "highlight": "unskillful behaviors stem from a mind that has greed, hate, and delusion",
+      "question": "Think of something unskilful you did or said today. What was going on in your mind just before it: greed, hate or confusion?"
+    },
+    {
+      "id": "an10.76-three-things-2",
+      "ref": "AN 10.76",
+      "uid": "an10.76",
+      "ranges": [
+        {
+          "start": "21.1",
+          "end": "21.10"
+        }
+      ],
+      "excerpt": {
+        "start": "21.5",
+        "end": "21.6"
+      },
+      "highlight": "not wanting to hear the teaching of the noble ones, and a fault-finding mind.",
+      "question": "Pick one quality from this chain that you kept up today. What did it make easier to let go of?"
+    },
+    {
+      "id": "an6.63-penetrative",
+      "ref": "AN 6.63",
+      "uid": "an6.63",
+      "ranges": [
+        {
+          "start": "9.1",
+          "end": "13.4"
+        }
+      ],
+      "excerpt": {
+        "start": "13.1",
+        "end": "13.2"
+      },
+      "highlight": "When contact ceases, sensual pleasures cease",
+      "question": "Which sight, sound, smell, taste or touch did you want more of today? What was the contact that started the wanting?"
+    },
+    {
+      "id": "dn16-great-discourse-buddha-2",
+      "ref": "DN 16",
+      "uid": "dn16",
+      "ranges": [
+        {
+          "start": "6.1.2",
+          "end": "6.1.5"
+        }
+      ],
+      "excerpt": {
+        "start": "6.1.2",
+        "end": "6.1.5"
+      },
+      "highlight": "The teaching and training that I have taught and pointed out for you shall be your Teacher after my passing",
+      "question": "If the teaching was your teacher today, what would it have told you?"
+    },
+    {
+      "id": "mn10-mindfulness-meditation-2",
+      "ref": "MN 10",
+      "uid": "mn10",
+      "ranges": [
+        {
+          "start": "2.1",
+          "end": "3.5"
+        }
+      ],
+      "excerpt": {
+        "start": "2.1",
+        "end": "2.1"
+      },
+      "highlight": "the four kinds of mindfulness meditation are the path to convergence",
+      "question": "What did you notice most today: your body, your feelings, your state of mind, or the teaching at work in your experience?"
+    },
+    {
+      "id": "mn10-mindfulness-meditation-3",
+      "ref": "MN 10",
+      "uid": "mn10",
+      "ranges": [
+        {
+          "start": "10.1",
+          "end": "10.3"
+        }
+      ],
+      "excerpt": {
+        "start": "10.2",
+        "end": "10.2"
+      },
+      "highlight": "full of many kinds of filth",
+      "question": "What part of your body did you take care of, or worry about, today? How does it look when you see it simply as one part among the others?"
+    },
+    {
+      "id": "mn10-mindfulness-meditation-4",
+      "ref": "MN 10",
+      "uid": "mn10",
+      "ranges": [
+        {
+          "start": "14.1",
+          "end": "14.3"
+        }
+      ],
+      "excerpt": {
+        "start": "14.1",
+        "end": "14.3"
+      },
+      "highlight": "This body is also of that same nature, that same kind, and cannot go beyond that",
+      "question": "Where did you meet ageing, illness or death today, in yourself or someone else? What changes when you remember your own body is of that same nature?"
+    },
+    {
+      "id": "mn10-mindfulness-meditation-5",
+      "ref": "MN 10",
+      "uid": "mn10",
+      "ranges": [
+        {
+          "start": "42.1",
+          "end": "42.9"
+        }
+      ],
+      "excerpt": {
+        "start": "42.1",
+        "end": "42.1"
+      },
+      "highlight": "how the awakening factor of mindfulness that has not arisen comes to arise",
+      "question": "Which awakening factor was in you today: mindfulness, investigation, energy, rapture, tranquillity, immersion or equanimity? What might help strengthen the arisen awakening factors?"
+    },
+    {
+      "id": "mn135-shorter-analysis-deeds-2",
+      "ref": "MN 135",
+      "uid": "mn135",
+      "ranges": [
+        {
+          "start": "9.1",
+          "end": "10.4"
+        }
+      ],
+      "excerpt": {
+        "start": "9.1",
+        "end": "9.4"
+      },
+      "highlight": "ugly",
+      "question": "When were you criticised today, even lightly? Did you lose your temper, or could you let it pass?"
+    },
+    {
+      "id": "mn5-unblemished-2",
+      "ref": "MN 5",
+      "uid": "mn5",
+      "ranges": [
+        {
+          "start": "1.6",
+          "end": "2.10"
+        }
+      ],
+      "excerpt": {
+        "start": "2.7",
+        "end": "2.10"
+      },
+      "highlight": "does understand is better",
+      "question": "What blemish did you notice in yourself today? Is there one you might be missing?"
+    },
+    {
+      "id": "mn75-magandiya-2",
+      "ref": "MN 75",
+      "uid": "mn75",
+      "ranges": [
+        {
+          "start": "10.5",
+          "end": "10.14"
+        }
+      ],
+      "excerpt": {
+        "start": "10.10",
+        "end": "10.14"
+      },
+      "highlight": "Enjoying that satisfaction, I don’t envy what is inferior, nor do I hope to enjoy it.",
+      "question": "Was there a moment today when you were content without any sensual pleasure? How did it compare with the pleasures you went after?"
+    },
+    {
+      "id": "mn82-ratthapala-2",
+      "ref": "MN 82",
+      "uid": "mn82",
+      "ranges": [
+        {
+          "start": "38.8",
+          "end": "38.14"
+        }
+      ],
+      "excerpt": {
+        "start": "38.12",
+        "end": "38.14"
+      },
+      "highlight": "The world is unstable and swept away.",
+      "question": "Where did you notice today that you aren't what you once were? How did you meet that change?"
+    },
+    {
+      "id": "mn82-ratthapala-3",
+      "ref": "MN 82",
+      "uid": "mn82",
+      "ranges": [
+        {
+          "start": "39.10",
+          "end": "39.18"
+        }
+      ],
+      "excerpt": {
+        "start": "39.12",
+        "end": "39.18"
+      },
+      "highlight": "The world has no shelter and no savior",
+      "question": "What pain did you have to feel on your own today, that no one else could share? How did you bear it?"
+    },
+    {
+      "id": "mn82-ratthapala-4",
+      "ref": "MN 82",
+      "uid": "mn82",
+      "ranges": [
+        {
+          "start": "40.5",
+          "end": "40.12"
+        }
+      ],
+      "excerpt": {
+        "start": "40.8",
+        "end": "40.12"
+      },
+      "highlight": "The world has no owner—you must leave it all behind and pass on.",
+      "question": "What are you holding on to that you'll have to leave behind one day? Which of today's deeds will go with you?"
+    },
+    {
+      "id": "mn82-ratthapala-5",
+      "ref": "MN 82",
+      "uid": "mn82",
+      "ranges": [
+        {
+          "start": "41.19",
+          "end": "41.35"
+        }
+      ],
+      "excerpt": {
+        "start": "41.20",
+        "end": "41.35"
+      },
+      "highlight": "The world is wanting, insatiable, the slave of craving",
+      "question": "Where did you want more today, even when you had enough? What would enough have felt like?"
+    },
+    {
+      "id": "sn22.95-lump-foam-2",
+      "ref": "SN 22.95",
+      "uid": "sn22.95",
+      "ranges": [
+        {
+          "start": "2.1",
+          "end": "2.2"
+        }
+      ],
+      "excerpt": {
+        "start": "2.1",
+        "end": "2.1"
+      },
+      "highlight": "For what essence could there be in a lump of foam",
+      "question": "What about your body or appearance felt important today? Looked at closely, how much substance did it have?"
+    },
+    {
+      "id": "sn22.95-lump-foam-3",
+      "ref": "SN 22.95",
+      "uid": "sn22.95",
+      "ranges": [
+        {
+          "start": "4.1",
+          "end": "4.2"
+        }
+      ],
+      "excerpt": {
+        "start": "4.2",
+        "end": "4.2"
+      },
+      "highlight": "For what substance could there be in perception",
+      "question": "When did you see something one way today and find it wasn't so, like a mirage? What did you learn from it?"
+    },
+    {
+      "id": "sn22.95-lump-foam-5",
+      "ref": "SN 22.95",
+      "uid": "sn22.95",
+      "ranges": [
+        {
+          "start": "6.1",
+          "end": "6.2"
+        }
+      ],
+      "excerpt": {
+        "start": "6.2",
+        "end": "6.2"
+      },
+      "highlight": "For what essence could there be in consciousness",
+      "question": "When were you taken in by how things appeared today? Looking back, what was the trick?"
+    },
+    {
+      "id": "sn22.95-lump-foam-4",
+      "ref": "SN 22.95",
+      "uid": "sn22.95",
+      "ranges": [
+        {
+          "start": "5.1",
+          "end": "5.2"
+        }
+      ],
+      "excerpt": {
+        "start": "5.2",
+        "end": "5.2"
+      },
+      "highlight": "For what essence could there be in a banana trunk?",
+      "question": "Which plan or decision felt solid today? Unrolled layer by layer, what was at its heart?"
+    },
+    {
+      "id": "mn81-ghatikara",
+      "ref": "MN 81",
+      "uid": "mn81",
+      "ranges": [
+        {
+          "start": "18.11",
+          "end": "18.14"
+        }
+      ],
+      "excerpt": {
+        "start": "18.13",
+        "end": "18.14"
+      },
+      "highlight": "He takes what has crumbled off by a riverbank or been dug up by mice, and brings it back in a carrier.",
+      "question": "Where did you live simply today, making do with what was at hand? Where did you take more than you needed?"
+    },
+    {
+      "id": "sn35.146-cessation-deeds-2",
+      "ref": "SN 35.146",
+      "uid": "sn35.146",
+      "ranges": [
+        {
+          "start": "1.3",
+          "end": "1.6"
+        }
+      ],
+      "excerpt": {
+        "start": "1.3",
+        "end": "1.6"
+      },
+      "highlight": "It should be seen as produced by choices and intentions, as something to be felt",
+      "question": "Which feeling today came from old habits rather than from anything you chose in the moment? Could you feel it without adding new deeds?"
+    },
+    {
+      "id": "sn35.146-cessation-deeds-3",
+      "ref": "SN 35.146",
+      "uid": "sn35.146",
+      "ranges": [
+        {
+          "start": "1.18",
+          "end": "1.20"
+        }
+      ],
+      "excerpt": {
+        "start": "1.19",
+        "end": "1.20"
+      },
+      "highlight": "Practice absorption, mendicants! Don’t be negligent! Don’t regret it later! This is my instruction to you",
+      "question": "Did you find time to sit quietly and meditate today? If yes, how did it feel? If not, what took its place?"
+    },
+    {
+      "id": "sn46.51-nourishing-2",
+      "ref": "SN 46.51",
+      "uid": "sn46.51",
+      "ranges": [
+        {
+          "start": "2.1",
+          "end": "2.4"
+        },
+        {
+          "start": "14.1",
+          "end": "14.4"
+        }
+      ],
+      "excerpt": {
+        "start": "14.1",
+        "end": "14.4"
+      },
+      "highlight": "heart’s release by love.",
+      "question": "When did ill will grow today because you kept turning something over? What happened when you brought love to mind instead?"
+    },
+    {
+      "id": "sn46.51-nourishing-3",
+      "ref": "SN 46.51",
+      "uid": "sn46.51",
+      "ranges": [
+        {
+          "start": "3.1",
+          "end": "3.4"
+        },
+        {
+          "start": "8.1",
+          "end": "8.4"
+        },
+        {
+          "start": "15.1",
+          "end": "15.4"
+        }
+      ],
+      "excerpt": {
+        "start": "15.1",
+        "end": "15.4"
+      },
+      "highlight": "There are the elements of initiative, persistence, and exertion",
+      "question": "When did you feel dull or sleepy today? What helped you make a start, or keep going?"
+    },
+    {
+      "id": "sn46.51-nourishing-4",
+      "ref": "SN 46.51",
+      "uid": "sn46.51",
+      "ranges": [
+        {
+          "start": "4.1",
+          "end": "4.4"
+        },
+        {
+          "start": "16.1",
+          "end": "16.4"
+        }
+      ],
+      "excerpt": {
+        "start": "16.1",
+        "end": "16.4"
+      },
+      "highlight": "settled mind",
+      "question": "When was your mind unsettled today? What helped it settle, even a little?"
+    },
+    {
+      "id": "sn46.51-nourishing-5",
+      "ref": "SN 46.51",
+      "uid": "sn46.51",
+      "ranges": [
+        {
+          "start": "5.1",
+          "end": "5.4"
+        },
+        {
+          "start": "7.1",
+          "end": "7.2"
+        },
+        {
+          "start": "17.1",
+          "end": "17.4"
+        }
+      ],
+      "excerpt": {
+        "start": "17.2",
+        "end": "17.4"
+      },
+      "highlight": "skillful and unskillful, blameworthy and blameless, inferior and superior",
+      "question": "What were you unsure about today? Could you tell what was skilful and unskilful in it?"
+    },
+    {
+      "id": "mn2-all-defilements-2",
+      "ref": "MN 2",
+      "uid": "mn2",
+      "ranges": [
+        {
+          "start": "5.1",
+          "end": "5.1"
+        },
+        {
+          "start": "9.2",
+          "end": "10.7"
+        }
+      ],
+      "excerpt": {
+        "start": "10.1",
+        "end": "10.4"
+      },
+      "highlight": "when the mind is applied to them, give rise to unarisen defilements and make arisen defilements grow",
+      "question": "What did you give your attention to today that fed desire or confusion? What did you give it to that eased them?"
+    },
+    {
+      "id": "mn2-all-defilements-3",
+      "ref": "MN 2",
+      "uid": "mn2",
+      "ranges": [
+        {
+          "start": "12.1",
+          "end": "12.8"
+        }
+      ],
+      "excerpt": {
+        "start": "12.1",
+        "end": "12.3"
+      },
+      "highlight": "distressing and feverish defilements that might arise in someone who lives without restraint",
+      "question": "Which of your senses did you guard well today? Which ran off and brought trouble with it?"
+    },
+    {
+      "id": "mn2-all-defilements-4",
+      "ref": "MN 2",
+      "uid": "mn2",
+      "ranges": [
+        {
+          "start": "13.1",
+          "end": "16.2"
+        }
+      ],
+      "excerpt": {
+        "start": "14.2",
+        "end": "14.2"
+      },
+      "highlight": "only to sustain this body, to avoid harm, and to support spiritual practice",
+      "question": "Think of what you ate, wore or used today. Was it for need, or for fun, show or comfort?"
+    },
+    {
+      "id": "mn2-all-defilements-5",
+      "ref": "MN 2",
+      "uid": "mn2",
+      "ranges": [
+        {
+          "start": "18.1",
+          "end": "18.3"
+        }
+      ],
+      "excerpt": {
+        "start": "18.2",
+        "end": "18.2"
+      },
+      "highlight": "endure the touch of flies, mosquitoes, wind, sun, and reptiles. They endure rude and unwelcome criticism",
+      "question": "What did you have to put up with today: cold, heat, hunger, pain or a rude word? What helped you endure it?"
+    },
+    {
+      "id": "mn2-all-defilements-6",
+      "ref": "MN 2",
+      "uid": "mn2",
+      "ranges": [
+        {
+          "start": "19.1",
+          "end": "19.4"
+        }
+      ],
+      "excerpt": {
+        "start": "19.3",
+        "end": "19.3"
+      },
+      "highlight": "whatever sensible spiritual companions would believe to be a bad setting",
+      "question": "Which place, company or situation would have been wise to avoid today? Did you avoid it?"
+    },
+    {
+      "id": "mn2-all-defilements-7",
+      "ref": "MN 2",
+      "uid": "mn2",
+      "ranges": [
+        {
+          "start": "21.1",
+          "end": "21.9"
+        }
+      ],
+      "excerpt": {
+        "start": "21.1",
+        "end": "21.8"
+      },
+      "highlight": "develops the awakening factors",
+      "question": "Which good quality did you develop today, even a little: mindfulness, energy, calm, joy or equanimity? What did it keep away?"
+    },
+    {
+      "id": "mn3-heirs-teaching",
+      "ref": "MN 3",
+      "uid": "mn3",
+      "ranges": [
+        {
+          "start": "3.26",
+          "end": "5.1"
+        }
+      ],
+      "excerpt": {
+        "start": "3.26",
+        "end": "3.26"
+      },
+      "highlight": "how do they train in seclusion",
+      "question": "How did you become an heir to the Dhamma by practicing seclusion today?"
+    },
+    {
+      "id": "mn66-simile-quail",
+      "ref": "MN 66",
+      "uid": "mn66",
+      "ranges": [
+        {
+          "start": "20.1",
+          "end": "21.1"
+        }
+      ],
+      "excerpt": {
+        "start": "21.1",
+        "end": "21.1"
+      },
+      "highlight": "Such pleasure should be cultivated and developed, and should not be feared, I say",
+      "question": "Did you feel any pleasure today that came from peace and quiet rather than the senses? Were you wary of it, or could you let yourself enjoy it?"
+    },
+    {
+      "id": "mn66-simile-quail-2",
+      "ref": "MN 66",
+      "uid": "mn66",
+      "ranges": [
+        {
+          "start": "16.5",
+          "end": "16.13"
+        }
+      ],
+      "excerpt": {
+        "start": "16.5",
+        "end": "16.7"
+      },
+      "highlight": "memories and thoughts connected with attachments beset them every so often, due to the loss of mindfulness",
+      "question": "Which thought of something you're attached to came back today? How quickly did you notice it and let it go?"
+    },
+    {
+      "id": "sn15.3-tears",
+      "ref": "SN 15.3",
+      "uid": "sn15.3",
+      "ranges": [
+        {
+          "start": "1.3",
+          "end": "2.12"
+        }
+      ],
+      "excerpt": {
+        "start": "1.4",
+        "end": "1.4"
+      },
+      "highlight": "tears you’ve shed while roaming and transmigrating is indeed more than the water in the four oceans",
+      "question": "What sadness came up today from being apart from someone you love, or stuck with what you don't? How did you hold it?"
+    },
+    {
+      "id": "sn3.1-young",
+      "ref": "SN 3.1",
+      "uid": "sn3.1",
+      "ranges": [
+        {
+          "start": "3.1",
+          "end": "3.7"
+        },
+        {
+          "start": "5.1",
+          "end": "6.3"
+        },
+        {
+          "start": "8.1",
+          "end": "8.4"
+        },
+        {
+          "start": "9.1",
+          "end": "9.4"
+        },
+        {
+          "start": "12.1",
+          "end": "12.4"
+        }
+      ],
+      "excerpt": {
+        "start": "3.3",
+        "end": "3.7"
+      },
+      "highlight": "should not be looked down upon or disparaged because they are young",
+      "question": "Did you look down on someone or something today because it seemed young or small? What might you have missed?"
+    },
+    {
+      "id": "sn3.19-childless-1st",
+      "ref": "SN 3.19",
+      "uid": "sn3.19",
+      "ranges": [
+        {
+          "start": "5.1",
+          "end": "6.6"
+        }
+      ],
+      "excerpt": {
+        "start": "5.2",
+        "end": "5.3"
+      },
+      "highlight": "they make themselves happy and pleased.",
+      "question": "How did you use what you have today, for yourself and for others? Was anything left unused that could have made someone happy?"
+    },
+    {
+      "id": "sn35.241-simile-tree-trunk",
+      "ref": "SN 35.241",
+      "uid": "sn35.241",
+      "ranges": [
+        {
+          "start": "1.4",
+          "end": "2.5"
+        }
+      ],
+      "excerpt": {
+        "start": "2.3",
+        "end": "2.5"
+      },
+      "highlight": "right view slants, slopes, and inclines toward extinguishment",
+      "question": "What pulled you off course today, like a log stranded on a bank or caught in a whirlpool? What kept you moving with the current?"
+    },
+    {
+      "id": "sn48.10-analysis-2nd",
+      "ref": "SN 48.10",
+      "uid": "sn48.10",
+      "ranges": [
+        {
+          "start": "2.1",
+          "end": "2.7"
+        }
+      ],
+      "excerpt": {
+        "start": "2.1",
+        "end": "2.2"
+      },
+      "highlight": "strong, staunchly vigorous, not slacking off when it comes to developing skillful qualities.",
+      "question": "Where did you put real effort into developing skillful qualities, and reducing unskillful qualities?"
+    },
+    {
+      "id": "sn56.29-should-be-completely",
+      "ref": "SN 56.29",
+      "uid": "sn56.29",
+      "ranges": [
+        {
+          "start": "1.3",
+          "end": "3.1"
+        }
+      ],
+      "excerpt": {
+        "start": "2.2",
+        "end": "2.2"
+      },
+      "highlight": "completely understood, one to be given up, one to be realized, and one to be developed",
+      "question": "What suffering did you meet today, and did you try to fully understand it? What craving behind that suffering could you give up?"
+    },
+    {
+      "id": "an10.60-girimananda",
+      "ref": "AN 10.60",
+      "uid": "an10.60",
+      "ranges": [
+        {
+          "start": "1.3",
+          "end": "3.2"
+        }
+      ],
+      "excerpt": {
+        "start": "3.2",
+        "end": "3.2"
+      },
+      "highlight": "hese ten perceptions, it’s possible that after hearing them his illness will die down on the spot",
+      "question": "Which of these ten perceptions came to you naturally today? Which might help you most with what you're carrying now?"
+    },
+    {
+      "id": "an10.72-thorns",
+      "ref": "AN 10.72",
+      "uid": "an10.72",
+      "ranges": [
+        {
+          "start": "5.1",
+          "end": "7.2"
+        }
+      ],
+      "excerpt": {
+        "start": "5.1",
+        "end": "5.1"
+      },
+      "highlight": "sound is a thorn to absorption",
+      "question": "What was a thorn to your peace today: company, noise, screens, or something else? How did you deal with it?"
+    },
+    {
+      "id": "an2.118-129-chapter-hopes-that",
+      "ref": "An 2.119",
+      "uid": "an2.118-129",
+      "ranges": [
+        {
+          "start": "an2.119:1.1",
+          "end": "an2.119:1.3"
+        }
+      ],
+      "excerpt": {
+        "start": "an2.119:1.3",
+        "end": "an2.119:1.3"
+      },
+      "highlight": "takes the initiative, and one who is grateful and thankful",
+      "question": "Who did something for you today without being asked? Did you let them know you were grateful?"
+    },
+    {
+      "id": "an3.101-panner",
+      "ref": "AN 3.101",
+      "uid": "an3.101",
+      "ranges": [
+        {
+          "start": "1.8",
+          "end": "2.1"
+        },
+        {
+          "start": "2.3",
+          "end": "2.5"
+        }
+      ],
+      "excerpt": {
+        "start": "2.4",
+        "end": "2.5"
+      },
+      "highlight": "only thoughts about the teaching are left.",
+      "question": "What coarse fault did you notice in yourself today, in deed or word? Once it calmed, what finer thoughts were left: of family, home or status?"
+    },
+    {
+      "id": "an3.36-messengers-gods",
+      "ref": "AN 3.36",
+      "uid": "an3.36",
+      "ranges": [
+        {
+          "start": "3.1",
+          "end": "4.5"
+        }
+      ],
+      "excerpt": {
+        "start": "3.2",
+        "end": "3.3"
+      },
+      "highlight": "liable to grow old. I’m not exempt from old age. I’d better do good by way of body, speech, and mind",
+      "question": "Did you see someone old or frail today? Did it remind you to do good while you can?"
+    },
+    {
+      "id": "an3.39-delicate-lifestyle",
+      "ref": "AN 3.39",
+      "uid": "an3.39",
+      "ranges": [
+        {
+          "start": "6.1",
+          "end": "6.7"
+        }
+      ],
+      "excerpt": {
+        "start": "6.1",
+        "end": "6.4"
+      },
+      "highlight": "The vanity of youth, of health, and of life",
+      "question": "Where did you take your youth, health or life for granted today? Did it lead you to anything careless?"
+    },
+    {
+      "id": "an3.39-delicate-lifestyle-2",
+      "ref": "AN 3.39",
+      "uid": "an3.39",
+      "ranges": [
+        {
+          "start": "1.2",
+          "end": "2.3"
+        }
+      ],
+      "excerpt": {
+        "start": "2.3",
+        "end": "2.3"
+      },
+      "highlight": "in my father’s home they are given fine rice with meat",
+      "question": "What comforts did you enjoy today that others go without? Did you notice them?"
+    },
+    {
+      "id": "an3.55-quenched",
+      "ref": "AN 3.55",
+      "uid": "an3.55",
+      "ranges": [
+        {
+          "start": "1.2",
+          "end": "2.3"
+        }
+      ],
+      "excerpt": {
+        "start": "2.2",
+        "end": "2.3"
+      },
+      "highlight": "they don’t intend to hurt themselves, hurt others, and hurt both.",
+      "question": "When did greed lead you towards something that could hurt you or someone else today? What was it like when the greed let go?"
+    },
+    {
+      "id": "an3.57-vacchagotta",
+      "ref": "AN 3.57",
+      "uid": "an3.57",
+      "ranges": [
+        {
+          "start": "2.8",
+          "end": "3.4"
+        }
+      ],
+      "excerpt": {
+        "start": "3.1",
+        "end": "3.4"
+      },
+      "highlight": "Anyone who prevents another from giving makes an obstacle and a roadblock for these three individuals.",
+      "question": "Did you encourage or hold back anyone's generosity today, your own included? What small gift did you give?"
+    },
+    {
+      "id": "an4.29-footprints-dhamma",
+      "ref": "AN 4.29",
+      "uid": "an4.29",
+      "ranges": [
+        {
+          "start": "1.3",
+          "end": "4.2"
+        }
+      ],
+      "excerpt": {
+        "start": "1.3",
+        "end": "4.2"
+      },
+      "highlight": "Contentment, good will, right mindfulness, and right immersion",
+      "question": "Which footprint of the Dhamma did you follow today: contentment, good will, mindfulness or immersion? Which was hardest to find?"
+    },
+    {
+      "id": "an4.62-debtlessness",
+      "ref": "AN 4.62",
+      "uid": "an4.62",
+      "ranges": [
+        {
+          "start": "2.1",
+          "end": "2.3"
+        }
+      ],
+      "excerpt": {
+        "start": "2.1",
+        "end": "2.3"
+      },
+      "highlight": "happiness of ownership, using wealth, debtlessness, and blamelessness",
+      "question": "Which lay happiness did you feel today: of owning, of using wealth well, of owing nothing, or of being blameless? Which do you value most?"
+    },
+    {
+      "id": "an5.161-getting-rid-resentment",
+      "ref": "AN 5.161",
+      "uid": "an5.161",
+      "ranges": [
+        {
+          "start": "1.11",
+          "end": "1.14"
+        }
+      ],
+      "excerpt": {
+        "start": "1.11",
+        "end": "1.14"
+      },
+      "highlight": "They shall be the heir of whatever deeds they do, whether good or bad",
+      "question": "Who did you feel resentment towards today? What changes when you remember that they own the kamma of their actions, not you?"
+    },
+    {
+      "id": "an5.42-true-person",
+      "ref": "AN 5.42",
+      "uid": "an5.42",
+      "ranges": [
+        {
+          "start": "1.1",
+          "end": "2.1"
+        }
+      ],
+      "excerpt": {
+        "start": "1.1",
+        "end": "1.5"
+      },
+      "highlight": "great rain cloud, which nourishes all the crops for the benefit, welfare, and happiness of the people",
+      "question": "Whose welfare of the people around you did you serve today, like a rain cloud nourishing crops? Who could you nourish tomorrow?"
+    },
+    {
+      "id": "an7.7-ugga",
+      "ref": "AN 7.7",
+      "uid": "an7.7",
+      "ranges": [
+        {
+          "start": "2.9",
+          "end": "2.10"
+        }
+      ],
+      "excerpt": {
+        "start": "2.9",
+        "end": "2.10"
+      },
+      "highlight": "wealth of faith, ethics, conscience, prudence, learning, generosity, and wisdom",
+      "question": "Which of the seven kinds of wealth did you add to today: faith, ethics, conscience, prudence, learning, generosity or wisdom? Which did you neglect?"
+    },
+    {
+      "id": "an8.6-worldly-conditions-2nd",
+      "ref": "AN 8.6",
+      "uid": "an8.6",
+      "ranges": [
+        {
+          "start": "1.3",
+          "end": "1.4"
+        },
+        {
+          "start": "3.4",
+          "end": "3.4"
+        },
+        {
+          "start": "3.15",
+          "end": "4.1"
+        },
+        {
+          "start": "5.1",
+          "end": "5.4"
+        },
+        {
+          "start": "6.1",
+          "end": "6.6"
+        }
+      ],
+      "excerpt": {
+        "start": "1.3",
+        "end": "1.4"
+      },
+      "highlight": "Gain and loss, fame and disgrace, blame and praise, pleasure and pain",
+      "question": "Which worldly condition came your way today: gain or loss, fame or disgrace, blame or praise, pleasure or pain? Did it take over your mind, or could you see it passing?"
+    },
+    {
+      "id": "an8.81-mindfulness-situational-awareness",
+      "ref": "AN 8.81",
+      "uid": "an8.81",
+      "ranges": [
+        {
+          "start": "2.1",
+          "end": "2.7"
+        }
+      ],
+      "excerpt": {
+        "start": "2.3",
+        "end": "2.4"
+      },
+      "highlight": "one who has fulfilled ethical conduct has fulfilled a vital condition for right immersion",
+      "question": "Where did mindfulness help you act well today? Where did a lapse in mindfulness lead to something you regret?"
+    },
+    {
+      "id": "an9.5-powers",
+      "ref": "AN 9.5",
+      "uid": "an9.5",
+      "ranges": [
+        {
+          "start": "4.1",
+          "end": "4.5"
+        }
+      ],
+      "excerpt": {
+        "start": "4.1",
+        "end": "4.5"
+      },
+      "highlight": "Giving, kindly words, taking care, and equality",
+      "question": "How did you include others today: by giving, kind words, taking care, or treating them as equals? Who did you leave out?"
+    },
+    {
+      "id": "dhp197-208-15-happiness",
+      "ref": "Dhp 203–204",
+      "uid": "dhp197-208",
+      "ranges": [
+        {
+          "start": "dhp203:1",
+          "end": "dhp204:4"
+        }
+      ],
+      "excerpt": {
+        "start": "dhp203:1",
+        "end": "dhp204:4"
+      },
+      "highlight": "contentment, the ultimate wealth",
+      "question": "When did you feel content today? What did contentment give you that more things couldn't?"
+    },
+    {
+      "id": "dhp33-43-3-mind",
+      "ref": "Dhp 42–43",
+      "uid": "dhp33-43",
+      "ranges": [
+        {
+          "start": "dhp42:1",
+          "end": "dhp43:4"
+        }
+      ],
+      "excerpt": {
+        "start": "dhp42:1",
+        "end": "dhp43:4"
+      },
+      "highlight": "do you more good",
+      "question": "Where did your mind take you today, towards harm or towards good? What helped you direct it well?"
+    },
+    {
+      "id": "mn118-mindfulness-breathing",
+      "ref": "MN 118",
+      "uid": "mn118",
+      "ranges": [
+        {
+          "start": "16.1",
+          "end": "18.4"
+        }
+      ],
+      "excerpt": {
+        "start": "16.1",
+        "end": "17.2"
+      },
+      "highlight": "Just mindful, they breathe in. Mindful, they breathe out.",
+      "question": "Did you notice your breath today? Was it heavy or light, and what was going on at the time?"
+    },
+    {
+      "id": "mn119-mindfulness-body",
+      "ref": "MN 119",
+      "uid": "mn119",
+      "ranges": [
+        {
+          "start": "5.1",
+          "end": "5.5"
+        }
+      ],
+      "excerpt": {
+        "start": "5.1",
+        "end": "5.2"
+      },
+      "highlight": "Whatever posture their body is in, they know it.",
+      "question": "Were you aware of your body today as you walked, stood, sat or lay down? What happened to your thoughts when you were?"
+    },
+    {
+      "id": "mn61-advice-rahula-ambalatthika-2",
+      "ref": "MN 61",
+      "uid": "mn61",
+      "ranges": [
+        {
+          "start": "8.2",
+          "end": "9.9"
+        }
+      ],
+      "excerpt": {
+        "start": "8.2",
+        "end": "8.4"
+      },
+      "highlight": "deeds of body, speech, and mind should be done only after repeated checking",
+      "question": "Before you acted today, did you check whether it might hurt you or someone else? When would checking first have helped?"
+    },
+    {
+      "id": "sn35.95-malunkyaputta",
+      "ref": "SN 35.95",
+      "uid": "sn35.95",
+      "ranges": [
+        {
+          "start": "10.1",
+          "end": "10.8"
+        },
+        {
+          "start": "24.1",
+          "end": "25.6"
+        }
+      ],
+      "excerpt": {
+        "start": "10.1",
+        "end": "10.1"
+      },
+      "highlight": "in the seen will be merely the seen",
+      "question": "When did you see or hear something today and add a story to it? What would it have been like to let the seen be merely the seen?"
+    },
+    {
+      "id": "sn22.101-adze",
+      "ref": "SN 22.101",
+      "uid": "sn22.101",
+      "ranges": [
+        {
+          "start": "6.1",
+          "end": "6.6"
+        }
+      ],
+      "excerpt": {
+        "start": "6.1",
+        "end": "6.4"
+      },
+      "highlight": "They just know what has been worn away",
+      "question": "Is there a habit of mind that has worn away in you over time, without your noticing day by day? What sign of it did you see today?"
+    },
+    {
+      "id": "mn129-foolish-astute",
+      "ref": "MN 129",
+      "uid": "mn129",
+      "ranges": [
+        {
+          "start": "24.1",
+          "end": "24.11"
+        }
+      ],
+      "excerpt": {
+        "start": "24.3",
+        "end": "24.7"
+      },
+      "highlight": "Because in that place there’s no principled or moral conduct, and no doing what is good and skillful.",
+      "question": "Did you remember today how rare this human life is? What good did you do with it?"
+    },
+    {
+      "id": "mn131-one-fine-night",
+      "ref": "MN 131",
+      "uid": "mn131",
+      "ranges": [
+        {
+          "start": "10.1",
+          "end": "10.10"
+        }
+      ],
+      "excerpt": {
+        "start": "10.1",
+        "end": "10.10"
+      },
+      "highlight": "Today’s the day to keenly work",
+      "question": "Where did your mind go today, back to the past or ahead to the future? What did you see clearly in the present?"
+    },
+    {
+      "id": "mn13-longer-discourse-mass",
+      "ref": "MN 13",
+      "uid": "mn13",
+      "ranges": [
+        {
+          "start": "6.1",
+          "end": "6.4"
+        }
+      ],
+      "excerpt": {
+        "start": "6.2",
+        "end": "6.4"
+      },
+      "highlight": "what’s the gratification, the drawback, and the escape when it comes to sensual pleasures?",
+      "question": "Think of a pleasure you enjoyed today. What was its gratification, what was its drawback, and what would be the escape?"
+    },
+    {
+      "id": "mn125-level-tamed",
+      "ref": "MN 125",
+      "uid": "mn125",
+      "ranges": [
+        {
+          "start": "9.1",
+          "end": "9.12"
+        }
+      ],
+      "excerpt": {
+        "start": "9.9",
+        "end": "9.12"
+      },
+      "highlight": "take their friend by the arm, and make them climb to the peak",
+      "question": "Is your view obstructed by the mass of delusion, fueled by sensual pleasures rather than renunciation?"
     }
   ]
 }

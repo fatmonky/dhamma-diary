@@ -588,7 +588,7 @@
         "Choices produce conditioned phenomena; that’s why they’re called ‘choices’."
       ],
       "highlight": "Choices produce conditioned phenomena; that’s why they’re called ‘choices’.",
-      "question": "What did you keep choosing to dwell on today? How did that shape what you felt and saw?",
+      "question": "What did you keep choosing to dwell on today?",
       "url": "https://suttacentral.net/sn22.79/en/sujato"
     },
     {
@@ -622,7 +622,7 @@
         "I consistently treat these venerables with kindness by way of body, speech, and mind, both in public and in private."
       ],
       "highlight": "I consistently treat these venerables with kindness by way of body, speech, and mind",
-      "question": "Who did you spend the day alongside? Where could you have set aside your own ideas and gone along with theirs?",
+      "question": "Who do you treat with kindness by body, speech and mind, both in public and in private? Do you set aside your own ideas and go along with theirs?",
       "url": "https://suttacentral.net/mn128/en/sujato"
     },
     {
@@ -650,7 +650,7 @@
         "They have a kind heart and loving intentions: ‘May these sentient beings live free of enmity and ill will, untroubled and happy!’"
       ],
       "highlight": "May these sentient beings live free of enmity and ill will, untroubled and happy!",
-      "question": "Did you want something of someone else's today, or wish anyone ill? What kind intentions did you have?",
+      "question": "What kind intentions did you have today? Did you want something of someone else's today, or wish anyone ill?",
       "url": "https://suttacentral.net/mn41/en/sujato"
     },
     {
@@ -744,7 +744,7 @@
         "When they’ve done this, they’re defined as a noble disciple who … has come to the true teaching."
       ],
       "highlight": "suffering, its origin, its cessation, and the practice that leads to its cessation.",
-      "question": "Where did you meet suffering today? Could you see where it came from, and what would bring it to an end?",
+      "question": "Where did you meet suffering today? What did you want that led to the suffering, and how can you let go of that wanting?",
       "url": "https://suttacentral.net/mn9/en/sujato"
     },
     {
@@ -772,7 +772,7 @@
         "A mendicant with good friends, companions, and associates can expect to develop and cultivate the noble eightfold path."
       ],
       "highlight": "Good friends, companions, and associates are the whole of the spiritual life.",
-      "question": "Who were your good friends today? How did their company, or its absence, shape your practice?",
+      "question": "Who are your good friends today in your life? How did their company, or its absence, shape your practice?",
       "url": "https://suttacentral.net/sn45.2/en/sujato"
     },
     {
@@ -850,7 +850,7 @@
         "to contentment, not lack of contentment;"
       ],
       "highlight": "to contentment, not lack of contentment;",
-      "question": "What did you do today that led to contentment, fewer desires or seclusion? What led the other way?",
+      "question": "What did you do today that led to contentment, fewer desires or seclusion?",
       "url": "https://suttacentral.net/an8.53/en/sujato"
     },
     {
@@ -1012,7 +1012,7 @@
         "They generate enthusiasm, try, make an effort, exert the mind, and strive so that bad, unskillful qualities that have arisen are given up."
       ],
       "highlight": "skillful qualities arise.",
-      "question": "Which of the four efforts did you make today: preventing, giving up, arousing or keeping? Which did you neglect?",
+      "question": "Which of the four efforts did you make today: preventing unskillful qualities, giving up arisen unskillful qualities, arousing skillful qualities or keeping arisen skillful qualities?",
       "url": "https://suttacentral.net/an4.13/en/sujato"
     },
     {
@@ -1070,7 +1070,7 @@
         "the fragrance of virtue is supreme."
       ],
       "highlight": "the fragrance of virtue is supreme.",
-      "question": "Whose virtue did you notice today, your own or someone else's? How did it reach you?",
+      "question": "Whose virtue did you notice today, your own or someone else's? How did your mind react to it?",
       "url": "https://suttacentral.net/dhp44-59/en/sujato"
     },
     {
@@ -1081,15 +1081,19 @@
       "ranges": [
         {
           "start": "24.5",
-          "end": "24.9"
+          "end": "24.8"
         },
         {
-          "start": "24.11",
-          "end": "24.11"
+          "start": "24.10",
+          "end": "24.10"
         },
         {
-          "start": "24.13",
-          "end": "24.13"
+          "start": "24.12",
+          "end": "24.12"
+        },
+        {
+          "start": "24.14",
+          "end": "24.14"
         },
         {
           "start": "24.16",
@@ -1101,14 +1105,16 @@
           "Cunda, these four kinds of indulgence in pleasure lead solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment.",
           "What four?",
           "It’s when a mendicant, quite secluded from sensual pleasures, secluded from unskillful qualities, enters and remains in the first absorption, which has the rapture and bliss born of seclusion, while placing the mind and keeping it connected.",
-          "This is the first kind of indulgence in pleasure.",
-          "Furthermore, as the placing of the mind and keeping it connected are stilled, a mendicant enters and remains in the second absorption, which has the rapture and bliss born of immersion, with internal clarity and mind at one, without placing the mind and keeping it connected."
+          "This is the first kind of indulgence in pleasure."
         ],
         [
-          "Furthermore, with the fading away of rapture, a mendicant enters and remains in the third absorption. They meditate with equanimity, mindful and aware, experiencing for themselves the bliss of which the noble ones declare, ‘Equanimous and mindful, one meditates in bliss.’"
+          "This is the second kind of indulgence in pleasure."
         ],
         [
-          "Furthermore, with the giving up of pleasure and pain and the disappearance of former happiness and sadness, a mendicant enters and remains in the fourth absorption. It is without pleasure or pain, with pure equanimity and mindfulness."
+          "This is the third kind of indulgence in pleasure."
+        ],
+        [
+          "This is the fourth kind of indulgence in pleasure."
         ],
         [
           "It’s possible that wanderers of other religions might say,",
@@ -1124,7 +1130,7 @@
         "It’s right to say that about you; it doesn’t misrepresent you with an untruth."
       ],
       "highlight": "The ascetics who follow the Sakyan live indulging in pleasure in these four ways",
-      "question": "What pleasure did you indulge in today? Did it lead towards peace, or away from it?",
+      "question": "What pleasure did you indulge in today: did it lead towards peace, or away from it?",
       "url": "https://suttacentral.net/dn29/en/sujato"
     },
     {
@@ -1358,11 +1364,11 @@
       "ranges": [
         {
           "start": "1.4",
-          "end": "2.4"
+          "end": "1.7"
         },
         {
-          "start": "4.1",
-          "end": "4.4"
+          "start": "13.1",
+          "end": "13.4"
         }
       ],
       "blocks": [
@@ -1370,25 +1376,23 @@
           "And what fuels the arising of sensual desire, or, when it has arisen, makes it increase and grow?",
           "There is the feature of beauty.",
           "Frequent irrational application of mind to that",
-          "fuels the arising of sensual desire, or, when it has arisen, makes it increase and grow.",
-          "And what fuels the arising of ill will, or, when it has arisen, makes it increase and grow?",
-          "There is the feature of aversion.",
-          "Frequent irrational application of mind to that",
-          "fuels the arising of ill will, or, when it has arisen, makes it increase and grow."
+          "fuels the arising of sensual desire, or, when it has arisen, makes it increase and grow."
         ],
         [
-          "And what fuels the arising of restlessness and remorse, or, when they have arisen, makes them increase and grow?",
-          "There is the unsettled mind.",
-          "Frequent irrational application of mind to that",
-          "fuels the arising of restlessness and remorse, or, when they have arisen, makes them increase and grow."
+          "And what starves the arising of sensual desire, or, when it has arisen, starves its increase and growth?",
+          "There is the feature of ugliness.",
+          "Frequent rational application of mind to that",
+          "starves the arising of sensual desire, or, when it has arisen, starves its increase and growth."
         ]
       ],
       "excerpt": [
-        "And what fuels the arising of ill will, or, when it has arisen, makes it increase and grow?",
-        "There is the feature of aversion."
+        "And what starves the arising of sensual desire, or, when it has arisen, starves its increase and growth?",
+        "There is the feature of ugliness.",
+        "Frequent rational application of mind to that",
+        "starves the arising of sensual desire, or, when it has arisen, starves its increase and growth."
       ],
-      "highlight": "when it has arisen, makes it increase and grow",
-      "question": "Which hindrance did you feed today by going back to it again and again? What was the thing you kept returning to?",
+      "highlight": "feature of ugliness",
+      "question": "What did you find attractive today, and how often did your mind go back to it? Was there another way of seeing it that cooled the wanting?",
       "url": "https://suttacentral.net/sn46.51/en/sujato"
     },
     {
@@ -1504,7 +1508,7 @@
         "‘As the days and nights pass by, what sort of person am I becoming?’"
       ],
       "highlight": "what sort of person am I becoming?",
-      "question": "As today passed, what sort of person were you becoming? What would you like tomorrow to add?",
+      "question": "As you reflect on these statements, what sort of person are you becoming over time?",
       "url": "https://suttacentral.net/an10.48/en/sujato"
     },
     {
@@ -1568,7 +1572,7 @@
         "If they were, who would lack them?"
       ],
       "highlight": "these five things are not got by supplication or wishing for them",
-      "question": "What did you wish or hope for today without doing anything towards it? What would practising the way to it look like?",
+      "question": "What did you wish or hope for today without doing anything towards it? What would practising the way to what you wished for look like?",
       "url": "https://suttacentral.net/an5.43/en/sujato"
     },
     {
@@ -1887,7 +1891,7 @@
         "If they often think about and consider thoughts of renunciation, they’ve given up sensual thought to cultivate the thought of renunciation. Their mind inclines to thoughts of renunciation."
       ],
       "highlight": "Whatever a mendicant frequently thinks about and considers becomes their heart’s inclination",
-      "question": "What did you think about most today? Which way is it inclining your heart?",
+      "question": "What did you think about most today? Which way is it inclining your heart: towards letting go, kindness and gentleness, or towards sensuality, ill will and cruelty?",
       "url": "https://suttacentral.net/mn19/en/sujato"
     },
     {
@@ -1957,7 +1961,7 @@
         "This is called the effort to develop."
       ],
       "highlight": "rely on seclusion, fading away, and cessation, and ripen as letting go",
-      "question": "Which awakening factor did you develop today: mindfulness, investigation, energy, rapture, tranquility, immersion or equanimity? Which was missing?",
+      "question": "Which awakening factor did you develop today: mindfulness, investigation, energy, rapture, tranquility, immersion or equanimity?",
       "url": "https://suttacentral.net/an4.14/en/sujato"
     },
     {
@@ -1984,7 +1988,7 @@
         "In the same way, when your heart is overcome and mired in ill will … Even hymns that are long-rehearsed don’t spring to mind, let alone those that are not rehearsed."
       ],
       "highlight": "ill will",
-      "question": "When was your mind boiling with ill will today? What couldn't you see clearly while it was?",
+      "question": "Was your mind boiling with ill will today? What couldn't you see clearly while it was?",
       "url": "https://suttacentral.net/sn46.55/en/sujato"
     },
     {
@@ -2138,7 +2142,7 @@
         "You should say: ‘Sense restraint.’"
       ],
       "highlight": "Sense restraint.",
-      "question": "Where did mindfulness guard your senses today? What good conduct came from that?",
+      "question": "Where did mindfulness guard your senses today? What good conduct came from that restraint?",
       "url": "https://suttacentral.net/an10.61/en/sujato"
     },
     {
@@ -2234,7 +2238,7 @@
         "Greed and lust should be given up, relying on not being greedy and lustful."
       ],
       "highlight": "eight things lead to the cutting off of business in the Noble One’s training",
-      "question": "Which of these did you rely on today: not harming, not stealing, truthful speech, not backbiting, not greed, not blaming, not anger, not arrogance? Which did you slip on?",
+      "question": "Which of these did you rely on today: not harming, not stealing, truthful speech, not backbiting, not greed, not blaming, not anger, not arrogance?",
       "url": "https://suttacentral.net/mn54/en/sujato"
     },
     {
@@ -2349,7 +2353,7 @@
         "Rebirth is suffering; old age is suffering; illness is suffering; death is suffering; being coupled with the disliked is suffering; separation from the liked is suffering; not getting what you wish for is suffering. In brief, the five grasping aggregates are suffering."
       ],
       "highlight": "the disliked is suffering; separation from the liked is suffering; not getting what you wish for",
-      "question": "Where did you meet the disliked today, lose the liked, or not get what you wished for? How did you hold that suffering?",
+      "question": "Where did you meet the disliked today, lose the liked, or not get what you wished for?",
       "url": "https://suttacentral.net/sn56.11/en/sujato"
     },
     {
@@ -2376,7 +2380,7 @@
         "craving for sensual pleasures, craving for continued existence, and craving for nonexistence."
       ],
       "highlight": "craving for sensual pleasures, craving for continued existence, and craving for nonexistence",
-      "question": "What did you crave today: a pleasure, to become something, or for something to stop? Where did the craving alight?",
+      "question": "What did you crave today: a pleasure, to become something, or for something to stop?",
       "url": "https://suttacentral.net/sn56.11/en/sujato"
     },
     {
@@ -2437,7 +2441,7 @@
         "Knowing this, pursue inner pleasure."
       ],
       "highlight": "Knowing this, pursue inner pleasure.",
-      "question": "Did you flatter, rebuke, talk behind someone's back or speak in a hurry today? What would speaking without strife have sounded like?",
+      "question": "What sensual pleasure or self-mortification did you avoid? And what inner pleasure did you pursue instead?",
       "url": "https://suttacentral.net/mn139/en/sujato"
     },
     {
@@ -2469,7 +2473,7 @@
         "“No, sir.”"
       ],
       "highlight": "This is not mine, I am not this, this is not my self",
-      "question": "What did you take personally today, as mine, as me, as my self? How does it look if you see it as not mine?",
+      "question": "What did you take personally today, as mine, as me, as my self? How does it feel if you see it as not mine?",
       "url": "https://suttacentral.net/sn22.59/en/sujato"
     },
     {
@@ -2542,7 +2546,7 @@
         "“Well, you should work out the basis of that."
       ],
       "highlight": "work out the basis of that",
-      "question": "What disturbed your calm today? Can you work out its basis, so it doesn't arise again?",
+      "question": "What brings light and energy to your mind when you meditate? And what diminishes that light and energy of your mind?",
       "url": "https://suttacentral.net/mn128/en/sujato"
     },
     {
@@ -2660,7 +2664,7 @@
         "Knowing about suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering."
       ],
       "highlight": "Knowing about suffering, the origin of suffering, the cessation of suffering",
-      "question": "What did you understand today about your own suffering that you hadn't seen before? How did it change what you did?",
+      "question": "What did you understand today about your own suffering that you hadn't seen before? What did you want, that led to that suffering?",
       "url": "https://suttacentral.net/sn45.8/en/sujato"
     },
     {
@@ -2688,7 +2692,7 @@
         "They generate enthusiasm, try, make an effort, exert the mind, and strive so that bad, unskillful qualities that have arisen are given up."
       ],
       "highlight": "skillful qualities arise",
-      "question": "What skillful quality did you try to bring about today? What effort did you put into keeping it going?",
+      "question": "What skillful quality did you try to bring about today? How did that feel in your mind?",
       "url": "https://suttacentral.net/sn45.8/en/sujato"
     },
     {
@@ -2806,8 +2810,2317 @@
         "Consciousness originates from choices. Consciousness ceases when choices cease. The practice that leads to the cessation of consciousness is simply this noble eightfold path …"
       ],
       "highlight": "Consciousness originates from choices. Consciousness ceases when choices cease.",
-      "question": "What choices did you make today that shaped what you noticed? What did you miss because of them?",
+      "question": "What choices did you make today that shaped what you noticed?",
       "url": "https://suttacentral.net/mn9/en/sujato"
+    },
+    {
+      "id": "sn46.55-sangarava-5",
+      "ref": "SN 46.55",
+      "title": "With Saṅgārava",
+      "uid": "sn46.55",
+      "ranges": [
+        {
+          "start": "12.1",
+          "end": "12.3"
+        }
+      ],
+      "blocks": [
+        [
+          "Suppose there was a bowl of water that was cloudy, murky, and muddy, hidden in the darkness.",
+          "Even a person with clear eyes checking their own reflection wouldn’t truly know it or see it.",
+          "In the same way, there’s a time when your heart is overcome and mired in doubt and you don’t truly understand the escape from doubt that has arisen. At that time you don’t truly know or see what is good for yourself, good for another, or good for both. Even hymns that are long-rehearsed don’t spring to mind, let alone those that are not rehearsed."
+        ]
+      ],
+      "excerpt": [
+        "Suppose there was a bowl of water that was cloudy, murky, and muddy, hidden in the darkness.",
+        "Even a person with clear eyes checking their own reflection wouldn’t truly know it or see it."
+      ],
+      "highlight": "doubt",
+      "question": "When were you unsure or in two minds today? What couldn't you see clearly while the doubt lasted?",
+      "url": "https://suttacentral.net/sn46.55/en/sujato"
+    },
+    {
+      "id": "mn78-uggahamana-samanamandikaputta",
+      "ref": "MN 78",
+      "title": "With Uggāhamāna Samaṇamaṇḍikāputta",
+      "uid": "mn78",
+      "ranges": [
+        {
+          "start": "10.1",
+          "end": "10.13"
+        }
+      ],
+      "blocks": [
+        [
+          "And what, chamberlain, are unskillful behaviors?",
+          "Unskillful deeds by way of body and speech, and bad livelihood.",
+          "These are called unskillful behaviors.",
+          "And where do these unskillful behaviors stem from?",
+          "Where they stem from has been stated.",
+          "You should say that they stem from the mind.",
+          "What mind?",
+          "The mind takes many and diverse forms.",
+          "But unskillful behaviors stem from a mind that has greed, hate, and delusion.",
+          "And where do these unskillful behaviors cease without remainder?",
+          "Their cessation has also been stated.",
+          "It’s when a mendicant gives up bad conduct by way of body, speech, and mind, and develops good conduct by way of body, speech, and mind; they give up wrong livelihood and earn a living by right livelihood.",
+          "This is where these unskillful behaviors cease without remainder."
+        ]
+      ],
+      "excerpt": [
+        "The mind takes many and diverse forms.",
+        "But unskillful behaviors stem from a mind that has greed, hate, and delusion."
+      ],
+      "highlight": "unskillful behaviors stem from a mind that has greed, hate, and delusion",
+      "question": "Think of something unskilful you did or said today. What was going on in your mind just before it: greed, hate or confusion?",
+      "url": "https://suttacentral.net/mn78/en/sujato"
+    },
+    {
+      "id": "an10.76-three-things-2",
+      "ref": "AN 10.76",
+      "title": "Three Things",
+      "uid": "an10.76",
+      "ranges": [
+        {
+          "start": "21.1",
+          "end": "21.10"
+        }
+      ],
+      "blocks": [
+        [
+          "Mendicants, someone who has conscience and prudence is diligent.",
+          "When you’re diligent you can give up disregard, being hard to admonish, and having bad friends.",
+          "When you’ve got good friends you can give up faithlessness, uncharitableness, and laziness.",
+          "When you’re energetic you can give up restlessness, lack of restraint, and unethical conduct.",
+          "When you’re ethical you can give up not wanting to see the noble ones, not wanting to hear the teaching of the noble ones, and a fault-finding mind.",
+          "When you don’t have a fault-finding mind you can give up unmindfulness, lack of situational awareness, and a scattered mind.",
+          "When your mind isn’t scattered you can give up irrational application of mind, following a wrong path, and mental sluggishness.",
+          "When your mind isn’t sluggish you can give up substantialist view, doubt, and misapprehension of precepts and observances.",
+          "When you have no doubts you can give up greed, hate, and delusion.",
+          "After giving up greed, hate, and delusion you can give up rebirth, old age, and death."
+        ]
+      ],
+      "excerpt": [
+        "When you’re ethical you can give up not wanting to see the noble ones, not wanting to hear the teaching of the noble ones, and a fault-finding mind.",
+        "When you don’t have a fault-finding mind you can give up unmindfulness, lack of situational awareness, and a scattered mind."
+      ],
+      "highlight": "not wanting to hear the teaching of the noble ones, and a fault-finding mind.",
+      "question": "Pick one quality from this chain that you kept up today. What did it make easier to let go of?",
+      "url": "https://suttacentral.net/an10.76/en/sujato"
+    },
+    {
+      "id": "an6.63-penetrative",
+      "ref": "AN 6.63",
+      "title": "Penetrative",
+      "uid": "an6.63",
+      "ranges": [
+        {
+          "start": "9.1",
+          "end": "13.4"
+        }
+      ],
+      "blocks": [
+        [
+          "And what is the source of sensual pleasures?",
+          "Contact is their source.",
+          "And what is the diversity of sensual pleasures?",
+          "The sensual desire for sights, sounds, smells, tastes, and touches are all different.",
+          "This is called the diversity of sensual pleasures.",
+          "And what is the result of sensual pleasures?",
+          "When one who desires sensual pleasures generates a corresponding incarnation, partaking of either good or bad deeds—this is called the result of sensual pleasures.",
+          "And what is the cessation of sensual pleasures?",
+          "When contact ceases, sensual pleasures cease.",
+          "The practice that leads to the cessation of sensual pleasures is simply this noble eightfold path, that is:",
+          "right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion."
+        ]
+      ],
+      "excerpt": [
+        "And what is the cessation of sensual pleasures?",
+        "When contact ceases, sensual pleasures cease."
+      ],
+      "highlight": "When contact ceases, sensual pleasures cease",
+      "question": "Which sight, sound, smell, taste or touch did you want more of today? What was the contact that started the wanting?",
+      "url": "https://suttacentral.net/an6.63/en/sujato"
+    },
+    {
+      "id": "dn16-great-discourse-buddha-2",
+      "ref": "DN 16",
+      "title": "The Great Discourse on the Buddha’s Extinguishment",
+      "uid": "dn16",
+      "ranges": [
+        {
+          "start": "6.1.2",
+          "end": "6.1.5"
+        }
+      ],
+      "blocks": [
+        [
+          "Now, Ānanda, some of you might think:",
+          "‘The teacher’s dispensation has passed. Now we have no Teacher.’",
+          "But you should not see it like this.",
+          "The teaching and training that I have taught and pointed out for you shall be your Teacher after my passing."
+        ]
+      ],
+      "excerpt": [
+        "Now, Ānanda, some of you might think:",
+        "‘The teacher’s dispensation has passed. Now we have no Teacher.’",
+        "But you should not see it like this.",
+        "The teaching and training that I have taught and pointed out for you shall be your Teacher after my passing."
+      ],
+      "highlight": "The teaching and training that I have taught and pointed out for you shall be your Teacher after my passing",
+      "question": "If the teaching was your teacher today, what would it have told you?",
+      "url": "https://suttacentral.net/dn16/en/sujato"
+    },
+    {
+      "id": "mn10-mindfulness-meditation-2",
+      "ref": "MN 10",
+      "title": "Mindfulness Meditation",
+      "uid": "mn10",
+      "ranges": [
+        {
+          "start": "2.1",
+          "end": "3.5"
+        }
+      ],
+      "blocks": [
+        [
+          "Mendicants, the four kinds of mindfulness meditation are the path to convergence. They are in order to purify sentient beings, to get past sorrow and crying, to make an end of pain and sadness, to discover the system, and to realize extinguishment.",
+          "What four?",
+          "It’s when a mendicant meditates by observing an aspect of the body—keen, aware, and mindful, rid of covetousness and displeasure for the world.",
+          "They meditate observing an aspect of feelings—keen, aware, and mindful, rid of covetousness and displeasure for the world.",
+          "They meditate observing an aspect of the mind—keen, aware, and mindful, rid of covetousness and displeasure for the world.",
+          "They meditate observing an aspect of principles—keen, aware, and mindful, rid of covetousness and displeasure for the world."
+        ]
+      ],
+      "excerpt": [
+        "Mendicants, the four kinds of mindfulness meditation are the path to convergence. They are in order to purify sentient beings, to get past sorrow and crying, to make an end of pain and sadness, to discover the system, and to realize extinguishment."
+      ],
+      "highlight": "the four kinds of mindfulness meditation are the path to convergence",
+      "question": "What did you notice most today: your body, your feelings, your state of mind, or the teaching at work in your experience?",
+      "url": "https://suttacentral.net/mn10/en/sujato"
+    },
+    {
+      "id": "mn10-mindfulness-meditation-3",
+      "ref": "MN 10",
+      "title": "Mindfulness Meditation",
+      "uid": "mn10",
+      "ranges": [
+        {
+          "start": "10.1",
+          "end": "10.3"
+        }
+      ],
+      "blocks": [
+        [
+          "Furthermore, a mendicant examines their own body, up from the soles of the feet and down from the tips of the hairs, wrapped in skin and full of many kinds of filth.",
+          "‘In this body there is head hair, body hair, nails, teeth, skin, flesh, sinews, bones, bone marrow, kidneys, heart, liver, diaphragm, spleen, lungs, intestines, mesentery, undigested food, feces, bile, phlegm, pus, blood, sweat, fat, tears, grease, saliva, snot, synovial fluid, urine.’",
+          "It’s as if there were a bag with openings at both ends, filled with various kinds of grains, such as fine rice, wheat, mung beans, peas, sesame, and ordinary rice. And a person with clear eyes were to open it and examine the contents: ‘These grains are fine rice, these are wheat, these are mung beans, these are peas, these are sesame, and these are ordinary rice.’"
+        ]
+      ],
+      "excerpt": [
+        "‘In this body there is head hair, body hair, nails, teeth, skin, flesh, sinews, bones, bone marrow, kidneys, heart, liver, diaphragm, spleen, lungs, intestines, mesentery, undigested food, feces, bile, phlegm, pus, blood, sweat, fat, tears, grease, saliva, snot, synovial fluid, urine.’"
+      ],
+      "highlight": "full of many kinds of filth",
+      "question": "What part of your body did you take care of, or worry about, today? How does it look when you see it simply as one part among the others?",
+      "url": "https://suttacentral.net/mn10/en/sujato"
+    },
+    {
+      "id": "mn10-mindfulness-meditation-4",
+      "ref": "MN 10",
+      "title": "Mindfulness Meditation",
+      "uid": "mn10",
+      "ranges": [
+        {
+          "start": "14.1",
+          "end": "14.3"
+        }
+      ],
+      "blocks": [
+        [
+          "Furthermore, suppose a mendicant were to see a corpse discarded in a charnel ground. And it had been dead for one, two, or three days, bloated, livid, and festering.",
+          "They’d compare it with their own body:",
+          "‘This body is also of that same nature, that same kind, and cannot go beyond that.’"
+        ]
+      ],
+      "excerpt": [
+        "Furthermore, suppose a mendicant were to see a corpse discarded in a charnel ground. And it had been dead for one, two, or three days, bloated, livid, and festering.",
+        "They’d compare it with their own body:",
+        "‘This body is also of that same nature, that same kind, and cannot go beyond that.’"
+      ],
+      "highlight": "This body is also of that same nature, that same kind, and cannot go beyond that",
+      "question": "Where did you meet ageing, illness or death today, in yourself or someone else? What changes when you remember your own body is of that same nature?",
+      "url": "https://suttacentral.net/mn10/en/sujato"
+    },
+    {
+      "id": "mn10-mindfulness-meditation-5",
+      "ref": "MN 10",
+      "title": "Mindfulness Meditation",
+      "uid": "mn10",
+      "ranges": [
+        {
+          "start": "42.1",
+          "end": "42.9"
+        }
+      ],
+      "blocks": [
+        [
+          "Furthermore, a mendicant meditates by observing an aspect of principles with respect to the seven awakening factors.",
+          "And how does a mendicant meditate observing an aspect of principles with respect to the seven awakening factors?",
+          "It’s when a mendicant who has the awakening factor of mindfulness in them understands: ‘I have the awakening factor of mindfulness in me.’ When they don’t have the awakening factor of mindfulness in them, they understand: ‘I don’t have the awakening factor of mindfulness in me.’ They understand how the awakening factor of mindfulness that has not arisen comes to arise; and how the awakening factor of mindfulness that has arisen becomes fully developed.",
+          "When they have the awakening factor of investigation of principles …",
+          "energy …",
+          "rapture …",
+          "tranquility …",
+          "immersion …",
+          "equanimity in them, they understand: ‘I have the awakening factor of equanimity in me.’ When they don’t have the awakening factor of equanimity in them, they understand: ‘I don’t have the awakening factor of equanimity in me.’ They understand how the awakening factor of equanimity that has not arisen comes to arise; and how the awakening factor of equanimity that has arisen becomes fully developed."
+        ]
+      ],
+      "excerpt": [
+        "Furthermore, a mendicant meditates by observing an aspect of principles with respect to the seven awakening factors."
+      ],
+      "highlight": "how the awakening factor of mindfulness that has not arisen comes to arise",
+      "question": "Which awakening factor was in you today: mindfulness, investigation, energy, rapture, tranquillity, immersion or equanimity? What might help strengthen the arisen awakening factors?",
+      "url": "https://suttacentral.net/mn10/en/sujato"
+    },
+    {
+      "id": "mn135-shorter-analysis-deeds-2",
+      "ref": "MN 135",
+      "title": "The Shorter Analysis of Deeds",
+      "uid": "mn135",
+      "ranges": [
+        {
+          "start": "9.1",
+          "end": "10.4"
+        }
+      ],
+      "blocks": [
+        [
+          "Take some woman or man who is irritable and bad-tempered.",
+          "Even when lightly criticized they lose their temper, becoming annoyed, hostile, and hard-hearted, and displaying annoyance, hate, and bitterness.",
+          "Because of undertaking such deeds, after death they’re reborn in a place of loss …",
+          "or if they return to the human realm, they’re ugly …",
+          "But take some woman or man who isn’t irritable and bad-tempered.",
+          "Even when heavily criticized, they don’t lose their temper, become annoyed, hostile, and hard-hearted, or display annoyance, hate, and bitterness.",
+          "Because of undertaking such deeds, after death they’re reborn in a heavenly realm …",
+          "or if they return to the human realm, they’re lovely …"
+        ]
+      ],
+      "excerpt": [
+        "Take some woman or man who is irritable and bad-tempered.",
+        "Even when lightly criticized they lose their temper, becoming annoyed, hostile, and hard-hearted, and displaying annoyance, hate, and bitterness.",
+        "Because of undertaking such deeds, after death they’re reborn in a place of loss …",
+        "or if they return to the human realm, they’re ugly …"
+      ],
+      "highlight": "ugly",
+      "question": "When were you criticised today, even lightly? Did you lose your temper, or could you let it pass?",
+      "url": "https://suttacentral.net/mn135/en/sujato"
+    },
+    {
+      "id": "mn5-unblemished-2",
+      "ref": "MN 5",
+      "title": "Unblemished",
+      "uid": "mn5",
+      "ranges": [
+        {
+          "start": "1.6",
+          "end": "2.10"
+        }
+      ],
+      "blocks": [
+        [
+          "Sāriputta said this:",
+          "“Reverends, these four individuals are found in the world.",
+          "What four?",
+          "One individual with a blemish doesn’t truly understand: ‘There is a blemish in me.’",
+          "But another individual with a blemish does truly understand: ‘There is a blemish in me.’",
+          "One individual without a blemish doesn’t truly understand: ‘There is no blemish in me.’",
+          "But another individual without a blemish does truly understand: ‘There is no blemish in me.’",
+          "In this case, of the two individuals with a blemish, the one who doesn’t understand is said to be worse,",
+          "while the one who does understand is better.",
+          "And of the two individuals without a blemish, the one who doesn’t understand is said to be worse,",
+          "while the one who does understand is better.”"
+        ]
+      ],
+      "excerpt": [
+        "In this case, of the two individuals with a blemish, the one who doesn’t understand is said to be worse,",
+        "while the one who does understand is better.",
+        "And of the two individuals without a blemish, the one who doesn’t understand is said to be worse,",
+        "while the one who does understand is better."
+      ],
+      "highlight": "does understand is better",
+      "question": "What blemish did you notice in yourself today? Is there one you might be missing?",
+      "url": "https://suttacentral.net/mn5/en/sujato"
+    },
+    {
+      "id": "mn75-magandiya-2",
+      "ref": "MN 75",
+      "title": "With Māgaṇḍiya",
+      "uid": "mn75",
+      "ranges": [
+        {
+          "start": "10.5",
+          "end": "10.14"
+        }
+      ],
+      "blocks": [
+        [
+          "I had three stilt longhouses—",
+          "one for the rainy season, one for the winter, and one for the summer.",
+          "I stayed in a stilt longhouse without coming downstairs for the four months of the rainy season, where I was entertained by musicians—none of them men.",
+          "Some time later—having truly understood the origin, ending, gratification, drawback, and escape of sensual pleasures, and having given up craving and dispelled passion for sensual pleasures—I live rid of thirst, my mind settled internally.",
+          "I see other sentient beings who are not free from sensual pleasures being consumed by craving for sensual pleasures, burning with passion for sensual pleasures, indulging in sensual pleasures.",
+          "I don’t envy them, nor do I hope to enjoy that.",
+          "Why is that?",
+          "Because there is a satisfaction that is apart from sensual pleasures and unskillful qualities,",
+          "which even equals heavenly pleasure.",
+          "Enjoying that satisfaction, I don’t envy what is inferior, nor do I hope to enjoy it."
+        ]
+      ],
+      "excerpt": [
+        "I don’t envy them, nor do I hope to enjoy that.",
+        "Why is that?",
+        "Because there is a satisfaction that is apart from sensual pleasures and unskillful qualities,",
+        "which even equals heavenly pleasure.",
+        "Enjoying that satisfaction, I don’t envy what is inferior, nor do I hope to enjoy it."
+      ],
+      "highlight": "Enjoying that satisfaction, I don’t envy what is inferior, nor do I hope to enjoy it.",
+      "question": "Was there a moment today when you were content without any sensual pleasure? How did it compare with the pleasures you went after?",
+      "url": "https://suttacentral.net/mn75/en/sujato"
+    },
+    {
+      "id": "mn82-ratthapala-2",
+      "ref": "MN 82",
+      "title": "With Raṭṭhapāla",
+      "uid": "mn82",
+      "ranges": [
+        {
+          "start": "38.8",
+          "end": "38.14"
+        }
+      ],
+      "blocks": [
+        [
+          "“What do you think, Great King?",
+          "These days are you just as strong in thigh and arm, capable, and battle-hardened?”",
+          "“No, worthy Raṭṭhapāla.",
+          "For now I am old, elderly, and senior, I’m advanced in years and have reached the final stage of life. I am eighty years old.",
+          "Sometimes I intend to step in one place, but my foot goes somewhere else.”",
+          "“This is what the Buddha was referring to when he said:",
+          "‘The world is unstable and swept away.’”"
+        ]
+      ],
+      "excerpt": [
+        "Sometimes I intend to step in one place, but my foot goes somewhere else.”",
+        "“This is what the Buddha was referring to when he said:",
+        "‘The world is unstable and swept away.’"
+      ],
+      "highlight": "The world is unstable and swept away.",
+      "question": "Where did you notice today that you aren't what you once were? How did you meet that change?",
+      "url": "https://suttacentral.net/mn82/en/sujato"
+    },
+    {
+      "id": "mn82-ratthapala-3",
+      "ref": "MN 82",
+      "title": "With Raṭṭhapāla",
+      "uid": "mn82",
+      "ranges": [
+        {
+          "start": "39.10",
+          "end": "39.18"
+        }
+      ],
+      "blocks": [
+        [
+          "“What do you think, Great King?",
+          "Can you get your friends and colleagues, relatives and kin to help:",
+          "‘Please, my dear friends and colleagues, relatives and kin, all of you here share my pain so that I may feel less pain.’",
+          "Or must you alone feel that pain?”",
+          "“I can’t get my friends to share my pain.",
+          "Rather, I alone must feel it.”",
+          "“This is what the Buddha was referring to when he said:",
+          "‘The world has no shelter and no savior.’”"
+        ]
+      ],
+      "excerpt": [
+        "‘Please, my dear friends and colleagues, relatives and kin, all of you here share my pain so that I may feel less pain.’",
+        "Or must you alone feel that pain?”",
+        "“I can’t get my friends to share my pain.",
+        "Rather, I alone must feel it.”",
+        "“This is what the Buddha was referring to when he said:",
+        "‘The world has no shelter and no savior.’"
+      ],
+      "highlight": "The world has no shelter and no savior",
+      "question": "What pain did you have to feel on your own today, that no one else could share? How did you bear it?",
+      "url": "https://suttacentral.net/mn82/en/sujato"
+    },
+    {
+      "id": "mn82-ratthapala-4",
+      "ref": "MN 82",
+      "title": "With Raṭṭhapāla",
+      "uid": "mn82",
+      "ranges": [
+        {
+          "start": "40.5",
+          "end": "40.12"
+        }
+      ],
+      "blocks": [
+        [
+          "“What do you think, Great King?",
+          "These days you amuse yourself, supplied and provided with the five kinds of sensual stimulation. But is there any way to ensure that in the next life",
+          "you will continue to amuse yourself in the same way, supplied and provided with the same five kinds of sensual stimulation? Or will others make use of this property, while you pass on according to your deeds?”",
+          "“There’s no way to ensure that I will continue to amuse myself in the same way.",
+          "Rather, others will take over this property, while I pass on according to my deeds.”",
+          "“This is what the Buddha was referring to when he said:",
+          "‘The world has no owner—you must leave it all behind and pass on.’”"
+        ]
+      ],
+      "excerpt": [
+        "“There’s no way to ensure that I will continue to amuse myself in the same way.",
+        "Rather, others will take over this property, while I pass on according to my deeds.”",
+        "“This is what the Buddha was referring to when he said:",
+        "‘The world has no owner—you must leave it all behind and pass on.’”"
+      ],
+      "highlight": "The world has no owner—you must leave it all behind and pass on.",
+      "question": "What are you holding on to that you'll have to leave behind one day? Which of today's deeds will go with you?",
+      "url": "https://suttacentral.net/mn82/en/sujato"
+    },
+    {
+      "id": "mn82-ratthapala-5",
+      "ref": "MN 82",
+      "title": "With Raṭṭhapāla",
+      "uid": "mn82",
+      "ranges": [
+        {
+          "start": "41.19",
+          "end": "41.35"
+        }
+      ],
+      "blocks": [
+        [
+          "What do you think, Great King?",
+          "Suppose a trustworthy and dependable man were to come from the west,",
+          "north,",
+          "south,",
+          "or from over the ocean.",
+          "He’d approach you and say the same thing.",
+          "What would you do?”",
+          "“I would conquer it and reign over it.”",
+          "“This is what the Buddha was referring to when he said:",
+          "‘The world is wanting, insatiable, the slave of craving.’"
+        ]
+      ],
+      "excerpt": [
+        "Suppose a trustworthy and dependable man were to come from the west,",
+        "north,",
+        "south,",
+        "or from over the ocean.",
+        "He’d approach you and say the same thing.",
+        "What would you do?”",
+        "“I would conquer it and reign over it.”",
+        "“This is what the Buddha was referring to when he said:",
+        "‘The world is wanting, insatiable, the slave of craving.’"
+      ],
+      "highlight": "The world is wanting, insatiable, the slave of craving",
+      "question": "Where did you want more today, even when you had enough? What would enough have felt like?",
+      "url": "https://suttacentral.net/mn82/en/sujato"
+    },
+    {
+      "id": "sn22.95-lump-foam-2",
+      "ref": "SN 22.95",
+      "title": "A Lump of Foam",
+      "uid": "sn22.95",
+      "ranges": [
+        {
+          "start": "2.1",
+          "end": "2.2"
+        }
+      ],
+      "blocks": [
+        [
+          "Mendicants, suppose this Ganges River was carrying along a big lump of foam. And a person with clear eyes would see it and contemplate it, examining it rationally. And it would appear to them as completely vacuous, hollow, and insubstantial. For what essence could there be in a lump of foam?",
+          "In the same way, a mendicant sees and contemplates any kind of form at all—past, future, or present; internal or external; solid or subtle; inferior or superior; far or near—examining it rationally. And it appears to them completely vacuous, hollow, and insubstantial. For what essence could there be in form?"
+        ]
+      ],
+      "excerpt": [
+        "Mendicants, suppose this Ganges River was carrying along a big lump of foam. And a person with clear eyes would see it and contemplate it, examining it rationally. And it would appear to them as completely vacuous, hollow, and insubstantial. For what essence could there be in a lump of foam?"
+      ],
+      "highlight": "For what essence could there be in a lump of foam",
+      "question": "What about your body or appearance felt important today? Looked at closely, how much substance did it have?",
+      "url": "https://suttacentral.net/sn22.95/en/sujato"
+    },
+    {
+      "id": "sn22.95-lump-foam-3",
+      "ref": "SN 22.95",
+      "title": "A Lump of Foam",
+      "uid": "sn22.95",
+      "ranges": [
+        {
+          "start": "4.1",
+          "end": "4.2"
+        }
+      ],
+      "blocks": [
+        [
+          "Suppose that in the last month of summer, at noon, a shimmering mirage appears. And a person with clear eyes would see it and contemplate it, examining it rationally. And it would appear to them as completely vacuous, hollow, and insubstantial. For what essence could there be in a mirage?",
+          "In the same way, a mendicant sees and contemplates any kind of perception at all … examining it carefully. And it appears to them completely vacuous, hollow, and insubstantial. For what substance could there be in perception?"
+        ]
+      ],
+      "excerpt": [
+        "In the same way, a mendicant sees and contemplates any kind of perception at all … examining it carefully. And it appears to them completely vacuous, hollow, and insubstantial. For what substance could there be in perception?"
+      ],
+      "highlight": "For what substance could there be in perception",
+      "question": "When did you see something one way today and find it wasn't so, like a mirage? What did you learn from it?",
+      "url": "https://suttacentral.net/sn22.95/en/sujato"
+    },
+    {
+      "id": "sn22.95-lump-foam-5",
+      "ref": "SN 22.95",
+      "title": "A Lump of Foam",
+      "uid": "sn22.95",
+      "ranges": [
+        {
+          "start": "6.1",
+          "end": "6.2"
+        }
+      ],
+      "blocks": [
+        [
+          "Suppose an illusionist or their apprentice was to demonstrate an illusion at the crossroads. And a person with clear eyes would see it and contemplate it, examining it rationally. And it would appear to them as completely vacuous, hollow, and insubstantial. For what essence could there be in an illusion?",
+          "In the same way, a mendicant sees and contemplates any kind of consciousness at all—past, future, or present; internal or external; solid or subtle; inferior or superior; far or near—examining it rationally. And it appears to them completely vacuous, hollow, and insubstantial. For what essence could there be in consciousness?"
+        ]
+      ],
+      "excerpt": [
+        "In the same way, a mendicant sees and contemplates any kind of consciousness at all—past, future, or present; internal or external; solid or subtle; inferior or superior; far or near—examining it rationally. And it appears to them completely vacuous, hollow, and insubstantial. For what essence could there be in consciousness?"
+      ],
+      "highlight": "For what essence could there be in consciousness",
+      "question": "When were you taken in by how things appeared today? Looking back, what was the trick?",
+      "url": "https://suttacentral.net/sn22.95/en/sujato"
+    },
+    {
+      "id": "sn22.95-lump-foam-4",
+      "ref": "SN 22.95",
+      "title": "A Lump of Foam",
+      "uid": "sn22.95",
+      "ranges": [
+        {
+          "start": "5.1",
+          "end": "5.2"
+        }
+      ],
+      "blocks": [
+        [
+          "Suppose there was a person in need of heartwood. Wandering in search of heartwood, they’d take a sharp axe and enter a forest. There they’d see a big banana trunk, straight and young and grown unskewed. They’d cut it down at the base, cut off the top, and unroll the coiled sheaths. But they wouldn’t even find sapwood, much less heartwood. And a person with clear eyes would see it and contemplate it, examining it rationally. And it would appear to them as completely vacuous, hollow, and insubstantial. For what essence could there be in a banana trunk?",
+          "In the same way, a mendicant sees and contemplates any kind of choices at all … examining them rationally. And they appear to them as completely vacuous, hollow, and insubstantial. For what essence could there be in choices?"
+        ]
+      ],
+      "excerpt": [
+        "In the same way, a mendicant sees and contemplates any kind of choices at all … examining them rationally. And they appear to them as completely vacuous, hollow, and insubstantial. For what essence could there be in choices?"
+      ],
+      "highlight": "For what essence could there be in a banana trunk?",
+      "question": "Which plan or decision felt solid today? Unrolled layer by layer, what was at its heart?",
+      "url": "https://suttacentral.net/sn22.95/en/sujato"
+    },
+    {
+      "id": "mn81-ghatikara",
+      "ref": "MN 81",
+      "title": "With Ghaṭīkāra",
+      "uid": "mn81",
+      "ranges": [
+        {
+          "start": "18.11",
+          "end": "18.14"
+        }
+      ],
+      "blocks": [
+        [
+          "He has set aside gems and gold, and quit using gold and currency.",
+          "He has put down the shovel and doesn’t dig the earth with his own hands.",
+          "He takes what has crumbled off by a riverbank or been dug up by mice, and brings it back in a carrier. When he has made a pot, he says,",
+          "“Anyone may leave bagged sesame, mung beans, or chickpeas here and take what they wish.”"
+        ]
+      ],
+      "excerpt": [
+        "He takes what has crumbled off by a riverbank or been dug up by mice, and brings it back in a carrier. When he has made a pot, he says,",
+        "“Anyone may leave bagged sesame, mung beans, or chickpeas here and take what they wish.”"
+      ],
+      "highlight": "He takes what has crumbled off by a riverbank or been dug up by mice, and brings it back in a carrier.",
+      "question": "Where did you live simply today, making do with what was at hand? Where did you take more than you needed?",
+      "url": "https://suttacentral.net/mn81/en/sujato"
+    },
+    {
+      "id": "sn35.146-cessation-deeds-2",
+      "ref": "SN 35.146",
+      "title": "The Cessation of Deeds",
+      "uid": "sn35.146",
+      "ranges": [
+        {
+          "start": "1.3",
+          "end": "1.6"
+        }
+      ],
+      "blocks": [
+        [
+          "And what is old deeds?",
+          "The eye is old deeds. It should be seen as produced by choices and intentions, as something to be felt.",
+          "The ear … nose … tongue … body …",
+          "mind is old deeds. It should be seen as produced by choices and intentions, as something to be felt."
+        ]
+      ],
+      "excerpt": [
+        "And what is old deeds?",
+        "The eye is old deeds. It should be seen as produced by choices and intentions, as something to be felt.",
+        "The ear … nose … tongue … body …",
+        "mind is old deeds. It should be seen as produced by choices and intentions, as something to be felt."
+      ],
+      "highlight": "It should be seen as produced by choices and intentions, as something to be felt",
+      "question": "Which feeling today came from old habits rather than from anything you chose in the moment? Could you feel it without adding new deeds?",
+      "url": "https://suttacentral.net/sn35.146/en/sujato"
+    },
+    {
+      "id": "sn35.146-cessation-deeds-3",
+      "ref": "SN 35.146",
+      "title": "The Cessation of Deeds",
+      "uid": "sn35.146",
+      "ranges": [
+        {
+          "start": "1.18",
+          "end": "1.20"
+        }
+      ],
+      "blocks": [
+        [
+          "So, mendicants, I’ve taught you old deeds, new deeds, the cessation of deeds, and the practice that leads to the cessation of deeds.",
+          "Out of sympathy, I’ve done what a teacher should do who wants what’s best for their disciples.",
+          "Here are these roots of trees, and here are these empty huts. Practice absorption, mendicants! Don’t be negligent! Don’t regret it later! This is my instruction to you."
+        ]
+      ],
+      "excerpt": [
+        "Out of sympathy, I’ve done what a teacher should do who wants what’s best for their disciples.",
+        "Here are these roots of trees, and here are these empty huts. Practice absorption, mendicants! Don’t be negligent! Don’t regret it later! This is my instruction to you."
+      ],
+      "highlight": "Practice absorption, mendicants! Don’t be negligent! Don’t regret it later! This is my instruction to you",
+      "question": "Did you find time to sit quietly and meditate today? If yes, how did it feel? If not, what took its place?",
+      "url": "https://suttacentral.net/sn35.146/en/sujato"
+    },
+    {
+      "id": "sn46.51-nourishing-2",
+      "ref": "SN 46.51",
+      "title": "Nourishing",
+      "uid": "sn46.51",
+      "ranges": [
+        {
+          "start": "2.1",
+          "end": "2.4"
+        },
+        {
+          "start": "14.1",
+          "end": "14.4"
+        }
+      ],
+      "blocks": [
+        [
+          "And what fuels the arising of ill will, or, when it has arisen, makes it increase and grow?",
+          "There is the feature of aversion.",
+          "Frequent irrational application of mind to that",
+          "fuels the arising of ill will, or, when it has arisen, makes it increase and grow."
+        ],
+        [
+          "And what starves the arising of ill will, or, when it has arisen, starves its increase and growth?",
+          "There is the heart’s release by love.",
+          "Frequent rational application of mind to that",
+          "starves the arising of ill will, or, when it has arisen, starves its increase and growth."
+        ]
+      ],
+      "excerpt": [
+        "And what starves the arising of ill will, or, when it has arisen, starves its increase and growth?",
+        "There is the heart’s release by love.",
+        "Frequent rational application of mind to that",
+        "starves the arising of ill will, or, when it has arisen, starves its increase and growth."
+      ],
+      "highlight": "heart’s release by love.",
+      "question": "When did ill will grow today because you kept turning something over? What happened when you brought love to mind instead?",
+      "url": "https://suttacentral.net/sn46.51/en/sujato"
+    },
+    {
+      "id": "sn46.51-nourishing-3",
+      "ref": "SN 46.51",
+      "title": "Nourishing",
+      "uid": "sn46.51",
+      "ranges": [
+        {
+          "start": "3.1",
+          "end": "3.4"
+        },
+        {
+          "start": "8.1",
+          "end": "8.4"
+        },
+        {
+          "start": "15.1",
+          "end": "15.4"
+        }
+      ],
+      "blocks": [
+        [
+          "And what fuels the arising of dullness and drowsiness, or, when they have arisen, makes them increase and grow?",
+          "There is discontent, sloth, yawning, sleepiness after eating, and mental sluggishness.",
+          "Frequent irrational application of mind to that",
+          "fuels the arising of dullness and drowsiness, or, when they have arisen, makes them increase and grow."
+        ],
+        [
+          "And what fuels the arising of the awakening factor of energy, or, when it has arisen, fully develops it?",
+          "There are the elements of initiative, persistence, and exertion.",
+          "Frequent rational application of mind to them",
+          "fuels the arising of the awakening factor of energy, or, when it has arisen, fully develops it."
+        ],
+        [
+          "And what starves the arising of dullness and drowsiness, or, when they have arisen, starves their increase and growth?",
+          "There are the elements of initiative, persistence, and exertion.",
+          "Frequent rational application of mind to them",
+          "starves the arising of dullness and drowsiness, or, when they have arisen, starves their increase and growth."
+        ]
+      ],
+      "excerpt": [
+        "And what starves the arising of dullness and drowsiness, or, when they have arisen, starves their increase and growth?",
+        "There are the elements of initiative, persistence, and exertion.",
+        "Frequent rational application of mind to them",
+        "starves the arising of dullness and drowsiness, or, when they have arisen, starves their increase and growth."
+      ],
+      "highlight": "There are the elements of initiative, persistence, and exertion",
+      "question": "When did you feel dull or sleepy today? What helped you make a start, or keep going?",
+      "url": "https://suttacentral.net/sn46.51/en/sujato"
+    },
+    {
+      "id": "sn46.51-nourishing-4",
+      "ref": "SN 46.51",
+      "title": "Nourishing",
+      "uid": "sn46.51",
+      "ranges": [
+        {
+          "start": "4.1",
+          "end": "4.4"
+        },
+        {
+          "start": "16.1",
+          "end": "16.4"
+        }
+      ],
+      "blocks": [
+        [
+          "And what fuels the arising of restlessness and remorse, or, when they have arisen, makes them increase and grow?",
+          "There is the unsettled mind.",
+          "Frequent irrational application of mind to that",
+          "fuels the arising of restlessness and remorse, or, when they have arisen, makes them increase and grow."
+        ],
+        [
+          "And what starves the arising of restlessness and remorse, or, when they have arisen, starves their increase and growth?",
+          "There is the settled mind.",
+          "Frequent rational application of mind to that",
+          "starves the arising of restlessness and remorse, or, when they have arisen, starves their increase and growth."
+        ]
+      ],
+      "excerpt": [
+        "And what starves the arising of restlessness and remorse, or, when they have arisen, starves their increase and growth?",
+        "There is the settled mind.",
+        "Frequent rational application of mind to that",
+        "starves the arising of restlessness and remorse, or, when they have arisen, starves their increase and growth."
+      ],
+      "highlight": "settled mind",
+      "question": "When was your mind unsettled today? What helped it settle, even a little?",
+      "url": "https://suttacentral.net/sn46.51/en/sujato"
+    },
+    {
+      "id": "sn46.51-nourishing-5",
+      "ref": "SN 46.51",
+      "title": "Nourishing",
+      "uid": "sn46.51",
+      "ranges": [
+        {
+          "start": "5.1",
+          "end": "5.4"
+        },
+        {
+          "start": "7.1",
+          "end": "7.2"
+        },
+        {
+          "start": "17.1",
+          "end": "17.4"
+        }
+      ],
+      "blocks": [
+        [
+          "And what fuels the arising of doubt, or, when it has arisen, makes it increase and grow?",
+          "There are things that are grounds for doubt.",
+          "Frequent irrational application of mind to them",
+          "fuels the arising of doubt, or, when it has arisen, makes it increase and grow."
+        ],
+        [
+          "And what fuels the arising of the awakening factor of investigation of principles, or, when it has arisen, fully develops it?",
+          "There are qualities that are skillful and unskillful, blameworthy and blameless, inferior and superior, and those with a portion of dark or bright."
+        ],
+        [
+          "And what starves the arising of doubt, or, when it has arisen, starves its increase and growth?",
+          "There are qualities that are skillful and unskillful, blameworthy and blameless, inferior and superior, and those with a portion of dark or bright.",
+          "Frequent rational application of mind to them",
+          "starves the arising of doubt, or, when it has arisen, starves its increase and growth."
+        ]
+      ],
+      "excerpt": [
+        "There are qualities that are skillful and unskillful, blameworthy and blameless, inferior and superior, and those with a portion of dark or bright.",
+        "Frequent rational application of mind to them",
+        "starves the arising of doubt, or, when it has arisen, starves its increase and growth."
+      ],
+      "highlight": "skillful and unskillful, blameworthy and blameless, inferior and superior",
+      "question": "What were you unsure about today? Could you tell what was skilful and unskilful in it?",
+      "url": "https://suttacentral.net/sn46.51/en/sujato"
+    },
+    {
+      "id": "mn2-all-defilements-2",
+      "ref": "MN 2",
+      "title": "All the Defilements",
+      "uid": "mn2",
+      "ranges": [
+        {
+          "start": "5.1",
+          "end": "5.1"
+        },
+        {
+          "start": "9.2",
+          "end": "10.7"
+        }
+      ],
+      "blocks": [
+        [
+          "And what are the defilements that should be given up by seeing?"
+        ],
+        [
+          "But take a learned noble disciple who has seen the noble ones, and is skilled and trained in the teaching of the noble ones. They’ve seen true persons, and are skilled and trained in the teaching of the true persons.",
+          "They understand to which things they should apply the mind and to which things they should not apply the mind.",
+          "So they apply the mind to things they should and don’t apply the mind to things they shouldn’t.",
+          "And what are the things to which they don’t apply the mind and should not?",
+          "They are the things that, when the mind is applied to them, give rise to unarisen defilements and make arisen defilements grow: the defilements of sensual desire,",
+          "desire to be reborn,",
+          "and ignorance.",
+          "These are the things to which they don’t apply the mind and should not.",
+          "And what are the things to which they do apply the mind and should?",
+          "They are the things that, when the mind is applied to them, do not give rise to unarisen defilements and give up arisen defilements: the defilements of sensual desire,"
+        ]
+      ],
+      "excerpt": [
+        "And what are the things to which they don’t apply the mind and should not?",
+        "They are the things that, when the mind is applied to them, give rise to unarisen defilements and make arisen defilements grow: the defilements of sensual desire,",
+        "desire to be reborn,",
+        "and ignorance."
+      ],
+      "highlight": "when the mind is applied to them, give rise to unarisen defilements and make arisen defilements grow",
+      "question": "What did you give your attention to today that fed desire or confusion? What did you give it to that eased them?",
+      "url": "https://suttacentral.net/mn2/en/sujato"
+    },
+    {
+      "id": "mn2-all-defilements-3",
+      "ref": "MN 2",
+      "title": "All the Defilements",
+      "uid": "mn2",
+      "ranges": [
+        {
+          "start": "12.1",
+          "end": "12.8"
+        }
+      ],
+      "blocks": [
+        [
+          "And what are the defilements that should be given up by restraint?",
+          "Take a mendicant who, reflecting rationally, lives restraining the eye faculty.",
+          "For the distressing and feverish defilements that might arise in someone who lives without restraint of the eye faculty do not arise when there is such restraint.",
+          "Reflecting rationally, they live restraining the ear faculty …",
+          "the nose faculty …",
+          "the tongue faculty …",
+          "the body faculty …",
+          "the mind faculty."
+        ]
+      ],
+      "excerpt": [
+        "And what are the defilements that should be given up by restraint?",
+        "Take a mendicant who, reflecting rationally, lives restraining the eye faculty.",
+        "For the distressing and feverish defilements that might arise in someone who lives without restraint of the eye faculty do not arise when there is such restraint."
+      ],
+      "highlight": "distressing and feverish defilements that might arise in someone who lives without restraint",
+      "question": "Which of your senses did you guard well today? Which ran off and brought trouble with it?",
+      "url": "https://suttacentral.net/mn2/en/sujato"
+    },
+    {
+      "id": "mn2-all-defilements-4",
+      "ref": "MN 2",
+      "title": "All the Defilements",
+      "uid": "mn2",
+      "ranges": [
+        {
+          "start": "13.1",
+          "end": "16.2"
+        }
+      ],
+      "blocks": [
+        [
+          "And what are the defilements that should be given up by using?",
+          "Take a mendicant who, reflecting rationally, makes use of robes:",
+          "‘Only for the sake of warding off cold and heat; for warding off the touch of flies, mosquitoes, wind, sun, and reptiles; and for covering up the private parts.’",
+          "Reflecting rationally, they make use of almsfood:",
+          "‘Not for fun, indulgence, adornment, or decoration, but only to sustain this body, to avoid harm, and to support spiritual practice. In this way, I shall put an end to old discomfort and not give rise to new discomfort, and I will have the means to keep going, blamelessness, and a comfortable abiding.’",
+          "Reflecting rationally, they make use of lodgings:",
+          "‘Only for the sake of warding off cold and heat; for warding off the touch of flies, mosquitoes, wind, sun, and reptiles; to shelter from harsh weather and to enjoy retreat.’",
+          "Reflecting rationally, they make use of medicines and supplies for the sick:",
+          "‘Only for the sake of warding off the pains of illness and to promote good health.’"
+        ]
+      ],
+      "excerpt": [
+        "‘Not for fun, indulgence, adornment, or decoration, but only to sustain this body, to avoid harm, and to support spiritual practice. In this way, I shall put an end to old discomfort and not give rise to new discomfort, and I will have the means to keep going, blamelessness, and a comfortable abiding.’"
+      ],
+      "highlight": "only to sustain this body, to avoid harm, and to support spiritual practice",
+      "question": "Think of what you ate, wore or used today. Was it for need, or for fun, show or comfort?",
+      "url": "https://suttacentral.net/mn2/en/sujato"
+    },
+    {
+      "id": "mn2-all-defilements-5",
+      "ref": "MN 2",
+      "title": "All the Defilements",
+      "uid": "mn2",
+      "ranges": [
+        {
+          "start": "18.1",
+          "end": "18.3"
+        }
+      ],
+      "blocks": [
+        [
+          "And what are the defilements that should be given up by enduring?",
+          "Take a mendicant who, reflecting rationally, endures cold, heat, hunger, and thirst. They endure the touch of flies, mosquitoes, wind, sun, and reptiles. They endure rude and unwelcome criticism. And they put up with physical pain—sharp, severe, acute, unpleasant, disagreeable, and life-threatening.",
+          "For the distressing and feverish defilements that might arise in someone who lives without enduring these things do not arise when they are endured."
+        ]
+      ],
+      "excerpt": [
+        "Take a mendicant who, reflecting rationally, endures cold, heat, hunger, and thirst. They endure the touch of flies, mosquitoes, wind, sun, and reptiles. They endure rude and unwelcome criticism. And they put up with physical pain—sharp, severe, acute, unpleasant, disagreeable, and life-threatening."
+      ],
+      "highlight": "endure the touch of flies, mosquitoes, wind, sun, and reptiles. They endure rude and unwelcome criticism",
+      "question": "What did you have to put up with today: cold, heat, hunger, pain or a rude word? What helped you endure it?",
+      "url": "https://suttacentral.net/mn2/en/sujato"
+    },
+    {
+      "id": "mn2-all-defilements-6",
+      "ref": "MN 2",
+      "title": "All the Defilements",
+      "uid": "mn2",
+      "ranges": [
+        {
+          "start": "19.1",
+          "end": "19.4"
+        }
+      ],
+      "blocks": [
+        [
+          "And what are the defilements that should be given up by avoiding?",
+          "Take a mendicant who, reflecting rationally, avoids a wild elephant, a wild horse, a wild ox, a wild dog, a snake, a stump, thorny ground, a pit, a cliff, a swamp, and a sewer.",
+          "Reflecting rationally, they avoid sitting on inappropriate seats, walking in inappropriate neighborhoods, and mixing with bad friends—whatever sensible spiritual companions would believe to be a bad setting.",
+          "For the distressing and feverish defilements that might arise in someone who lives without avoiding these things do not arise when they are avoided."
+        ]
+      ],
+      "excerpt": [
+        "Reflecting rationally, they avoid sitting on inappropriate seats, walking in inappropriate neighborhoods, and mixing with bad friends—whatever sensible spiritual companions would believe to be a bad setting."
+      ],
+      "highlight": "whatever sensible spiritual companions would believe to be a bad setting",
+      "question": "Which place, company or situation would have been wise to avoid today? Did you avoid it?",
+      "url": "https://suttacentral.net/mn2/en/sujato"
+    },
+    {
+      "id": "mn2-all-defilements-7",
+      "ref": "MN 2",
+      "title": "All the Defilements",
+      "uid": "mn2",
+      "ranges": [
+        {
+          "start": "21.1",
+          "end": "21.9"
+        }
+      ],
+      "blocks": [
+        [
+          "And what are the defilements that should be given up by developing?",
+          "Take a mendicant who, reflecting rationally, develops the awakening factors of mindfulness,",
+          "investigation of principles,",
+          "energy,",
+          "rapture,",
+          "tranquility,",
+          "immersion,",
+          "and equanimity, which rely on seclusion, fading away, and cessation, and ripen as letting go.",
+          "For the distressing and feverish defilements that might arise in someone who lives without developing these things do not arise when they are developed."
+        ]
+      ],
+      "excerpt": [
+        "And what are the defilements that should be given up by developing?",
+        "Take a mendicant who, reflecting rationally, develops the awakening factors of mindfulness,",
+        "investigation of principles,",
+        "energy,",
+        "rapture,",
+        "tranquility,",
+        "immersion,",
+        "and equanimity, which rely on seclusion, fading away, and cessation, and ripen as letting go."
+      ],
+      "highlight": "develops the awakening factors",
+      "question": "Which good quality did you develop today, even a little: mindfulness, energy, calm, joy or equanimity? What did it keep away?",
+      "url": "https://suttacentral.net/mn2/en/sujato"
+    },
+    {
+      "id": "mn3-heirs-teaching",
+      "ref": "MN 3",
+      "title": "Heirs in the Teaching",
+      "uid": "mn3",
+      "ranges": [
+        {
+          "start": "3.26",
+          "end": "5.1"
+        }
+      ],
+      "blocks": [
+        [
+          "So, mendicants, be my heirs in the teaching, not in things of the flesh.",
+          "Out of sympathy for you, I think,",
+          "‘How can my disciples become heirs in the teaching, not in things of the flesh?’”",
+          "That is what the Buddha said.",
+          "When he had spoken, the Holy One rose from his seat and entered his dwelling.",
+          "Then, not long after the Buddha left, Venerable Sāriputta said to the mendicants,",
+          "“Reverends, mendicants!”",
+          "“Reverend,” they replied.",
+          "Sāriputta said this:",
+          "“Reverends, how do the disciples of a Teacher who lives in seclusion not train in seclusion? And how do they train in seclusion?"
+        ]
+      ],
+      "excerpt": [
+        "So, mendicants, be my heirs in the teaching, not in things of the flesh."
+      ],
+      "highlight": "how do they train in seclusion",
+      "question": "How did you become an heir to the Dhamma by practicing seclusion today?",
+      "url": "https://suttacentral.net/mn3/en/sujato"
+    },
+    {
+      "id": "mn66-simile-quail",
+      "ref": "MN 66",
+      "title": "The Simile of the Quail",
+      "uid": "mn66",
+      "ranges": [
+        {
+          "start": "20.1",
+          "end": "21.1"
+        }
+      ],
+      "blocks": [
+        [
+          "Take a mendicant who, quite secluded from sensual pleasures, secluded from unskillful qualities, enters and remains in the first absorption …",
+          "second absorption …",
+          "third absorption …",
+          "fourth absorption.",
+          "This is called the pleasure of renunciation, the pleasure of seclusion, the pleasure of peace, the pleasure of awakening. Such pleasure should be cultivated and developed, and should not be feared, I say."
+        ]
+      ],
+      "excerpt": [
+        "This is called the pleasure of renunciation, the pleasure of seclusion, the pleasure of peace, the pleasure of awakening. Such pleasure should be cultivated and developed, and should not be feared, I say."
+      ],
+      "highlight": "Such pleasure should be cultivated and developed, and should not be feared, I say",
+      "question": "Did you feel any pleasure today that came from peace and quiet rather than the senses? Were you wary of it, or could you let yourself enjoy it?",
+      "url": "https://suttacentral.net/mn66/en/sujato"
+    },
+    {
+      "id": "mn66-simile-quail-2",
+      "ref": "MN 66",
+      "title": "The Simile of the Quail",
+      "uid": "mn66",
+      "ranges": [
+        {
+          "start": "16.5",
+          "end": "16.13"
+        }
+      ],
+      "blocks": [
+        [
+          "Suppose there was an iron cauldron that had been heated all day, and a person let two or three drops of water fall onto it.",
+          "Slowly the drops fall, but then they quickly dry up and evaporate.",
+          "In the same way, take an individual practicing to give up and let go of attachments.",
+          "As they do so, memories and thoughts connected with attachments beset them every so often, due to the loss of mindfulness.",
+          "Slowly mindfulness arises,",
+          "but then they quickly give up, dispel, eliminate, and obliterate those thoughts.",
+          "I also call this individual ‘fettered’, not ‘detached’.",
+          "Why is that?",
+          "Because I understand the disparity of faculties as it applies to this individual."
+        ]
+      ],
+      "excerpt": [
+        "Suppose there was an iron cauldron that had been heated all day, and a person let two or three drops of water fall onto it.",
+        "Slowly the drops fall, but then they quickly dry up and evaporate.",
+        "In the same way, take an individual practicing to give up and let go of attachments."
+      ],
+      "highlight": "memories and thoughts connected with attachments beset them every so often, due to the loss of mindfulness",
+      "question": "Which thought of something you're attached to came back today? How quickly did you notice it and let it go?",
+      "url": "https://suttacentral.net/mn66/en/sujato"
+    },
+    {
+      "id": "sn15.3-tears",
+      "ref": "SN 15.3",
+      "title": "Tears",
+      "uid": "sn15.3",
+      "ranges": [
+        {
+          "start": "1.3",
+          "end": "2.12"
+        }
+      ],
+      "blocks": [
+        [
+          "No first point is found of sentient beings roaming and transmigrating, shrouded by ignorance and fettered by craving.",
+          "What do you think? Which is more: the flow of tears you’ve shed while roaming and transmigrating for such a very long time—weeping and wailing from being coupled with the unloved and separated from the loved—or the water in the four oceans?”",
+          "“As we understand the Buddha’s teaching, the flow of tears we’ve shed while roaming and transmigrating is more than the water in the four oceans.”",
+          "“Good, good, mendicants! It’s good that you understand my teaching like this.",
+          "The flow of tears you’ve shed while roaming and transmigrating is indeed more than the water in the four oceans.",
+          "For a long time you’ve undergone the death of a mother …",
+          "father …",
+          "brother …",
+          "sister …",
+          "son …",
+          "daughter …",
+          "loss of relatives …",
+          "loss of wealth …",
+          "or loss through illness. From being coupled with the unloved and separated from the loved, the flow of tears you’ve shed while roaming and transmigrating is indeed more than the water in the four oceans."
+        ]
+      ],
+      "excerpt": [
+        "What do you think? Which is more: the flow of tears you’ve shed while roaming and transmigrating for such a very long time—weeping and wailing from being coupled with the unloved and separated from the loved—or the water in the four oceans?"
+      ],
+      "highlight": "tears you’ve shed while roaming and transmigrating is indeed more than the water in the four oceans",
+      "question": "What sadness came up today from being apart from someone you love, or stuck with what you don't? How did you hold it?",
+      "url": "https://suttacentral.net/sn15.3/en/sujato"
+    },
+    {
+      "id": "sn3.1-young",
+      "ref": "SN 3.1",
+      "title": "Young",
+      "uid": "sn3.1",
+      "ranges": [
+        {
+          "start": "3.1",
+          "end": "3.7"
+        },
+        {
+          "start": "5.1",
+          "end": "6.3"
+        },
+        {
+          "start": "8.1",
+          "end": "8.4"
+        },
+        {
+          "start": "9.1",
+          "end": "9.4"
+        },
+        {
+          "start": "12.1",
+          "end": "12.4"
+        }
+      ],
+      "blocks": [
+        [
+          "Great king, these four things should not be looked down upon or disparaged because they are young.",
+          "What four?",
+          "An aristocrat,",
+          "a serpent,",
+          "a fire,",
+          "and a mendicant.",
+          "These four things should not be looked down upon or disparaged because they are young.”"
+        ],
+        [
+          "“A man should not despise",
+          "an aristocrat of impeccable lineage,",
+          "high-born and famous,",
+          "just because they’re young.",
+          "For it’s possible that that lord of mankind,",
+          "as aristocrat, will gain the throne.",
+          "And in his anger he’ll execute a royal punishment,"
+        ],
+        [
+          "With its rainbow of colors,",
+          "the serpent of fiery breath glides along.",
+          "It lashes out and bites the fool,",
+          "both men and women alike."
+        ],
+        [
+          "A fire devours a vast amount,",
+          "a conflagration with a blackened trail.",
+          "A man should not look down on it",
+          "just because it’s young."
+        ],
+        [
+          "But if a mendicant endowed with ethics",
+          "burns you with their power,",
+          "you’ll have no children or livestock,",
+          "nor will your heirs find wealth."
+        ]
+      ],
+      "excerpt": [
+        "An aristocrat,",
+        "a serpent,",
+        "a fire,",
+        "and a mendicant.",
+        "These four things should not be looked down upon or disparaged because they are young."
+      ],
+      "highlight": "should not be looked down upon or disparaged because they are young",
+      "question": "Did you look down on someone or something today because it seemed young or small? What might you have missed?",
+      "url": "https://suttacentral.net/sn3.1/en/sujato"
+    },
+    {
+      "id": "sn3.19-childless-1st",
+      "ref": "SN 3.19",
+      "title": "Childless (1st)",
+      "uid": "sn3.19",
+      "ranges": [
+        {
+          "start": "5.1",
+          "end": "6.6"
+        }
+      ],
+      "blocks": [
+        [
+          "When a true person has acquired notable wealth they make themselves happy and pleased. And they make their mother and father, partners and children, bondservants, workers, and staff, and friends and colleagues happy and pleased. And they establish an uplifting religious donation for ascetics and brahmins that’s conducive to heaven, ripens in happiness, and leads to heaven.",
+          "Because they make proper use of that wealth, rulers or bandits don’t take it, fire doesn’t consume it, flood doesn’t sweep it away, and unloved heirs don’t take it.",
+          "Since that wealth is properly utilized, it’s used, not wasted.",
+          "Suppose there was a lotus pond not far from a town or village with clear, sweet, cool water, clean, with smooth banks, delightful.",
+          "And people collected it and drank it and bathed in it and used it for their own purpose.",
+          "Since that water is properly utilized, it’s used, not wasted.",
+          "In the same way, when a true person has acquired notable wealth …",
+          "it’s used, not wasted."
+        ]
+      ],
+      "excerpt": [
+        "Because they make proper use of that wealth, rulers or bandits don’t take it, fire doesn’t consume it, flood doesn’t sweep it away, and unloved heirs don’t take it.",
+        "Since that wealth is properly utilized, it’s used, not wasted."
+      ],
+      "highlight": "they make themselves happy and pleased.",
+      "question": "How did you use what you have today, for yourself and for others? Was anything left unused that could have made someone happy?",
+      "url": "https://suttacentral.net/sn3.19/en/sujato"
+    },
+    {
+      "id": "sn35.241-simile-tree-trunk",
+      "ref": "SN 35.241",
+      "title": "The Simile of the Tree Trunk (1st)",
+      "uid": "sn35.241",
+      "ranges": [
+        {
+          "start": "1.4",
+          "end": "2.5"
+        }
+      ],
+      "blocks": [
+        [
+          "“Mendicants, do you see that large tree trunk being carried along by the current of the Ganges River?”",
+          "“Yes, sir.”",
+          "“Mendicants, assume that that tree trunk doesn’t drift toward the near shore or the far shore, or sink in the middle, or get stranded on high ground. And assume that it doesn’t get taken by humans or non-humans or caught up in a whirlpool, and that it doesn’t rot away.",
+          "In that case, that tree trunk will slant, slope, and incline toward the ocean.",
+          "Why is that?",
+          "Because the current of the Ganges River slants, slopes, and inclines toward the ocean.",
+          "In the same way, assume that you don’t drift toward the near shore or the far shore, or sink in the middle, or get stranded on high ground. And assume that you don’t get taken by humans or non-humans or caught up in a whirlpool, and that you don’t rot away.",
+          "In that case, you will slant, slope, and incline toward extinguishment.",
+          "Why is that?",
+          "Because right view slants, slopes, and inclines toward extinguishment.”"
+        ]
+      ],
+      "excerpt": [
+        "In that case, you will slant, slope, and incline toward extinguishment.",
+        "Why is that?",
+        "Because right view slants, slopes, and inclines toward extinguishment."
+      ],
+      "highlight": "right view slants, slopes, and inclines toward extinguishment",
+      "question": "What pulled you off course today, like a log stranded on a bank or caught in a whirlpool? What kept you moving with the current?",
+      "url": "https://suttacentral.net/sn35.241/en/sujato"
+    },
+    {
+      "id": "sn48.10-analysis-2nd",
+      "ref": "SN 48.10",
+      "title": "Analysis (2nd)",
+      "uid": "sn48.10",
+      "ranges": [
+        {
+          "start": "2.1",
+          "end": "2.7"
+        }
+      ],
+      "blocks": [
+        [
+          "And what is the faculty of energy?",
+          "It’s when a noble disciple lives with energy roused up for giving up unskillful qualities and embracing skillful qualities. They’re strong, staunchly vigorous, not slacking off when it comes to developing skillful qualities.",
+          "They generate enthusiasm, try, make an effort, exert the mind, and strive so that bad, unskillful qualities don’t arise.",
+          "They generate enthusiasm, try, make an effort, exert the mind, and strive so that bad, unskillful qualities that have arisen are given up.",
+          "They generate enthusiasm, try, make an effort, exert the mind, and strive so that skillful qualities arise.",
+          "They generate enthusiasm, try, make an effort, exert the mind, and strive so that skillful qualities that have arisen remain, are not lost, but increase, mature, and are fully developed.",
+          "This is called the faculty of energy."
+        ]
+      ],
+      "excerpt": [
+        "And what is the faculty of energy?",
+        "It’s when a noble disciple lives with energy roused up for giving up unskillful qualities and embracing skillful qualities. They’re strong, staunchly vigorous, not slacking off when it comes to developing skillful qualities."
+      ],
+      "highlight": "strong, staunchly vigorous, not slacking off when it comes to developing skillful qualities.",
+      "question": "Where did you put real effort into developing skillful qualities, and reducing unskillful qualities?",
+      "url": "https://suttacentral.net/sn48.10/en/sujato"
+    },
+    {
+      "id": "sn56.29-should-be-completely",
+      "ref": "SN 56.29",
+      "title": "Should Be Completely Understood",
+      "uid": "sn56.29",
+      "ranges": [
+        {
+          "start": "1.3",
+          "end": "3.1"
+        }
+      ],
+      "blocks": [
+        [
+          "The noble truths of suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering.",
+          "These are the four noble truths.",
+          "Of these four noble truths, there is one to be completely understood, one to be given up, one to be realized, and one to be developed.",
+          "And which noble truth should be completely understood?",
+          "The noble truth of suffering should be completely understood. The noble truth of the origin of suffering should be given up. The noble truth of the cessation of suffering should be realized. The noble truth of the practice that leads to the cessation of suffering should be developed.",
+          "That’s why you should practice meditation …"
+        ]
+      ],
+      "excerpt": [
+        "The noble truth of suffering should be completely understood. The noble truth of the origin of suffering should be given up. The noble truth of the cessation of suffering should be realized. The noble truth of the practice that leads to the cessation of suffering should be developed."
+      ],
+      "highlight": "completely understood, one to be given up, one to be realized, and one to be developed",
+      "question": "What suffering did you meet today, and did you try to fully understand it? What craving behind that suffering could you give up?",
+      "url": "https://suttacentral.net/sn56.29/en/sujato"
+    },
+    {
+      "id": "an10.60-girimananda",
+      "ref": "AN 10.60",
+      "title": "With Girimānanda",
+      "uid": "an10.60",
+      "ranges": [
+        {
+          "start": "1.3",
+          "end": "3.2"
+        }
+      ],
+      "blocks": [
+        [
+          "Then Venerable Ānanda went up to the Buddha, bowed, sat down to one side, and said to him:",
+          "“Sir, Venerable Girimānanda is sick, suffering, gravely ill.",
+          "Sir, please go to Venerable Girimānanda out of sympathy.”",
+          "“Ānanda, if you were to recite to the mendicant Girimānanda these ten perceptions, it’s possible that after hearing them his illness will die down on the spot.",
+          "What ten?",
+          "The perceptions of impermanence, not-self, ugliness, drawbacks, giving up, fading away, cessation, dissatisfaction with the whole world, impermanence of all conditions, and mindfulness of breathing."
+        ]
+      ],
+      "excerpt": [
+        "The perceptions of impermanence, not-self, ugliness, drawbacks, giving up, fading away, cessation, dissatisfaction with the whole world, impermanence of all conditions, and mindfulness of breathing."
+      ],
+      "highlight": "hese ten perceptions, it’s possible that after hearing them his illness will die down on the spot",
+      "question": "Which of these ten perceptions came to you naturally today? Which might help you most with what you're carrying now?",
+      "url": "https://suttacentral.net/an10.60/en/sujato"
+    },
+    {
+      "id": "an10.72-thorns",
+      "ref": "AN 10.72",
+      "title": "Thorns",
+      "uid": "an10.72",
+      "ranges": [
+        {
+          "start": "5.1",
+          "end": "7.2"
+        }
+      ],
+      "blocks": [
+        [
+          "Good, good, mendicants! It’s just as those great disciples have so rightly explained. I have said that sound is a thorn to absorption.",
+          "Mendicants, there are these ten thorns.",
+          "What ten?",
+          "Relishing company is a thorn for someone who loves seclusion. Focusing on the feature of beauty is a thorn for someone pursuing the meditation on the feature of ugliness. Seeing shows is a thorn to someone restraining the senses. Lingering in the neighborhood of females is a thorn to chastity. Sound is a thorn to the first absorption. Placing the mind and keeping it connected are a thorn to the second absorption. Rapture is a thorn to the third absorption. Breathing is a thorn to the fourth absorption. Perception and feeling are a thorn to the attainment of the cessation of perception and feeling. Greed, hate, and delusion are thorns.",
+          "Mendicants, live free of thorns!",
+          "Live rid of thorns!"
+        ]
+      ],
+      "excerpt": [
+        "Good, good, mendicants! It’s just as those great disciples have so rightly explained. I have said that sound is a thorn to absorption."
+      ],
+      "highlight": "sound is a thorn to absorption",
+      "question": "What was a thorn to your peace today: company, noise, screens, or something else? How did you deal with it?",
+      "url": "https://suttacentral.net/an10.72/en/sujato"
+    },
+    {
+      "id": "an2.118-129-chapter-hopes-that",
+      "ref": "An 2.119",
+      "title": "The Chapter on Hopes That Are Hard to Give Up",
+      "uid": "an2.118-129",
+      "ranges": [
+        {
+          "start": "an2.119:1.1",
+          "end": "an2.119:1.3"
+        }
+      ],
+      "blocks": [
+        [
+          "These two individuals are rare in the world.",
+          "What two?",
+          "One who takes the initiative, and one who is grateful and thankful."
+        ]
+      ],
+      "excerpt": [
+        "One who takes the initiative, and one who is grateful and thankful."
+      ],
+      "highlight": "takes the initiative, and one who is grateful and thankful",
+      "question": "Who did something for you today without being asked? Did you let them know you were grateful?",
+      "url": "https://suttacentral.net/an2.118-129/en/sujato"
+    },
+    {
+      "id": "an3.101-panner",
+      "ref": "AN 3.101",
+      "title": "A Panner",
+      "uid": "an3.101",
+      "ranges": [
+        {
+          "start": "1.8",
+          "end": "2.1"
+        },
+        {
+          "start": "2.3",
+          "end": "2.5"
+        }
+      ],
+      "blocks": [
+        [
+          "A goldsmith or their apprentice places the native gold in a crucible where they blow, melt, and smelt it.",
+          "Still the native gold is not settled and the dross is not totally gone. It’s not pliable, workable, or radiant, but is brittle and not completely ready for working.",
+          "But the goldsmith keeps on blowing, melting, and smelting it.",
+          "The native gold becomes pliable, workable, and radiant, not brittle, and ready to be worked.",
+          "Then the goldsmith can successfully create any kind of ornament they want, whether a bracelet, earrings, a necklace, or a golden garland.",
+          "In the same way, a mendicant who is committed to the higher mind has coarse corruptions: bad bodily, verbal, and mental conduct. A sincere, proficient mendicant gives these up, dispels, eliminates, and obliterates them."
+        ],
+        [
+          "When they’ve been given up and eliminated, there are fine corruptions: thoughts of family, country, and status. A sincere, proficient mendicant gives these up, dispels, eliminates, and obliterates them.",
+          "When they’ve been given up and eliminated, only thoughts about the teaching are left.",
+          "That immersion is not peaceful or sublime or tranquil or unified, but is held in place by forceful suppression."
+        ]
+      ],
+      "excerpt": [
+        "When they’ve been given up and eliminated, only thoughts about the teaching are left.",
+        "That immersion is not peaceful or sublime or tranquil or unified, but is held in place by forceful suppression."
+      ],
+      "highlight": "only thoughts about the teaching are left.",
+      "question": "What coarse fault did you notice in yourself today, in deed or word? Once it calmed, what finer thoughts were left: of family, home or status?",
+      "url": "https://suttacentral.net/an3.101/en/sujato"
+    },
+    {
+      "id": "an3.36-messengers-gods",
+      "ref": "AN 3.36",
+      "title": "Messengers of the Gods",
+      "uid": "an3.36",
+      "ranges": [
+        {
+          "start": "3.1",
+          "end": "4.5"
+        }
+      ],
+      "blocks": [
+        [
+          "King Yama says to them,",
+          "‘My man, did you not see among human beings an elderly woman or a man—eighty, ninety, or a hundred years old—bent double, crooked, leaning on a staff, trembling as they walk, ailing, past their prime, with teeth broken, hair grey and scanty or bald, skin wrinkled, and limbs blotchy?’",
+          "They say,",
+          "‘I saw that, sir.’",
+          "King Yama says to them,",
+          "‘My man, did it not occur to you—being sensible and mature—",
+          "“I, too, am liable to grow old. I’m not exempt from old age. I’d better do good by way of body, speech, and mind”?’",
+          "They say,",
+          "‘I couldn’t, sir. I was negligent.’"
+        ]
+      ],
+      "excerpt": [
+        "‘My man, did you not see among human beings an elderly woman or a man—eighty, ninety, or a hundred years old—bent double, crooked, leaning on a staff, trembling as they walk, ailing, past their prime, with teeth broken, hair grey and scanty or bald, skin wrinkled, and limbs blotchy?’",
+        "They say,"
+      ],
+      "highlight": "liable to grow old. I’m not exempt from old age. I’d better do good by way of body, speech, and mind",
+      "question": "Did you see someone old or frail today? Did it remind you to do good while you can?",
+      "url": "https://suttacentral.net/an3.36/en/sujato"
+    },
+    {
+      "id": "an3.39-delicate-lifestyle",
+      "ref": "AN 3.39",
+      "title": "A Delicate Lifestyle",
+      "uid": "an3.39",
+      "ranges": [
+        {
+          "start": "6.1",
+          "end": "6.7"
+        }
+      ],
+      "blocks": [
+        [
+          "There are these three vanities.",
+          "What three?",
+          "The vanity of youth, of health, and of life.",
+          "Intoxicated with the vanity of youth, an unlearned ordinary person does bad things by way of body, speech, and mind.",
+          "When their body breaks up, after death, they’re reborn in a place of loss, a bad place, the underworld, hell.",
+          "Intoxicated with the vanity of health …",
+          "Intoxicated with the vanity of life, an unlearned ordinary person does bad things by way of body, speech, and mind."
+        ]
+      ],
+      "excerpt": [
+        "There are these three vanities.",
+        "What three?",
+        "The vanity of youth, of health, and of life.",
+        "Intoxicated with the vanity of youth, an unlearned ordinary person does bad things by way of body, speech, and mind."
+      ],
+      "highlight": "The vanity of youth, of health, and of life",
+      "question": "Where did you take your youth, health or life for granted today? Did it lead you to anything careless?",
+      "url": "https://suttacentral.net/an3.39/en/sujato"
+    },
+    {
+      "id": "an3.39-delicate-lifestyle-2",
+      "ref": "AN 3.39",
+      "title": "A Delicate Lifestyle",
+      "uid": "an3.39",
+      "ranges": [
+        {
+          "start": "1.2",
+          "end": "2.3"
+        }
+      ],
+      "blocks": [
+        [
+          "In my father’s home, lotus ponds were made just for me.",
+          "In some, blue water lilies blossomed, while in others, there were pink or white lotuses, just for my benefit.",
+          "I only used sandalwood from Kāsi, and my turbans, jackets, sarongs, and upper robes also came from Kāsi.",
+          "And a white parasol was held over me night and day, with the thought:",
+          "‘Don’t let cold, heat, grass, dust, or damp bother him.’",
+          "I had three stilt longhouses—one for the winter, one for the summer, and one for the rainy season.",
+          "I stayed in a stilt longhouse without coming downstairs for the four months of the rainy season, where I was entertained by musicians—none of them men.",
+          "While the bondservants, workers, and staff in other houses are given sour gruel with false black pepper to eat, in my father’s home they are given fine rice with meat."
+        ]
+      ],
+      "excerpt": [
+        "While the bondservants, workers, and staff in other houses are given sour gruel with false black pepper to eat, in my father’s home they are given fine rice with meat."
+      ],
+      "highlight": "in my father’s home they are given fine rice with meat",
+      "question": "What comforts did you enjoy today that others go without? Did you notice them?",
+      "url": "https://suttacentral.net/an3.39/en/sujato"
+    },
+    {
+      "id": "an3.55-quenched",
+      "ref": "AN 3.55",
+      "title": "Quenched",
+      "uid": "an3.55",
+      "ranges": [
+        {
+          "start": "1.2",
+          "end": "2.3"
+        }
+      ],
+      "blocks": [
+        [
+          "Worthy Gotama, they say that ‘extinguishment is apparent in the present life’.",
+          "In what way is extinguishment apparent in the present life, immediately effective, inviting inspection, relevant, so that sensible people can know it for themselves?”",
+          "“A greedy person, overcome by greed, intends to hurt themselves, hurt others, and hurt both. They experience mental pain and sadness.",
+          "When greed has been given up, they don’t intend to hurt themselves, hurt others, and hurt both. They don’t experience mental pain and sadness.",
+          "This is how extinguishment is apparent in the present life."
+        ]
+      ],
+      "excerpt": [
+        "When greed has been given up, they don’t intend to hurt themselves, hurt others, and hurt both. They don’t experience mental pain and sadness.",
+        "This is how extinguishment is apparent in the present life."
+      ],
+      "highlight": "they don’t intend to hurt themselves, hurt others, and hurt both.",
+      "question": "When did greed lead you towards something that could hurt you or someone else today? What was it like when the greed let go?",
+      "url": "https://suttacentral.net/an3.55/en/sujato"
+    },
+    {
+      "id": "an3.57-vacchagotta",
+      "ref": "AN 3.57",
+      "title": "With Vacchagotta",
+      "uid": "an3.57",
+      "ranges": [
+        {
+          "start": "2.8",
+          "end": "3.4"
+        }
+      ],
+      "blocks": [
+        [
+          "The giver is obstructed from making merit. The receiver is obstructed from getting what is offered. And they’ve already broken and damaged themselves.",
+          "Anyone who prevents another from giving makes an obstacle and a roadblock for these three individuals.",
+          "Vaccha, this is what I say:",
+          "‘You even make merit by tipping out dish-washing water in a cesspool or a sump with living creatures in it, thinking,",
+          "“May any creatures here be nourished!”’",
+          "How much more then for human beings!"
+        ]
+      ],
+      "excerpt": [
+        "Vaccha, this is what I say:",
+        "‘You even make merit by tipping out dish-washing water in a cesspool or a sump with living creatures in it, thinking,",
+        "“May any creatures here be nourished!”’",
+        "How much more then for human beings!"
+      ],
+      "highlight": "Anyone who prevents another from giving makes an obstacle and a roadblock for these three individuals.",
+      "question": "Did you encourage or hold back anyone's generosity today, your own included? What small gift did you give?",
+      "url": "https://suttacentral.net/an3.57/en/sujato"
+    },
+    {
+      "id": "an4.29-footprints-dhamma",
+      "ref": "AN 4.29",
+      "title": "Footprints of the Dhamma",
+      "uid": "an4.29",
+      "ranges": [
+        {
+          "start": "1.3",
+          "end": "4.2"
+        }
+      ],
+      "blocks": [
+        [
+          "Contentment, good will, right mindfulness, and right immersion.",
+          "These four footprints of the Dhamma are primordial, long-standing, customary, and traditional. They are uncorrupted, as they have been since the beginning. They’re not being corrupted now nor will they be. Sensible ascetics and brahmins don’t look down on them."
+        ]
+      ],
+      "excerpt": [
+        "Contentment, good will, right mindfulness, and right immersion.",
+        "These four footprints of the Dhamma are primordial, long-standing, customary, and traditional. They are uncorrupted, as they have been since the beginning. They’re not being corrupted now nor will they be. Sensible ascetics and brahmins don’t look down on them."
+      ],
+      "highlight": "Contentment, good will, right mindfulness, and right immersion",
+      "question": "Which footprint of the Dhamma did you follow today: contentment, good will, mindfulness or immersion? Which was hardest to find?",
+      "url": "https://suttacentral.net/an4.29/en/sujato"
+    },
+    {
+      "id": "an4.62-debtlessness",
+      "ref": "AN 4.62",
+      "title": "Debtlessness",
+      "uid": "an4.62",
+      "ranges": [
+        {
+          "start": "2.1",
+          "end": "2.3"
+        }
+      ],
+      "blocks": [
+        [
+          "Householder, these four kinds of happiness can be earned by a layperson who enjoys sensual pleasures, depending on time and occasion.",
+          "What four?",
+          "The happiness of ownership, using wealth, debtlessness, and blamelessness."
+        ]
+      ],
+      "excerpt": [
+        "Householder, these four kinds of happiness can be earned by a layperson who enjoys sensual pleasures, depending on time and occasion.",
+        "What four?",
+        "The happiness of ownership, using wealth, debtlessness, and blamelessness."
+      ],
+      "highlight": "happiness of ownership, using wealth, debtlessness, and blamelessness",
+      "question": "Which lay happiness did you feel today: of owning, of using wealth well, of owing nothing, or of being blameless? Which do you value most?",
+      "url": "https://suttacentral.net/an4.62/en/sujato"
+    },
+    {
+      "id": "an5.161-getting-rid-resentment",
+      "ref": "AN 5.161",
+      "title": "Getting Rid of Resentment (1st)",
+      "uid": "an5.161",
+      "ranges": [
+        {
+          "start": "1.11",
+          "end": "1.14"
+        }
+      ],
+      "blocks": [
+        [
+          "You should focus on the ownership of deeds regarding that individual:",
+          "‘This venerable is the owner of their deeds and heir to their deeds. Deeds are their womb, their relative, and their refuge.",
+          "They shall be the heir of whatever deeds they do, whether good or bad.’",
+          "That’s how to get rid of resentment for that individual."
+        ]
+      ],
+      "excerpt": [
+        "You should focus on the ownership of deeds regarding that individual:",
+        "‘This venerable is the owner of their deeds and heir to their deeds. Deeds are their womb, their relative, and their refuge.",
+        "They shall be the heir of whatever deeds they do, whether good or bad.’",
+        "That’s how to get rid of resentment for that individual."
+      ],
+      "highlight": "They shall be the heir of whatever deeds they do, whether good or bad",
+      "question": "Who did you feel resentment towards today? What changes when you remember that they own the kamma of their actions, not you?",
+      "url": "https://suttacentral.net/an5.161/en/sujato"
+    },
+    {
+      "id": "an5.42-true-person",
+      "ref": "AN 5.42",
+      "title": "A True Person",
+      "uid": "an5.42",
+      "ranges": [
+        {
+          "start": "1.1",
+          "end": "2.1"
+        }
+      ],
+      "blocks": [
+        [
+          "Mendicants, a true person is born in a family for the benefit, welfare, and happiness of the people.",
+          "For the benefit, welfare, and happiness of mother and father;",
+          "children and partners;",
+          "bondservants, workers, and staff;",
+          "friends and colleagues;",
+          "and ascetics and brahmins.",
+          "It’s like a great rain cloud, which nourishes all the crops for the benefit, welfare, and happiness of the people."
+        ]
+      ],
+      "excerpt": [
+        "Mendicants, a true person is born in a family for the benefit, welfare, and happiness of the people.",
+        "For the benefit, welfare, and happiness of mother and father;",
+        "children and partners;",
+        "bondservants, workers, and staff;",
+        "friends and colleagues;"
+      ],
+      "highlight": "great rain cloud, which nourishes all the crops for the benefit, welfare, and happiness of the people",
+      "question": "Whose welfare of the people around you did you serve today, like a rain cloud nourishing crops? Who could you nourish tomorrow?",
+      "url": "https://suttacentral.net/an5.42/en/sujato"
+    },
+    {
+      "id": "an7.7-ugga",
+      "ref": "AN 7.7",
+      "title": "With Ugga",
+      "uid": "an7.7",
+      "ranges": [
+        {
+          "start": "2.9",
+          "end": "2.10"
+        }
+      ],
+      "blocks": [
+        [
+          "The wealth of faith, ethics, conscience, prudence, learning, generosity, and wisdom.",
+          "There are these seven kinds of wealth that fire, water, rulers, thieves, and unloved heirs can’t take a share of."
+        ]
+      ],
+      "excerpt": [
+        "The wealth of faith, ethics, conscience, prudence, learning, generosity, and wisdom.",
+        "There are these seven kinds of wealth that fire, water, rulers, thieves, and unloved heirs can’t take a share of."
+      ],
+      "highlight": "wealth of faith, ethics, conscience, prudence, learning, generosity, and wisdom",
+      "question": "Which of the seven kinds of wealth did you add to today: faith, ethics, conscience, prudence, learning, generosity or wisdom? Which did you neglect?",
+      "url": "https://suttacentral.net/an7.7/en/sujato"
+    },
+    {
+      "id": "an8.6-worldly-conditions-2nd",
+      "ref": "AN 8.6",
+      "title": "Worldly Conditions (2nd)",
+      "uid": "an8.6",
+      "ranges": [
+        {
+          "start": "1.3",
+          "end": "1.4"
+        },
+        {
+          "start": "3.4",
+          "end": "3.4"
+        },
+        {
+          "start": "3.15",
+          "end": "4.1"
+        },
+        {
+          "start": "5.1",
+          "end": "5.4"
+        },
+        {
+          "start": "6.1",
+          "end": "6.6"
+        }
+      ],
+      "blocks": [
+        [
+          "Gain and loss, fame and disgrace, blame and praise, pleasure and pain.",
+          "These eight worldly conditions revolve around the world, and the world revolves around these eight worldly conditions."
+        ],
+        [
+          "“Mendicants, an unlearned ordinary person encounters gain."
+        ],
+        [
+          "They don’t reflect:",
+          "‘I’ve encountered this pain.",
+          "It’s impermanent, suffering, and perishable.’ They don’t truly understand it.",
+          "So gain and loss, fame and disgrace, blame and praise, and pleasure and pain occupy their mind."
+        ],
+        [
+          "A learned noble disciple encounters gain.",
+          "They reflect:",
+          "‘I’ve encountered this gain.",
+          "It’s impermanent, suffering, and perishable.’ They truly understand it."
+        ],
+        [
+          "So gain and loss, fame and disgrace, blame and praise, and pleasure and pain don’t occupy their mind.",
+          "They don’t favor gain or oppose loss.",
+          "They don’t favor fame or oppose disgrace.",
+          "They don’t favor praise or oppose blame.",
+          "They don’t favor pleasure or oppose pain.",
+          "Having given up favoring and opposing, they’re freed from rebirth, old age, and death, from sorrow, lamentation, pain, sadness, and distress."
+        ]
+      ],
+      "excerpt": [
+        "Gain and loss, fame and disgrace, blame and praise, pleasure and pain.",
+        "These eight worldly conditions revolve around the world, and the world revolves around these eight worldly conditions."
+      ],
+      "highlight": "Gain and loss, fame and disgrace, blame and praise, pleasure and pain",
+      "question": "Which worldly condition came your way today: gain or loss, fame or disgrace, blame or praise, pleasure or pain? Did it take over your mind, or could you see it passing?",
+      "url": "https://suttacentral.net/an8.6/en/sujato"
+    },
+    {
+      "id": "an8.81-mindfulness-situational-awareness",
+      "ref": "AN 8.81",
+      "title": "Mindfulness and Situational Awareness",
+      "uid": "an8.81",
+      "ranges": [
+        {
+          "start": "2.1",
+          "end": "2.7"
+        }
+      ],
+      "blocks": [
+        [
+          "When there is mindfulness and situational awareness, one who has fulfilled mindfulness and situational awareness has fulfilled a vital condition for conscience and prudence.",
+          "When there is conscience and prudence, one who has fulfilled conscience and prudence has fulfilled a vital condition for sense restraint.",
+          "When there is sense restraint, one who has fulfilled sense restraint has fulfilled a vital condition for ethical conduct.",
+          "When there is ethical conduct, one who has fulfilled ethical conduct has fulfilled a vital condition for right immersion.",
+          "When there is right immersion, one who has fulfilled right immersion has fulfilled a vital condition for true knowledge and vision.",
+          "When there is true knowledge and vision, one who has fulfilled true knowledge and vision has fulfilled a vital condition for disillusionment and dispassion.",
+          "When there is disillusionment and dispassion, one who has fulfilled disillusionment and dispassion has fulfilled a vital condition for knowledge and vision of freedom."
+        ]
+      ],
+      "excerpt": [
+        "When there is sense restraint, one who has fulfilled sense restraint has fulfilled a vital condition for ethical conduct.",
+        "When there is ethical conduct, one who has fulfilled ethical conduct has fulfilled a vital condition for right immersion."
+      ],
+      "highlight": "one who has fulfilled ethical conduct has fulfilled a vital condition for right immersion",
+      "question": "Where did mindfulness help you act well today? Where did a lapse in mindfulness lead to something you regret?",
+      "url": "https://suttacentral.net/an8.81/en/sujato"
+    },
+    {
+      "id": "an9.5-powers",
+      "ref": "AN 9.5",
+      "title": "Powers",
+      "uid": "an9.5",
+      "ranges": [
+        {
+          "start": "4.1",
+          "end": "4.5"
+        }
+      ],
+      "blocks": [
+        [
+          "And what is the power of inclusiveness?",
+          "There are these four ways of being inclusive.",
+          "Giving, kindly words, taking care, and equality.",
+          "The best of gifts is the gift of the teaching.",
+          "The best sort of kindly speech is to teach the Dhamma again and again to someone who is engaged and who actively listens."
+        ]
+      ],
+      "excerpt": [
+        "And what is the power of inclusiveness?",
+        "There are these four ways of being inclusive.",
+        "Giving, kindly words, taking care, and equality.",
+        "The best of gifts is the gift of the teaching.",
+        "The best sort of kindly speech is to teach the Dhamma again and again to someone who is engaged and who actively listens."
+      ],
+      "highlight": "Giving, kindly words, taking care, and equality",
+      "question": "How did you include others today: by giving, kind words, taking care, or treating them as equals? Who did you leave out?",
+      "url": "https://suttacentral.net/an9.5/en/sujato"
+    },
+    {
+      "id": "dhp197-208-15-happiness",
+      "ref": "Dhp 203–204",
+      "title": "15. Happiness",
+      "uid": "dhp197-208",
+      "ranges": [
+        {
+          "start": "dhp203:1",
+          "end": "dhp204:4"
+        }
+      ],
+      "blocks": [
+        [
+          "Hunger is the worst illness,",
+          "conditions are the worst suffering.",
+          "When one has known this as it is,",
+          "extinguishment is the ultimate happiness.",
+          "Health is the ultimate blessing;",
+          "contentment, the ultimate wealth;",
+          "trust is the ultimate family;",
+          "extinguishment, the ultimate happiness."
+        ]
+      ],
+      "excerpt": [
+        "Hunger is the worst illness,",
+        "conditions are the worst suffering.",
+        "When one has known this as it is,",
+        "extinguishment is the ultimate happiness.",
+        "Health is the ultimate blessing;",
+        "contentment, the ultimate wealth;",
+        "trust is the ultimate family;",
+        "extinguishment, the ultimate happiness."
+      ],
+      "highlight": "contentment, the ultimate wealth",
+      "question": "When did you feel content today? What did contentment give you that more things couldn't?",
+      "url": "https://suttacentral.net/dhp197-208/en/sujato"
+    },
+    {
+      "id": "dhp33-43-3-mind",
+      "ref": "Dhp 42–43",
+      "title": "3. The Mind",
+      "uid": "dhp33-43",
+      "ranges": [
+        {
+          "start": "dhp42:1",
+          "end": "dhp43:4"
+        }
+      ],
+      "blocks": [
+        [
+          "A wrongly directed mind",
+          "would do you more harm",
+          "than a hater to the hated,",
+          "or an enemy to their foe.",
+          "A rightly directed mind",
+          "would do you more good",
+          "than your mother or father",
+          "or any other relative."
+        ]
+      ],
+      "excerpt": [
+        "A wrongly directed mind",
+        "would do you more harm",
+        "than a hater to the hated,",
+        "or an enemy to their foe.",
+        "A rightly directed mind",
+        "would do you more good",
+        "than your mother or father",
+        "or any other relative."
+      ],
+      "highlight": "do you more good",
+      "question": "Where did your mind take you today, towards harm or towards good? What helped you direct it well?",
+      "url": "https://suttacentral.net/dhp33-43/en/sujato"
+    },
+    {
+      "id": "mn118-mindfulness-breathing",
+      "ref": "MN 118",
+      "title": "Mindfulness of Breathing",
+      "uid": "mn118",
+      "ranges": [
+        {
+          "start": "16.1",
+          "end": "18.4"
+        }
+      ],
+      "blocks": [
+        [
+          "And how is mindfulness of breathing developed and cultivated to be very fruitful and beneficial?",
+          "It’s when a mendicant—gone to a wilderness, or to the root of a tree, or to an empty hut—sits down cross-legged, sets their body straight, and brings mindfulness to the present.",
+          "Just mindful, they breathe in. Mindful, they breathe out.",
+          "Breathing in heavily they know: ‘I’m breathing in heavily.’ Breathing out heavily they know: ‘I’m breathing out heavily.’",
+          "Breathing in lightly they know: ‘I’m breathing in lightly.’ Breathing out lightly they know: ‘I’m breathing out lightly.’",
+          "They practice like this: ‘I’ll breathe in experiencing the whole body.’ They practice like this: ‘I’ll breathe out experiencing the whole body.’",
+          "They practice like this: ‘I’ll breathe in stilling the physical process.’ They practice like this: ‘I’ll breathe out stilling the physical process.’"
+        ]
+      ],
+      "excerpt": [
+        "And how is mindfulness of breathing developed and cultivated to be very fruitful and beneficial?",
+        "It’s when a mendicant—gone to a wilderness, or to the root of a tree, or to an empty hut—sits down cross-legged, sets their body straight, and brings mindfulness to the present.",
+        "Just mindful, they breathe in. Mindful, they breathe out."
+      ],
+      "highlight": "Just mindful, they breathe in. Mindful, they breathe out.",
+      "question": "Did you notice your breath today? Was it heavy or light, and what was going on at the time?",
+      "url": "https://suttacentral.net/mn118/en/sujato"
+    },
+    {
+      "id": "mn119-mindfulness-body",
+      "ref": "MN 119",
+      "title": "Mindfulness of the Body",
+      "uid": "mn119",
+      "ranges": [
+        {
+          "start": "5.1",
+          "end": "5.5"
+        }
+      ],
+      "blocks": [
+        [
+          "Furthermore, when a mendicant is walking they know: ‘I am walking.’ When standing they know: ‘I am standing.’ When sitting they know: ‘I am sitting.’ And when lying down they know: ‘I am lying down.’",
+          "Whatever posture their body is in, they know it.",
+          "As they meditate like this—diligent, keen, and resolute—memories and thoughts tied to domestic life are given up.",
+          "Their mind becomes stilled internally; it settles, unifies, and becomes immersed in samādhi.",
+          "That too is how a mendicant develops mindfulness of the body."
+        ]
+      ],
+      "excerpt": [
+        "Furthermore, when a mendicant is walking they know: ‘I am walking.’ When standing they know: ‘I am standing.’ When sitting they know: ‘I am sitting.’ And when lying down they know: ‘I am lying down.’",
+        "Whatever posture their body is in, they know it."
+      ],
+      "highlight": "Whatever posture their body is in, they know it.",
+      "question": "Were you aware of your body today as you walked, stood, sat or lay down? What happened to your thoughts when you were?",
+      "url": "https://suttacentral.net/mn119/en/sujato"
+    },
+    {
+      "id": "mn61-advice-rahula-ambalatthika-2",
+      "ref": "MN 61",
+      "title": "Advice to Rāhula at Ambalaṭṭhika",
+      "uid": "mn61",
+      "ranges": [
+        {
+          "start": "8.2",
+          "end": "9.9"
+        }
+      ],
+      "blocks": [
+        [
+          "What is the purpose of a mirror?”",
+          "“It’s for checking your reflection, sir.”",
+          "“In the same way, deeds of body, speech, and mind should be done only after repeated checking.",
+          "When you want to act with the body, you should check on that same deed:",
+          "‘Does this act with the body that I want to do lead to hurting myself, hurting others, or hurting both?",
+          "Is it unskillful, with suffering as its outcome and result?’",
+          "If, while checking in this way, you know:",
+          "‘This act with the body that I want to do leads to hurting myself, hurting others, or hurting both.",
+          "It’s unskillful, with suffering as its outcome and result.’ To the best of your ability, Rāhula, you should not do such a deed.",
+          "But if, while checking in this way, you know:",
+          "‘This act with the body that I want to do doesn’t lead to hurting myself, hurting others, or hurting both.",
+          "It’s skillful, with happiness as its outcome and result.’ Then, Rāhula, you should do such a deed."
+        ]
+      ],
+      "excerpt": [
+        "What is the purpose of a mirror?”",
+        "“It’s for checking your reflection, sir.”",
+        "“In the same way, deeds of body, speech, and mind should be done only after repeated checking."
+      ],
+      "highlight": "deeds of body, speech, and mind should be done only after repeated checking",
+      "question": "Before you acted today, did you check whether it might hurt you or someone else? When would checking first have helped?",
+      "url": "https://suttacentral.net/mn61/en/sujato"
+    },
+    {
+      "id": "sn35.95-malunkyaputta",
+      "ref": "SN 35.95",
+      "title": "Māluṅkyaputta",
+      "uid": "sn35.95",
+      "ranges": [
+        {
+          "start": "10.1",
+          "end": "10.8"
+        },
+        {
+          "start": "24.1",
+          "end": "25.6"
+        }
+      ],
+      "blocks": [
+        [
+          "“In that case, when it comes to things that ought be seen, heard, thought, and known: in the seen will be merely the seen; in the heard will be merely the heard; in the thought will be merely the thought; in the known will be merely the known.",
+          "When this is the case,",
+          "you won’t be ‘by that’.",
+          "When you’re not ‘by that’,",
+          "you won’t be ‘in that’.",
+          "When you’re not ‘in that’,",
+          "you won’t be in this life or the next or in between the two.",
+          "Just this is the end of suffering.”"
+        ],
+        [
+          "There’s no desire for sights",
+          "when you see a sight with mindfulness.",
+          "Experiencing it with a mind free of desire,",
+          "you don’t keep clinging to it.",
+          "Even as you see a sight",
+          "and get familiar with how it feels,",
+          "you wear away, you don’t heap up:",
+          "that’s how to live mindfully.",
+          "Eroding suffering like this,",
+          "you’re said to be in the presence of extinguishment."
+        ]
+      ],
+      "excerpt": [
+        "In that case, when it comes to things that ought be seen, heard, thought, and known: in the seen will be merely the seen; in the heard will be merely the heard; in the thought will be merely the thought; in the known will be merely the known."
+      ],
+      "highlight": "in the seen will be merely the seen",
+      "question": "When did you see or hear something today and add a story to it? What would it have been like to let the seen be merely the seen?",
+      "url": "https://suttacentral.net/sn35.95/en/sujato"
+    },
+    {
+      "id": "sn22.101-adze",
+      "ref": "SN 22.101",
+      "title": "The Adze",
+      "uid": "sn22.101",
+      "ranges": [
+        {
+          "start": "6.1",
+          "end": "6.6"
+        }
+      ],
+      "blocks": [
+        [
+          "Suppose a mason or their apprentice sees the marks of his fingers and thumb on the handle of his adze.",
+          "They don’t know",
+          "how much of the handle was worn away today, how much yesterday, and how much previously.",
+          "They just know what has been worn away.",
+          "In the same way, when a mendicant is committed to development, they don’t know",
+          "how much of the defilements were worn away today, how much yesterday, and how much previously. They just know what has been worn away."
+        ]
+      ],
+      "excerpt": [
+        "Suppose a mason or their apprentice sees the marks of his fingers and thumb on the handle of his adze.",
+        "They don’t know",
+        "how much of the handle was worn away today, how much yesterday, and how much previously.",
+        "They just know what has been worn away."
+      ],
+      "highlight": "They just know what has been worn away",
+      "question": "Is there a habit of mind that has worn away in you over time, without your noticing day by day? What sign of it did you see today?",
+      "url": "https://suttacentral.net/sn22.101/en/sujato"
+    },
+    {
+      "id": "mn129-foolish-astute",
+      "ref": "MN 129",
+      "title": "The Foolish and the Astute",
+      "uid": "mn129",
+      "ranges": [
+        {
+          "start": "24.1",
+          "end": "24.11"
+        }
+      ],
+      "blocks": [
+        [
+          "Mendicants, suppose a person were to throw a yoke with a single hole into the ocean.",
+          "The east wind wafts it west; the west wind wafts it east; the north wind wafts it south; and the south wind wafts it north.",
+          "And there was a one-eyed turtle who popped up once every hundred years.",
+          "What do you think, mendicants?",
+          "Would that one-eyed turtle still poke its neck through the hole in that yoke?”",
+          "“No, sir.",
+          "Only after a very long time, sir, if ever.”",
+          "“That one-eyed turtle would poke its neck through the hole in that yoke sooner than a fool who has fallen to the underworld would be reborn as a human being, I say.",
+          "Why is that?",
+          "Because in that place there’s no principled or moral conduct, and no doing what is good and skillful.",
+          "There they just prey on each other, preying on the weak."
+        ]
+      ],
+      "excerpt": [
+        "And there was a one-eyed turtle who popped up once every hundred years.",
+        "What do you think, mendicants?",
+        "Would that one-eyed turtle still poke its neck through the hole in that yoke?”",
+        "“No, sir.",
+        "Only after a very long time, sir, if ever."
+      ],
+      "highlight": "Because in that place there’s no principled or moral conduct, and no doing what is good and skillful.",
+      "question": "Did you remember today how rare this human life is? What good did you do with it?",
+      "url": "https://suttacentral.net/mn129/en/sujato"
+    },
+    {
+      "id": "mn131-one-fine-night",
+      "ref": "MN 131",
+      "title": "One Fine Night",
+      "uid": "mn131",
+      "ranges": [
+        {
+          "start": "10.1",
+          "end": "10.10"
+        }
+      ],
+      "blocks": [
+        [
+          "Don’t run back to the past,",
+          "don’t anticipate the future.",
+          "What’s past is left behind,",
+          "the future has not arrived;",
+          "and any present phenomenon",
+          "you clearly discern in every case.",
+          "The unfaltering, the unshakable:",
+          "having known that, foster it.",
+          "Today’s the day to keenly work—",
+          "who knows, tomorrow may bring death!"
+        ]
+      ],
+      "excerpt": [
+        "Don’t run back to the past,",
+        "don’t anticipate the future.",
+        "What’s past is left behind,",
+        "the future has not arrived;",
+        "and any present phenomenon",
+        "you clearly discern in every case.",
+        "The unfaltering, the unshakable:",
+        "having known that, foster it.",
+        "Today’s the day to keenly work—",
+        "who knows, tomorrow may bring death!"
+      ],
+      "highlight": "Today’s the day to keenly work",
+      "question": "Where did your mind go today, back to the past or ahead to the future? What did you see clearly in the present?",
+      "url": "https://suttacentral.net/mn131/en/sujato"
+    },
+    {
+      "id": "mn13-longer-discourse-mass",
+      "ref": "MN 13",
+      "title": "The Longer Discourse on the Mass of Suffering",
+      "uid": "mn13",
+      "ranges": [
+        {
+          "start": "6.1",
+          "end": "6.4"
+        }
+      ],
+      "blocks": [
+        [
+          "Mendicants, when wanderers of other religions say this, you should say to them:",
+          "‘But reverends, what’s the gratification, the drawback, and the escape when it comes to sensual pleasures?",
+          "What’s the gratification, the drawback, and the escape when it comes to forms?",
+          "What’s the gratification, the drawback, and the escape when it comes to feelings?’"
+        ]
+      ],
+      "excerpt": [
+        "‘But reverends, what’s the gratification, the drawback, and the escape when it comes to sensual pleasures?",
+        "What’s the gratification, the drawback, and the escape when it comes to forms?",
+        "What’s the gratification, the drawback, and the escape when it comes to feelings?’"
+      ],
+      "highlight": "what’s the gratification, the drawback, and the escape when it comes to sensual pleasures?",
+      "question": "Think of a pleasure you enjoyed today. What was its gratification, what was its drawback, and what would be the escape?",
+      "url": "https://suttacentral.net/mn13/en/sujato"
+    },
+    {
+      "id": "mn125-level-tamed",
+      "ref": "MN 125",
+      "title": "The Level of the Tamed",
+      "uid": "mn125",
+      "ranges": [
+        {
+          "start": "9.1",
+          "end": "9.12"
+        }
+      ],
+      "blocks": [
+        [
+          "Suppose there was a big mountain not far from a town or village.",
+          "And two friends set out from that village or town, lending each other a hand up to the mountain. Once there, one friend would remain at the foot of the mountain, while the other would climb to the peak.",
+          "The one standing at the foot would say to the one at the peak,",
+          "‘My dear, what do you see, standing there at the peak?’",
+          "They’d reply,",
+          "‘Standing at the peak, I see delightful parks, woods, meadows, and lotus ponds!’",
+          "But the other would say,",
+          "‘It’s impossible, it cannot happen that, standing at the peak, you can see delightful parks, woods, meadows, and lotus ponds.’",
+          "So their friend would come down from the peak, take their friend by the arm, and make them climb to the peak. After giving them a while to catch their breath, they’d say,",
+          "‘My dear, what do you see, standing here at the peak?’",
+          "They’d reply,",
+          "‘Standing at the peak, I see delightful parks, woods, meadows, and lotus ponds!’"
+        ]
+      ],
+      "excerpt": [
+        "So their friend would come down from the peak, take their friend by the arm, and make them climb to the peak. After giving them a while to catch their breath, they’d say,",
+        "‘My dear, what do you see, standing here at the peak?’",
+        "They’d reply,",
+        "‘Standing at the peak, I see delightful parks, woods, meadows, and lotus ponds!’"
+      ],
+      "highlight": "take their friend by the arm, and make them climb to the peak",
+      "question": "Is your view obstructed by the mass of delusion, fueled by sensual pleasures rather than renunciation?",
+      "url": "https://suttacentral.net/mn125/en/sujato"
     }
   ]
 }
