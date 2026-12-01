@@ -1,5 +1,5 @@
 1. SCREEN RECORDING
-A screen recording from a physical iPhone is attached: TODO(PJ): attach the video in App Store Connect, or paste its link here.
+A screen recording from a physical iPhone: https://youtu.be/PvYbxD2mqO8
 It starts at launch. It shows onboarding, logging white and black stones on Today, a mind check-in, Review with Daily Review and This week, the Diary tab (Tonight's passage and question, saving an entry, Entries and Passages), the widgets and About.
 Dhamma Diary has no account registration, login or account deletion, no user-generated content shared with other users, and no paid content, in-app purchases or subscriptions, so those flows don't appear.
 
