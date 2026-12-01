@@ -113,6 +113,12 @@
   #seq .moves { display: flex; gap: 4px; }
   #seq .moves button { padding: 3px 8px; }
   #seq input.pos { width: 52px; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 3px 6px; text-align: right; }
+  .draft { color: #e7b27c; border-color: #8a5a2e; }
+  .phone .q.draft-q { border-top-style: dashed; }
+  .phone .draft-tag { font: 600 10px/1 -apple-system, system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #e7b27c; margin-bottom: 6px; }
+  .qhead { display: flex; align-items: center; gap: 8px; justify-content: space-between; }
+  .qhead h3 { margin: 0; }
+  .qhead button { font-size: 12px; padding: 3px 8px; }
   .badge { font-size: 11px; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; margin-left: 6px; }
   .empty-state { color: var(--muted); padding: 40px; text-align: center; }
 </style>
@@ -175,6 +181,8 @@ function sel(key) {
   }
   return S.suttas[key];
 }
+const isDraft = key => { const s = S.suttas[key]; return !!(s && s.questionDraft && s.question.trim()); };
+function setDraft(key, draft) { const s = sel(key); if (draft) s.questionDraft = true; else delete s.questionDraft; save(); render(); }
 const statusOf = key => (S.suttas[key] && S.suttas[key].status) || "";
 function duplicate(key) {
   const uid = uidOf(key), next = Math.max(...keysOf(uid).map(copyNo)) + 1;
@@ -233,7 +241,9 @@ function save() {
   saveTimer = setTimeout(async () => {
     try {
       const res = await fetch("/api/selections", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(S) });
-      $("#save").textContent = res.ok ? "Saved to selections.json" : "Save failed: " + (await res.text());
+      const body = await res.json().catch(() => ({}));
+      if (res.ok) { S.rev = body.rev; $("#save").textContent = "Saved to selections.json"; }
+      else { $("#save").textContent = "Not saved: " + (body.error || res.statusText); $("#save").className = "save warn"; }
     } catch (e) { $("#save").textContent = "Save failed: is server.py running?"; }
   }, 500);
 }
@@ -251,7 +261,8 @@ function render() {
   const all = C.suttas.flatMap(c => keysOf(c.uid));
   for (const k of all) counts[statusOf(k)]++;
   const copies = all.length - C.suttas.length;
-  $("#counts").textContent = `${C.suttas.length} suttas${copies ? ` (+${copies} duplicated)` : ""} · ${counts.include} in the set · ${counts.maybe} maybe · ${counts.skip} skipped · ${counts[""]} to look at`;
+  const drafts = all.filter(isDraft).length;
+  $("#counts").textContent = `${C.suttas.length} suttas${copies ? ` (+${copies} duplicated)` : ""} · ${counts.include} in the set · ${counts.maybe} maybe · ${counts.skip} skipped · ${counts[""]} to look at${drafts ? ` · ${drafts} draft questions not vetted` : ""}`;
   $("#tab-suttas").setAttribute("aria-pressed", view === "suttas");
   $("#tab-seq").setAttribute("aria-pressed", view === "sequence");
   const main = $("#main");
@@ -269,7 +280,7 @@ function visibleKeys() {
   const q = query.trim().toLowerCase();
   return C.suttas.flatMap(c => keysOf(c.uid)).filter(k => {
     const c = cOf(k);
-    return (filter === "all" || statusOf(k) === (filter === "todo" ? "" : filter)) &&
+    return (filter === "all" || (filter === "draft" ? isDraft(k) : statusOf(k) === (filter === "todo" ? "" : filter))) &&
       (!q || `${c.ref} ${c.uid} ${c.title} ${c.mentions.map(m => m.note).join(" ")}`.toLowerCase().includes(q));
   });
 }
@@ -280,10 +291,11 @@ function renderList() {
     oninput: e => { query = e.target.value; const pos = e.target.selectionStart; render(); const i = $("#list input"); i.focus(); i.setSelectionRange(pos, pos); } });
   const items = visibleKeys().map(k => { const c = cOf(k); return h("li", {}, h("button", { "aria-current": k === current, onclick: () => open(k) },
     h("span", { class: "dot " + statusOf(k) }),
-    h("span", {}, label(k), S.suttas[k] && S.suttas[k].shipped ? h("span", { class: "badge" }, "in app") : c.added ? h("span", { class: "badge", title: "Added with “Add sutta”" }, "added") : null, h("span", { class: "title" }, c.title)),
+    h("span", {}, label(k), S.suttas[k] && S.suttas[k].shipped ? h("span", { class: "badge" }, "in app") : c.added ? h("span", { class: "badge", title: "Added with “Add sutta”" }, "added") : null,
+    isDraft(k) ? h("span", { class: "badge draft", title: "Question drafted by Claude, not vetted yet" }, "draft Q") : null, h("span", { class: "title" }, c.title)),
     h("span", { class: "meta", title: "notes mentioning it · words in the sutta" }, `${c.mentions.length}✎ ${c.words}w`))); });
   return h("nav", { id: "list" },
-    h("div", { class: "filters" }, f("all", "All"), f("todo", "To look at"), f("include", "In the set"), f("maybe", "Maybe"), f("skip", "Skipped"), search,
+    h("div", { class: "filters" }, f("all", "All"), f("todo", "To look at"), f("include", "In the set"), f("maybe", "Maybe"), f("skip", "Skipped"), f("draft", "Draft questions"), search,
       h("form", { class: "add", onsubmit: e => { e.preventDefault(); addSutta(e.target.elements.ref.value); } },
         h("input", { type: "text", name: "ref", placeholder: "Add sutta: MN 21, SN 56.11, Snp 1.8", title: "Any sutta with a Sujato translation" }),
         h("button", { type: "submit" }, "Add"),
@@ -382,7 +394,11 @@ function renderPanel() {
     h("section", {}, h("h3", {}, "Highlight (tonight's line)"),
       field("highlight", h("input", { type: "text", placeholder: "Verbatim words from one segment" })),
       h("div", { class: "note", id: "hl-note" })),
-    h("section", {}, h("h3", {}, "Question"),
+    h("section", {},
+      h("div", { class: "qhead" }, h("h3", {}, "Question"),
+        isDraft(current) ? h("button", { onclick: () => setDraft(current, false), title: "You've read it and are happy with it (edit it first if needed)" }, "Mark as vetted")
+          : s.question.trim() && !s.shipped ? h("button", { class: "link", onclick: () => setDraft(current, true) }, "Mark as draft") : null),
+      isDraft(current) ? h("div", { class: "warn" }, "Draft by Claude, not vetted yet. Editing doesn't vet it: press Mark as vetted when you're happy with it.") : null,
       field("question", h("textarea", { rows: 3, placeholder: "Leave empty and Claude can draft one for you to edit" }))),
     h("section", {}, h("h3", {}, "Preview"), h("div", { id: "preview" })),
     h("section", {}, h("h3", {}, "Passage ID"),
@@ -404,7 +420,9 @@ function refreshPreview() {
   box.replaceChildren(h("div", { class: "phone" },
     h("div", { class: "eyebrow" }, `TONIGHT · ${c.ref}`), h("div", { class: "ptitle" }, c.title),
     bl.length ? passage : h("div", { class: "note" }, "Pick a passage in the text."),
-    h("div", { class: "q" + (s.question.trim() ? "" : " empty") }, s.question.trim().replace(/\?\s+(?=\p{Lu})/gu, "?\n") || "No question yet.")));
+    h("div", { class: "q" + (s.question.trim() ? "" : " empty") + (isDraft(current) ? " draft-q" : "") },
+      isDraft(current) ? h("div", { class: "draft-tag" }, "Draft question · not vetted") : null,
+      s.question.trim().replace(/\?\s+(?=\p{Lu})/gu, "?\n") || "No question yet.")));
   const note = $("#hl-note"), hl = s.highlight.trim();
   if (note) {
     const ok = hl && bl.flat().some(t => t.includes(hl));
@@ -432,7 +450,7 @@ function renderSequence() {
       h("div", {},
         h("button", { class: "link", onclick: () => { view = "suttas"; open(key); } }, `${label(key)} · ${c.title}`),
         s.shipped ? h("span", { class: "badge" }, "in app") : null,
-        h("div", { class: "q" }, s.question.trim() || "No question yet"),
+        h("div", { class: "q" }, isDraft(key) ? h("span", { class: "badge draft", style: "margin: 0 6px 0 0" }, "draft") : null, s.question.trim() || "No question yet"),
         probs.length ? h("div", { class: "warn" }, probs.join("; ")) : null),
       h("div", { class: "moves" },
         h("button", { title: "Up", onclick: () => move(i - 1) }, "↑"), h("button", { title: "Down", onclick: () => move(i + 1) }, "↓"),
@@ -443,7 +461,7 @@ function renderSequence() {
   const ready = S.order.filter(k => cOf(k) && S.suttas[k] && !problems(cOf(k), S.suttas[k]).length).length;
   const first = S.order[0] && uidOf(S.order[0]);
   return h("div", { id: "seq" },
-    h("p", { class: "lead" }, `${S.order.length} passages, one a night, so the set loops every ${S.order.length} days. ${ready} are ready to export. Drag rows, use the arrows, or type a position.`),
+    h("p", { class: "lead" }, `${S.order.length} passages, one a night, so the set loops every ${S.order.length} days. ${ready} are ready to export. ${S.order.filter(isDraft).length} questions are drafts not vetted yet. Drag rows, use the arrows, or type a position.`),
     first !== "an10.51" ? h("p", { class: "warn" }, "AN 10.51 must stay first: the app's tests check it.") : null,
     S.order.length ? list : h("div", { class: "empty-state" }, "Nothing in the set yet."));
 }

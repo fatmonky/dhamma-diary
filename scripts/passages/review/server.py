@@ -12,7 +12,9 @@ the one given with --bilara. It is added to candidates.json straight away, and
 build_candidates.py keeps it on later runs.
 
 Your choices save as you go to selections.json next to this script (the previous
-version is kept as selections.json.bak). On the first run it starts from the
+version is kept as selections.json.bak). Each save bumps its "rev"; a page holding an
+older rev (the file was changed by a script or another tab) is refused and asked to
+reload, so it can't overwrite those changes. On the first run it starts from the
 current passages-source.json, so the shipped passages appear as included, in order.
 When you're done, export_source.py turns selections.json into passages-source.json.
 """
@@ -36,6 +38,7 @@ import build_candidates  # noqa: E402
 BILARA = None      # set in main()
 LIBRARY = None     # build_candidates.Library, loaded on the first add
 ADD_LOCK = threading.Lock()
+SAVE_LOCK = threading.Lock()
 
 
 def seed_selections():
@@ -140,8 +143,14 @@ class Handler(BaseHTTPRequestHandler):
         if not valid(data):
             self.send(400, json.dumps({"error": "unexpected shape"}))
             return
-        write_selections(data)
-        self.send(200, json.dumps({"ok": True}))
+        with SAVE_LOCK:
+            rev = load_selections().get("rev", 0)
+            if data.get("rev", 0) != rev:
+                self.send(409, json.dumps({"error": "selections.json changed outside this page. Reload to see it; your last change wasn't saved."}))
+                return
+            data["rev"] = rev + 1
+            write_selections(data)
+        self.send(200, json.dumps({"ok": True, "rev": rev + 1}))
 
     def log_message(self, fmt, *args):
         if not self.path.startswith("/api/selections"):
