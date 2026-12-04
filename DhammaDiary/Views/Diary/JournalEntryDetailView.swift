@@ -128,7 +128,10 @@ struct JournalEntryDetailView: View {
 
     private func save(_ entry: JournalEntry, forceTimestamp: Bool = false) {
         guard !didDelete, entry.responseText != editedText || forceTimestamp else { return }
-        if JournalStore.update(entry, text: editedText, in: modelContext) == .deleted {
+        let result = JournalStore.update(entry, text: editedText, in: modelContext)
+        if result == .deleted {
+            // The latest entry may have gone, so the reminder moves back (spec 11.1).
+            Task { await DiaryReminder.refresh(in: modelContext) }
             didDelete = true
             dismiss()
         }

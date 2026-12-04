@@ -31,6 +31,8 @@ If you use the widgets or Siri to log a stone or note your mind, each one is kep
 
 If you turn on mind check-ins, Dhamma Diary asks iOS for permission to show notifications, then schedules reminders at random times (three a day unless you choose between one and six) between 9am and 9pm. They are scheduled on your device by the app itself; nothing is sent to or from a server. You can stop them in the Review tab or in iOS Settings.
 
+If you turn on the diary reminder, the app schedules one notification for 8pm a few days after your last journal entry (three unless you choose between two and seven), showing that evening's passage. Writing an entry moves it on; it is never repeated. It is scheduled on your device in the same way, and can be stopped in the Review tab or in iOS Settings.
+
 ## Siri
 
 If you ask Siri to log a stone, note your mind or read tonight's question, Apple handles the voice request under its own privacy policy. Dhamma Diary receives only the result (for example, "white stone") and keeps it on your device as described above.

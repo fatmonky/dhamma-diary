@@ -1,5 +1,6 @@
 import SwiftUI
 import SwiftData
+import UserNotifications
 import WidgetKit
 
 enum OnboardingStep: String {
@@ -159,7 +160,11 @@ struct ContentView: View {
                 importWidgetLogs()
                 WidgetCenter.shared.reloadAllTimelines()
                 Task { await MindCheckNotifications.topUp() }
+                Task { await DiaryReminder.refresh(in: modelContext) }
             }
+        }
+        .onChange(of: mindRouter.tonightRequested) { _, _ in
+            openTonightFromNotification()
         }
         .onChange(of: mindRouter.openRequested) { _, _ in
             openMindFromNotification()
@@ -172,7 +177,15 @@ struct ContentView: View {
             bootstrapOnboardingState()
             syncTabWithOnboardingStep()
             openMindFromNotification()
+            openTonightFromNotification()
             #if DEBUG
+            // For the simulator, where the permission prompt can't be tapped (spec 11.5).
+            if UserDefaults.standard.bool(forKey: "debug.provisionalNotifications") {
+                Task {
+                    _ = try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .provisional])
+                    await DiaryReminder.refresh(in: modelContext)
+                }
+            }
             // For simulator screenshots: `simctl launch … -debug.selectedTab 2`.
             if let tab = UserDefaults.standard.string(forKey: "debug.selectedTab").flatMap(Int.init) {
                 selectedTab = tab
@@ -258,6 +271,14 @@ struct ContentView: View {
         mindRouter.openRequested = false
         mindOpenedFromNotification = true
         selectedTab = 0
+    }
+
+    /// A tapped diary reminder opens Diary › Tonight (spec 11.2), also on a cold launch.
+    private func openTonightFromNotification() {
+        guard mindRouter.tonightRequested else { return }
+        mindRouter.tonightRequested = false
+        diaryRequest = .tonight
+        selectedTab = 2
     }
 
     /// Check-ins and stones tapped on the widget become real records (spec 9.8).

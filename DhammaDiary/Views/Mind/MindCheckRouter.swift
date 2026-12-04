@@ -1,7 +1,7 @@
 import Observation
 
-/// Carries "a check-in notification was tapped" from the app delegate to
-/// ContentView, which opens Today.
+/// Carries "a notification was tapped" from the app delegate to ContentView:
+/// a check-in opens Today, the diary reminder opens Diary › Tonight.
 @Observable
 @MainActor
 final class MindCheckRouter {
@@ -9,4 +9,6 @@ final class MindCheckRouter {
 
     /// Set when a notification is tapped; ContentView clears it.
     var openRequested = false
+    /// Set when the diary reminder is tapped (spec 11.2); ContentView clears it.
+    var tonightRequested = false
 }

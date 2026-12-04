@@ -330,6 +330,7 @@ struct TonightView: View {
         savedText = text
         reload()
         followClock()
+        Task { await DiaryReminder.refresh(in: modelContext) }
     }
 }
 

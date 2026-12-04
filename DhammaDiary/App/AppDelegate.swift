@@ -1,7 +1,7 @@
 import UIKit
 import UserNotifications
 
-/// Receives taps on mind check-in notifications (spec 9.2).
+/// Receives taps on mind check-in notifications (spec 9.2) and the diary reminder (spec 11.2).
 final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCenterDelegate {
     func application(
         _ application: UIApplication,
@@ -15,7 +15,14 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
         _ center: UNUserNotificationCenter,
         didReceive response: UNNotificationResponse
     ) async {
-        guard response.notification.request.identifier.hasPrefix(MindCheckNotifications.identifierPrefix) else { return }
+        let identifier = response.notification.request.identifier
+        if identifier == DiaryReminder.identifier {
+            await MainActor.run {
+                MindCheckRouter.shared.tonightRequested = true
+            }
+            return
+        }
+        guard identifier.hasPrefix(MindCheckNotifications.identifierPrefix) else { return }
         await MainActor.run {
             MindCheckRouter.shared.openRequested = true
         }

@@ -25,6 +25,13 @@ enum JournalStore {
         return context.fetchOrEmpty(descriptor).first
     }
 
+    /// The reflection day of the latest entry, or nil with no entries.
+    static func latestEntryDay(in context: ModelContext) -> Date? {
+        var descriptor = FetchDescriptor<JournalEntry>(sortBy: [SortDescriptor(\.day, order: .reverse)])
+        descriptor.fetchLimit = 1
+        return context.fetchOrEmpty(descriptor).first?.day
+    }
+
     static func entries(forPassage passageID: String, in context: ModelContext) -> [JournalEntry] {
         let predicate = #Predicate<JournalEntry> { $0.passageID == passageID }
         let descriptor = FetchDescriptor<JournalEntry>(

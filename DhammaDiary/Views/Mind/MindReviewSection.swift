@@ -3,13 +3,16 @@ import SwiftData
 import Charts
 
 /// "Mind today" at the top of Review (spec 9.6): the day's check-ins as a
-/// chart, the summary line, the list, and the check-in notifications switch.
+/// chart, the summary line, the list, the check-in notifications switch, and
+/// the diary reminder switch (spec 11.3).
 struct MindReviewSection: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(\.scenePhase) private var scenePhase
     @Query private var checks: [MindCheck]
     @State private var status: MindCheckNotifications.Status = .off
     @State private var perDay = MindCheckNotifications.perDay
+    @State private var diaryStatus: MindCheckNotifications.Status = .off
+    @State private var diaryDays = DiaryReminder.days
 
     let day: Date
     private let accent = ColorHelpers.accent
@@ -66,8 +69,11 @@ struct MindReviewSection: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
 
-            notificationsControl
-                .padding(.top, 4)
+            VStack(alignment: .leading, spacing: 8) {
+                notificationsControl
+                diaryReminderControl
+            }
+            .padding(.top, 4)
         }
         .padding(16)
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -86,7 +92,7 @@ struct MindReviewSection: View {
         HStack(alignment: .firstTextBaseline, spacing: 12) {
             switch status {
             case .off:
-                Text("Reminders are off.")
+                Text("Check-in reminders are off.")
                     .foregroundStyle(.secondary)
                 Button("Turn on") {
                     Task { status = await MindCheckNotifications.start() }
@@ -94,7 +100,7 @@ struct MindReviewSection: View {
                 .foregroundStyle(accent)
             case .on:
                 HStack(alignment: .firstTextBaseline, spacing: 4) {
-                    Text("Reminders:")
+                    Text("Check-ins:")
                         .foregroundStyle(.secondary)
                     perDayMenu
                     Text("9am–9pm")
@@ -150,8 +156,77 @@ struct MindReviewSection: View {
         .accessibilityLabel("Reminders a day: \(perDay)")
     }
 
+    /// The diary reminder (spec 11.3): one notification after a few days without an entry.
+    @ViewBuilder
+    private var diaryReminderControl: some View {
+        HStack(alignment: .firstTextBaseline, spacing: 12) {
+            switch diaryStatus {
+            case .off:
+                Text("Diary reminder is off.")
+                    .foregroundStyle(.secondary)
+                Button("Turn on") {
+                    Task { diaryStatus = await DiaryReminder.start(in: modelContext) }
+                }
+                .foregroundStyle(accent)
+            case .on:
+                HStack(alignment: .firstTextBaseline, spacing: 4) {
+                    Text("Diary reminder: after")
+                        .foregroundStyle(.secondary)
+                    diaryDaysMenu
+                    Text("at 8pm")
+                        .foregroundStyle(.secondary)
+                }
+                Spacer(minLength: 0)
+                Button("Stop") {
+                    DiaryReminder.stop()
+                    diaryStatus = .off
+                }
+                .foregroundStyle(accent)
+            case .blocked:
+                Text("Diary reminder is off in Settings.")
+                    .foregroundStyle(.secondary)
+                if let url = URL(string: UIApplication.openNotificationSettingsURLString) {
+                    Link("Open Settings", destination: url)
+                        .foregroundStyle(accent)
+                }
+                Button("Stop") {
+                    DiaryReminder.stop()
+                    diaryStatus = .off
+                }
+                .foregroundStyle(accent)
+            }
+        }
+        .font(.footnote)
+        .buttonStyle(.plain)
+    }
+
+    /// "3 days ⌄": after how many days without an entry, 2–7.
+    private var diaryDaysMenu: some View {
+        Menu {
+            Picker("Days without an entry", selection: $diaryDays) {
+                ForEach(DiaryReminderSchedule.dayRange, id: \.self) { count in
+                    Text("\(count) days").tag(count)
+                }
+            }
+        } label: {
+            HStack(spacing: 2) {
+                Text("\(diaryDays) days")
+                Image(systemName: "chevron.up.chevron.down")
+                    .imageScale(.small)
+            }
+            .foregroundStyle(accent)
+        }
+        .onChange(of: diaryDays) { _, count in
+            Task { await DiaryReminder.setDays(count, in: modelContext) }
+        }
+        .accessibilityLabel("Diary reminder after \(diaryDays) days without an entry")
+    }
+
     private func refreshStatus() {
-        Task { status = await MindCheckNotifications.status() }
+        Task {
+            status = await MindCheckNotifications.status()
+            diaryStatus = await DiaryReminder.status()
+        }
     }
 }
 
