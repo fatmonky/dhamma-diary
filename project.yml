@@ -38,7 +38,7 @@ targets:
         SWIFT_EMIT_LOC_STRINGS: YES
         GENERATE_INFOPLIST_FILE: YES
         CURRENT_PROJECT_VERSION: 1
-        MARKETING_VERSION: 1.0
+        MARKETING_VERSION: 1.1
         PRODUCT_BUNDLE_IDENTIFIER: com.whitestone.DhammaDiary
         # iPhone only (spec 1). XcodeGen's default is iPhone and iPad, which
         # made the App Store ask for iPad screenshots.
@@ -80,7 +80,7 @@ targets:
         TARGETED_DEVICE_FAMILY: "1"
         GENERATE_INFOPLIST_FILE: YES
         CURRENT_PROJECT_VERSION: 1
-        MARKETING_VERSION: 1.0
+        MARKETING_VERSION: 1.1
         CODE_SIGN_STYLE: Automatic
         SKIP_INSTALL: YES
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
