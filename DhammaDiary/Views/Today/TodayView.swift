@@ -34,6 +34,8 @@ struct TodayView: View {
     @State private var holdToLogTask: Task<Void, Never>?
     @State private var holdToLogFired = false
     @State private var lastRecorded: MindCheck?
+    /// The stone logged with the last check-in, removed with it by Undo.
+    @State private var lastRecordedStone: Stone?
     @State private var recordedMessageTask: Task<Void, Never>?
 
     /// While sliding, the rest of Today steps back behind the noise.
@@ -545,7 +547,15 @@ extension TodayView {
     func recordMind(noise: Double) {
         let check = MindCheck(noise: noise, prompted: mindPrompted.wrappedValue)
         modelContext.insert(check)
+        // A noisy mind also logs a black stone, a still one a white stone (spec 9.12).
+        var stone: Stone?
+        if let type = MindDaySummary.stoneType(for: noise) {
+            stone = Stone(type: type, timestamp: check.timestamp)
+            modelContext.insert(stone!)
+        }
         try? modelContext.save()
+        lastRecordedStone = stone
+        reloadTodayStones()
         mindPrompted.wrappedValue = false
         UINotificationFeedbackGenerator().notificationOccurred(.success)
 
@@ -561,17 +571,29 @@ extension TodayView {
     private func undoLastRecorded() {
         guard let lastRecorded else { return }
         modelContext.delete(lastRecorded)
+        if let lastRecordedStone, !lastRecordedStone.isDeleted {
+            modelContext.delete(lastRecordedStone)
+        }
+        lastRecordedStone = nil
         try? modelContext.save()
+        reloadTodayStones()
         recordedMessageTask?.cancel()
         withAnimation { self.lastRecorded = nil }
     }
 
-    /// "Noted at 20:53: fairly noisy. Undo", for a few seconds after a check-in.
+    /// "Noted at 20:53: fairly noisy, with a black stone."
+    private func recordedText(_ check: MindCheck) -> String {
+        let base = "Noted at \(DateHelpers.timeString(for: check.timestamp)): \(MindDaySummary.word(for: check.noise).lowercased())"
+        guard let stone = lastRecordedStone, !stone.isDeleted else { return base + "." }
+        return base + ", with a \(stone.type == .black ? "black" : "white") stone."
+    }
+
+    /// "Noted at 20:53: fairly noisy, with a black stone. Undo", for a few seconds after a check-in.
     @ViewBuilder
     var recordedLine: some View {
         if let lastRecorded, !lastRecorded.isDeleted {
             HStack(spacing: 8) {
-                Text("Noted at \(DateHelpers.timeString(for: lastRecorded.timestamp)): \(MindDaySummary.word(for: lastRecorded.noise).lowercased()).")
+                Text(recordedText(lastRecorded))
                     .foregroundStyle(.secondary)
                 Button("Undo", action: undoLastRecorded)
                     .foregroundStyle(ColorHelpers.accent)

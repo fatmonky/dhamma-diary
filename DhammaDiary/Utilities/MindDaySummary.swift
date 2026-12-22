@@ -43,6 +43,21 @@ struct MindDaySummary: Equatable {
         return min(max(value, 0), 100)
     }
 
+    /// The stone a slide on Today logs with its check-in (spec 9.12): above
+    /// the midline (noisier than in between) a black stone, below it a white
+    /// one, and none exactly in between.
+    static func stoneType(for noise: Double) -> StoneType? {
+        if noise > 50 { return .black }
+        if noise < 50 { return .white }
+        return nil
+    }
+
+    /// The mini stone's shade in the day's chart (spec 9.12): white when
+    /// still (0), black when noisy (100).
+    static func stoneWhite(for noise: Double) -> Double {
+        1 - min(max(noise, 0), 100) / 100
+    }
+
     /// Words for a slider position, used on screen and by VoiceOver.
     static func word(for noise: Double) -> String {
         switch noise {

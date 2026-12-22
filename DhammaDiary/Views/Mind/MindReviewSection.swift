@@ -266,12 +266,8 @@ struct MindDayChart: View {
         let length = min(visibleLength ?? full, full)
 
         Chart(checks) { check in
-            LineMark(x: .value("Time", check.timestamp), y: .value("Noise", check.noise))
-                .foregroundStyle(ColorHelpers.accent.opacity(0.3))
-                .interpolationMethod(.monotone)
             PointMark(x: .value("Time", check.timestamp), y: .value("Noise", check.noise))
-                .foregroundStyle(ColorHelpers.accent)
-                .symbolSize(60)
+                .symbol { MindStoneMark(noise: check.noise, size: 12) }
         }
         .chartXScale(domain: domain)
         .chartYScale(domain: 0...100)
@@ -350,7 +346,7 @@ struct MindDayChart: View {
     }
 }
 
-/// The day's noisy–still line under Today's stone counts (spec 9.6), small
+/// The day's check-ins as mini stones under Today's stone counts (spec 9.6, 9.12), small
 /// but with its axes: Noisy at the top, Still at the bottom, and hours along
 /// the bottom, so it reads at a glance. Nothing shows before the first
 /// check-in. Tapping it opens Review.
@@ -397,14 +393,8 @@ struct MindSparklineChart: View {
         let domain = MindDayChart.domain(for: checks.map(\.timestamp), day: day)
 
         return Chart(checks) { check in
-            LineMark(x: .value("Time", check.timestamp), y: .value("Noise", check.noise))
-                .foregroundStyle(ColorHelpers.accent)
-                .lineStyle(StrokeStyle(lineWidth: 2, lineCap: .round, lineJoin: .round))
-            if checks.count == 1 {
-                PointMark(x: .value("Time", check.timestamp), y: .value("Noise", check.noise))
-                    .foregroundStyle(ColorHelpers.accent)
-                    .symbolSize(20)
-            }
+            PointMark(x: .value("Time", check.timestamp), y: .value("Noise", check.noise))
+                .symbol { MindStoneMark(noise: check.noise, size: compact ? 7 : 11) }
         }
         .chartXScale(domain: domain)
         .chartYScale(domain: 0...100)
@@ -441,6 +431,21 @@ struct MindSparklineChart: View {
         let start = Calendar.current.startOfDay(for: domain.lowerBound)
         return [8, 14, 20].compactMap { Calendar.current.date(bySettingHour: $0, minute: 0, second: 0, of: start) }
             .filter { domain.contains($0) }
+    }
+}
+
+/// A check-in drawn as a mini stone (spec 9.12): its shade follows the
+/// noise, white when still and black when noisy, with a faint rim so a
+/// black stone still shows on the dark background.
+struct MindStoneMark: View {
+    let noise: Double
+    let size: CGFloat
+
+    var body: some View {
+        Circle()
+            .fill(Color(white: MindDaySummary.stoneWhite(for: noise)))
+            .overlay(Circle().stroke(Color.gray.opacity(0.6), lineWidth: 0.75))
+            .frame(width: size, height: size)
     }
 }
 

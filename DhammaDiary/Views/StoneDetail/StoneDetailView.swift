@@ -7,6 +7,7 @@ struct StoneDetailView: View {
 
     @State private var isEditing = false
     @State private var editedNote = ""
+    @FocusState private var noteFocused: Bool
     @State private var editedDate = Date.now
     @State private var editedRoots: Set<StoneRoot> = []
     @State private var editedCustomRootDescriptors: Set<String> = []
@@ -30,6 +31,7 @@ struct StoneDetailView: View {
 
     var body: some View {
         if let stone {
+            ScrollViewReader { proxy in
             List {
                 Section {
                     HStack {
@@ -60,7 +62,9 @@ struct StoneDetailView: View {
                 Section("Note") {
                     if isEditing {
                         TextEditor(text: $editedNote)
+                            .focused($noteFocused)
                             .frame(minHeight: 100)
+                            .id("note")
                             .overlay(alignment: .topLeading) {
                                 if editedNote.isEmpty {
                                     Text("What happened?")
@@ -110,6 +114,19 @@ struct StoneDetailView: View {
                         )
                     }
                 }
+            }
+            // Keep the note's last line above the keyboard as it grows (PJ, 22 Dec 2026).
+            .onChange(of: editedNote) { _, _ in
+                guard noteFocused else { return }
+                withAnimation(.easeOut(duration: 0.15)) { proxy.scrollTo("note", anchor: .bottom) }
+            }
+            .onChange(of: noteFocused) { _, focused in
+                guard focused else { return }
+                Task { @MainActor in
+                    try? await Task.sleep(for: .milliseconds(350))
+                    withAnimation { proxy.scrollTo("note", anchor: .bottom) }
+                }
+            }
             }
             .navigationTitle("Stone Detail")
             .navigationBarTitleDisplayMode(.inline)

@@ -18,6 +18,7 @@ struct AddStoneSheet: View {
     @State private var selectedCustomRootDescriptors: Set<String> = []
     @State private var customRootDescriptor = ""
     @State private var selectedIntensity: StoneIntensity?
+    @FocusState private var noteFocused: Bool
 
     private var savedCustomRootDescriptors: [String] {
         customRootDescriptorStorage
@@ -41,6 +42,7 @@ struct AddStoneSheet: View {
 
     var body: some View {
         NavigationStack {
+            ScrollViewReader { proxy in
             Form {
                 Section {
                     HStack {
@@ -70,7 +72,9 @@ struct AddStoneSheet: View {
 
                 Section("Note (optional)") {
                     TextEditor(text: $note)
+                        .focused($noteFocused)
                         .frame(minHeight: 100)
+                        .id(Self.noteID)
                         .overlay(alignment: .topLeading) {
                             if note.isEmpty {
                                 Text(notePlaceholder)
@@ -113,6 +117,20 @@ struct AddStoneSheet: View {
                     )
                 }
             }
+            // Keep the note's last line above the keyboard as it grows (PJ, 22 Dec 2026).
+            .onChange(of: note) { _, _ in
+                guard noteFocused else { return }
+                withAnimation(.easeOut(duration: 0.15)) { proxy.scrollTo(Self.noteID, anchor: .bottom) }
+            }
+            .onChange(of: noteFocused) { _, focused in
+                guard focused else { return }
+                // After the keyboard has come up.
+                Task { @MainActor in
+                    try? await Task.sleep(for: .milliseconds(350))
+                    withAnimation { proxy.scrollTo(Self.noteID, anchor: .bottom) }
+                }
+            }
+            }
             .navigationTitle("Add Stone")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -142,6 +160,8 @@ struct AddStoneSheet: View {
             }
         }
     }
+
+    private static let noteID = "note"
 
     private func selectedRootsInDisplayOrder() -> [StoneRoot] {
         StoneRoot.allowed(for: stoneType).filter { selectedRoots.contains($0) }
