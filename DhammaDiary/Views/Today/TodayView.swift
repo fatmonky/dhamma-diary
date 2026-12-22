@@ -168,7 +168,7 @@ struct TodayView: View {
                                 .foregroundStyle(.secondary)
                                 .opacity(arrowPulse ? 0.8 : 0.3)
 
-                            StoneIcon(type: displayedStoneType, size: 240)
+                            shadedStone
                                 .scaleEffect(holdScale)
                                 .rotation3DEffect(
                                     .degrees(flipAngle),
@@ -579,6 +579,21 @@ extension TodayView {
         reloadTodayStones()
         recordedMessageTask?.cancel()
         withAnimation { self.lastRecorded = nil }
+    }
+
+    /// The big stone. While sliding, its shade follows the noise, as its mini
+    /// stone in the chart will (spec 9.12): blacker towards noisy until fully
+    /// black, whiter towards still. Otherwise it's the displayed stone.
+    private var shadedStone: some View {
+        let blackness = mindSliding
+            ? 1 - MindDaySummary.stoneWhite(for: mindNoise)
+            : (displayedStoneType == .black ? 1 : 0)
+        return ZStack {
+            StoneIcon(type: .white, size: 240)
+            StoneIcon(type: .black, size: 240)
+                .opacity(blackness)
+        }
+        .animation(.easeOut(duration: 0.2), value: mindSliding)
     }
 
     /// "Noted at 20:53: fairly noisy, with a black stone."
