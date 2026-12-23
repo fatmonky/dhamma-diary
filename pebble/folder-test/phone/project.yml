@@ -1,0 +1,27 @@
+name: FolderTest
+options:
+  bundleIdPrefix: com.whitestone
+  deploymentTarget: { iOS: "17.0" }
+settings:
+  base: { DEVELOPMENT_TEAM: T5LYL3TGLN }
+targets:
+  FolderTest:
+    type: application
+    platform: iOS
+    sources: [App]
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Folder Test
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UIUserInterfaceStyle: Dark
+        UILaunchScreen: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.whitestone.PebbleFolderTest
+        TARGETED_DEVICE_FAMILY: "1"
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: "0.1"
+        CODE_SIGN_STYLE: Automatic

@@ -1,0 +1,50 @@
+{
+  "name": "folder-test",
+  "author": "Dhamma Diary",
+  "version": "0.1.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Folder Test",
+    "uuid": "5d1f0c52-6a0e-4b7e-9a35-2f7c1f0b7e11",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": ["emery"],
+    "watchapp": { "watchface": false },
+    "capabilities": ["configurable"],
+    "messageKeys": ["Ready", "LogId", "LogTime", "Firmware", "ReadToday", "SavedId", "SavedTime", "Today", "Error"],
+    "resources": { "media": [] },
+    "configPage": "config.html",
+    "usesPermissions": [
+      { "name": "ReadFiles", "reason": "To read the test message in the folder you pick", "required": true },
+      { "name": "WriteFiles", "reason": "To save test logs in the folder you pick", "required": true }
+    ],
+    "plugin": {
+      "description": "Throwaway test: saves a log file to, and reads a message from, a folder the user picked.",
+      "script": "plugin.js",
+      "sources": [],
+      "actions": [
+        {
+          "name": "save_log",
+          "description": "Save one test log. Only for the Folder Test watch app.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "id": { "type": "integer" },
+              "time": { "type": "integer" },
+              "firmware": { "type": "string" }
+            },
+            "required": ["id", "time"],
+            "additionalProperties": false
+          }
+        },
+        {
+          "name": "read_today",
+          "description": "Read the test message. Only for the Folder Test watch app.",
+          "parameters": { "type": "object", "properties": {}, "additionalProperties": false }
+        }
+      ]
+    }
+  }
+}

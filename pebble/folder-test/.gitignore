@@ -1,0 +1,6 @@
+build/
+node_modules/
+.lock-waf*
+*.xcodeproj/
+Info.plist
+Derived/
