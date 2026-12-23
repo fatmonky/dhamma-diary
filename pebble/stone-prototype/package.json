@@ -1,0 +1,17 @@
+{
+  "name": "stone-prototype",
+  "author": "Dhamma Diary",
+  "version": "0.1.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Stone Prototype",
+    "uuid": "8c2f6b14-93d7-4a55-b0c1-6f5e2ad47d21",
+    "sdkVersion": "3",
+    "enableMultiJS": false,
+    "targetPlatforms": ["emery"],
+    "watchapp": { "watchface": false },
+    "resources": { "media": [] }
+  }
+}
