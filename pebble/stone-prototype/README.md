@@ -9,6 +9,6 @@ separately. Press Back for the menu. Nothing is saved.
     pebble build && pebble install --emulator emery
 
 - Touch: swipe sideways flips; hold 0.8 s logs; hold a moment then slide up/down, let go to note.
-- Buttons, "Hold and let go": Select flips (hold logs); hold Up/Down to slide, let go to note; tap Down to undo.
+- Buttons, "Hold and let go": Select flips (hold logs); hold Up/Down to slide, let go to note; press Down to undo, for 10 s after logging.
 - Buttons, "Step, then Select": Up/Down moves one step, Select notes, Back cancels.
 - `-DAUTOTEST` (or `#define AUTOTEST 1` at the top of main.c) plays touches through the real handler.

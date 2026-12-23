@@ -10,14 +10,15 @@
 #define FOLLOW 48        // how far the stone itself moves
 #define ARM_MS 200       // hold still this long before a slide can start (as on the phone)
 #define LOG_MS 800
-#define CONFIRM_MS 6000
+#define CONFIRM_MS 10000
+#define UNDO_TOP 184      // the Undo bar; touches from a little above it count too
 #define STEP_MS 10000    // step buttons: forget an unfinished choice after this
 
 enum { LOOK_GRAIN, LOOK_RINGS, LOOK_ROUGH };
 enum { BUZZ_DENSER, BUZZ_STEPS, BUZZ_OFF };
 enum { BTN_HOLD, BTN_STEPS };
 enum { GREY_DOTS, GREY_FLAT };
-static int s_look, s_buzz, s_btn, s_grey;
+static int s_look = LOOK_RINGS, s_buzz, s_btn, s_grey;
 
 static Window *s_win, *s_menu_win;
 static Layer *s_layer;
@@ -160,6 +161,9 @@ static void touch(const TouchEvent *e, void *unused) {
   switch (e->type) {
     case TouchEvent_Touchdown:
       if (s_stepping || s_up_held || s_down_held) return;
+      if (undo_showing() && e->y >= UNDO_TOP - 14) {   // on touching, however long or shaky the tap; the rest of it is ignored
+        s_touching = s_fired = true; undo(); return;
+      }
       s_x0 = e->x; s_y0 = e->y; hold_start(true);
       s_touching = s_pressed = true; s_fired = false; wake();
       break;
@@ -178,7 +182,6 @@ static void touch(const TouchEvent *e, void *unused) {
       if (s_sliding) { record_slide(); return; }
       if (!s_fired) {
         if (abs(dx) >= 30 && abs(dx) * 2 > abs(dy) * 3) flip();
-        else if (abs(dx) < 10 && abs(dy) < 10 && s_y0 > 150 && undo_showing()) undo();
       }
       s_pressed = false; wake();
       break;
@@ -198,10 +201,12 @@ static void select_up(ClickRecognizerRef r, void *c) {
   s_fired = false; wake();
 }
 static void updown(bool up, bool down) {
+  static bool undid;   // this press of Down was an undo: ignore its release
+  if (!up && !down && undid) { undid = false; return; }
   if (s_touching) return;
+  if (!up && down && !s_sliding && !s_pressed && !s_up_held && undo_showing()) { undid = true; undo(); return; }
   if (s_btn == BTN_STEPS) {
     if (!down) return;
-    if (!up && undo_showing()) { undo(); return; }
     if (!s_stepping) { start_slide(); s_stepping = true; }
     set_noise(s_noise_milli + (up ? 25000 : -25000)); s_step_until = now_ms() + STEP_MS;
     return;
@@ -216,7 +221,6 @@ static void updown(bool up, bool down) {
   if (s_pressed && !s_sliding) return;
   hold_stop();
   if (s_sliding) record_slide();
-  else if (!up && !s_armed && undo_showing()) undo();
 }
 static void up_down(ClickRecognizerRef r, void *c) { updown(true, true); }
 static void up_up(ClickRecognizerRef r, void *c) { updown(true, false); }
@@ -281,8 +285,9 @@ static void draw_grain(GContext *ctx, int level) {
   graphics_release_frame_buffer(ctx, fb);
 }
 static void draw_rings(GContext *ctx, int cy, int level) {
-  // One calm ring at still; more rings, closer and more broken, towards noisy.
-  int rings = 1 + level / 18, gap = 22 - level / 9, wobble = level * level / 900;
+  // None while it says Still; one calm ring in between; more, closer and more broken towards noisy.
+  if (level < 40) return;
+  int up = level - 40, rings = 1 + up / 12, gap = 22 - up * 11 / 60, wobble = up * up / 324;
   graphics_context_set_stroke_width(ctx, 1);
   for (int k = 1; k <= rings; k++) {
     graphics_context_set_stroke_color(ctx, k <= 3 ? GColorLightGray : GColorDarkGray);
@@ -341,7 +346,7 @@ static void draw(Layer *layer, GContext *ctx) {
   int cy = CY + s_offset + (s_sliding ? 22 : 0);   // sliding clears the text, so use the middle of the screen
   if (s_sliding && s_look == LOOK_GRAIN) draw_grain(ctx, s_noise);
   if (s_sliding && s_look == LOOK_RINGS) draw_rings(ctx, cy, s_noise);
-  if (!s_sliding) { arrow(ctx, CX - 68, CY, -1, 0); arrow(ctx, CX + 68, CY, 1, 0); arrow(ctx, CX, CY - 60, 0, -1); arrow(ctx, CX, CY + 60, 0, 1); }
+  if (!s_sliding) { arrow(ctx, CX - 68, CY, -1, 0); arrow(ctx, CX + 68, CY, 1, 0); arrow(ctx, CX, CY - 60, 0, -1); if (now_ms() >= s_confirm_until) arrow(ctx, CX, CY + 60, 0, 1); }
 
   int r = R;
   if (s_pressed && !s_sliding && !s_fired) r += clampi((int)(now_ms() - s_t0) * 6 / LOG_MS, 0, 6);  // grows while held
@@ -363,8 +368,11 @@ static void draw(Layer *layer, GContext *ctx) {
     return;
   }
   if (now_ms() < s_confirm_until) {
-    text(ctx, s_msg, FONT_KEY_GOTHIC_18, GRect(8, 160, 184, 44), GColorLightGray, GTextAlignmentCenter);
-    if (s_can_undo) text(ctx, "Undo", FONT_KEY_GOTHIC_18_BOLD, GRect(100, 202, 90, 24), GColorWindsorTan, GTextAlignmentRight);
+    text(ctx, s_msg, FONT_KEY_GOTHIC_18, GRect(8, 138, 184, 44), GColorLightGray, GTextAlignmentCenter);
+    if (s_can_undo) {
+      graphics_context_set_fill_color(ctx, GColorWindsorTan); graphics_fill_rect(ctx, GRect(0, UNDO_TOP, 200, 228 - UNDO_TOP), 0, GCornerNone);
+      text(ctx, "Undo", FONT_KEY_GOTHIC_28_BOLD, GRect(0, UNDO_TOP + 3, 200, 34), GColorWhite, GTextAlignmentCenter);
+    }
   } else {
     char n[32]; snprintf(n, sizeof n, "%d white   %d black", s_white_n, s_black_n);
     text(ctx, n, FONT_KEY_GOTHIC_18, GRect(8, 180, 184, 24), GColorDarkGray, GTextAlignmentCenter);
@@ -396,7 +404,25 @@ static void focus(bool in_focus) { if (!in_focus) cancel(); }   // a notificatio
 static void appear(Window *w) { touch_service_subscribe(touch, NULL); layer_mark_dirty(s_layer); }
 static void disappear(Window *w) { touch_service_unsubscribe(); cancel(); }
 
-#ifdef AUTOTEST   // plays touches through the real handler, for the emulator
+#if AUTOTEST == 2   // Undo as a real thumb does it: a slow press on Down, and a tap that drifts
+static void ev(TouchEventType type, int x, int y) { TouchEvent e = { .type = type, .x = x, .y = y }; touch(&e, NULL); }
+static int s_step;
+static void result(const char *what) { APP_LOG(APP_LOG_LEVEL_INFO, "%s: %s | w%d b%d sliding=%d", what, s_msg, s_white_n, s_black_n, s_sliding); }
+static void script(void *unused) {
+  int i = s_step++, wait = 400;
+  if (i % 4 == 0) { ev(TouchEvent_Touchdown, 100, 92); wait = 1000; }
+  else if (i % 4 == 1) { ev(TouchEvent_Liftoff, 100, 92); result("logged"); }
+  else if (i == 2) { down_down(NULL, NULL); wait = 300; }
+  else if (i == 3) { down_up(NULL, NULL); result("Down for 300 ms"); }
+  else if (i == 6) { ev(TouchEvent_Touchdown, 100, 212); wait = 120; }
+  else if (i == 7) { ev(TouchEvent_PositionUpdate, 104, 198); ev(TouchEvent_Liftoff, 104, 198); result("tap drifting 14 px"); }
+  else if (i == 10) { down_down(NULL, NULL); wait = 100; }
+  else if (i == 11) { down_up(NULL, NULL); result("Down for 100 ms"); }
+  else if (i == 14) { ev(TouchEvent_Touchdown, 100, 212); wait = 300; }
+  else if (i == 15) { ev(TouchEvent_PositionUpdate, 104, 198); ev(TouchEvent_Liftoff, 104, 198); result("slow tap drifting 14 px"); return; }
+  app_timer_register(wait, script, NULL);
+}
+#elif defined(AUTOTEST)   // plays touches through the real handler, for the emulator
 static void ev(TouchEventType type, int x, int y) { TouchEvent e = { .type = type, .x = x, .y = y }; touch(&e, NULL); }
 static int s_step;
 static void script(void *unused) {
