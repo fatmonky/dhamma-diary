@@ -39,6 +39,14 @@ Only build and upload the IPA (no submission)
 
 Upload the App Store listing (fastlane/metadata) and screenshots (fastlane/screenshots); no binary, no submission
 
+### ios whats_new
+
+```sh
+[bundle exec] fastlane ios whats_new
+```
+
+Upload only What's New and the description (fastlane/metadata/en-US) to the app's next version; no binary, no screenshots, no submission
+
 ----
 
 This README.md is auto-generated and will be re-generated every time [_fastlane_](https://fastlane.tools) is run.
