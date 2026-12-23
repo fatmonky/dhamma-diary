@@ -6,10 +6,40 @@ function reason(e) {
   return ((e && (e.name || e.code)) || 'Error') + ': ' + ((e && e.message) || String(e));
 }
 
+async function attempt(work) {
+  try { return String(await work()); } catch (e) { return reason(e); }
+}
+
+// If the Pebble app can't look at the picked folder, it hides why and hands back a *file* handle
+// (PluginFileAccess.handleInfo in app 2.2.0.5). Ask again in ways that do report the reason.
+async function probe(handle, id) {
+  var direct = new FileSystemDirectoryHandle(id, handle.name, []);
+  return {
+    look: await attempt(async function () { await handle.getFile(); return 'is a file'; }),
+    list: await attempt(async function () { var n = await direct.keys().next(); return n.done ? 'empty' : 'ok, first is ' + n.value; }),
+    read: await attempt(function () { return handle.queryPermission({ mode: 'read' }); }),
+    write: await attempt(function () { return handle.queryPermission({ mode: 'readwrite' }); }),
+    id: id
+  };
+}
+
+var note = '';   // set when the direct route had to be used
+
 async function folder() {
   var id = localStorage.getItem(FOLDER);
   if (!id) throw new Error('no folder picked yet');
-  return Pebble.fileSystem.getHandle(id);
+  note = '';
+  var handle = await Pebble.fileSystem.getHandle(id);
+  if (handle.kind === 'directory') return handle;
+  var found = await probe(handle, id);
+  if (found.list.indexOf('ok') === 0) {
+    note = 'opened directly: ' + JSON.stringify(found);
+    return new FileSystemDirectoryHandle(id, handle.name, []);
+  }
+  // The watch shows only the start of this, so the reason comes first.
+  var e = new Error(found.list + ' | look ' + found.look + ' | read ' + found.read + ' write ' + found.write + ' | ' + id);
+  e.name = 'NoFolder';
+  throw e;
 }
 
 async function readText(dir, name) {
@@ -46,7 +76,7 @@ Pebble.registerConfigHandler(async function (message, respond) {
     var names = [];
     for await (var entry of dir.entries()) names.push(entry[0]);
     var today = await readText(dir, 'today.txt').catch(reason);
-    respond({ ok: true, name: dir.name, files: names.sort(), today: today });
+    respond({ ok: true, name: dir.name, files: names.sort(), today: today, note: note });
   } catch (e) {
     respond({ ok: false, error: reason(e) });
   }
