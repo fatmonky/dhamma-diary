@@ -22,6 +22,6 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.whitestone.PebbleFolderTest
         TARGETED_DEVICE_FAMILY: "1"
-        CURRENT_PROJECT_VERSION: 1
+        CURRENT_PROJECT_VERSION: 2
         MARKETING_VERSION: "0.1"
         CODE_SIGN_STYLE: Automatic
