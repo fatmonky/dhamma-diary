@@ -285,9 +285,10 @@ static void draw_grain(GContext *ctx, int level) {
   graphics_release_frame_buffer(ctx, fb);
 }
 static void draw_rings(GContext *ctx, int cy, int level) {
-  // None while it says Still; one calm ring in between; more, closer and more broken towards noisy.
-  if (level < 40) return;
-  int up = level - 40, rings = 1 + up / 12, gap = 22 - up * 11 / 60, wobble = up * up / 324;
+  // Three calm rings in between, dropping away one by one to none at the bottom (where the buzz also
+  // stops); more, closer and more broken towards noisy.
+  if (level < 10) return;
+  int up = clampi(level - 50, 0, 50), rings = clampi(1 + (level - 10) / 15, 1, 6), gap = 22 - level / 9, wobble = up * up / 227;
   graphics_context_set_stroke_width(ctx, 1);
   for (int k = 1; k <= rings; k++) {
     graphics_context_set_stroke_color(ctx, k <= 3 ? GColorLightGray : GColorDarkGray);
@@ -359,7 +360,7 @@ static void draw(Layer *layer, GContext *ctx) {
     bool noisy = s_noise > 60, still = s_noise < 40;
     if (noisy || still) {
       GColor c = (noisy ? s_noise > 80 : s_noise < 20) ? GColorWhite : GColorLightGray;
-      GRect box = GRect(30, noisy ? 166 : 34, 140, 32);
+      GRect box = noisy ? GRect(30, 166, 140, 32) : GRect(68, 34, 64, 32);
       graphics_context_set_fill_color(ctx, GColorBlack); graphics_fill_rect(ctx, box, 6, GCornersAll);
       text(ctx, noisy ? "Noisy Mind" : "Still", FONT_KEY_GOTHIC_24_BOLD, box, c, GTextAlignmentCenter);
     }
