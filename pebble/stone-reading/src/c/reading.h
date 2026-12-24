@@ -136,7 +136,7 @@ static void draw_passage(GContext *ctx) {   // what the phone's passage widget s
 static void draw_reading(GContext *ctx) {
   char hm[8]; time_t t = time(NULL); strftime(hm, sizeof hm, clock_is_24h_style() ? "%H:%M" : "%l:%M", localtime(&t));
   if (s_at == AT_TODAY) draw_today(ctx); else draw_passage(ctx);
-  graphics_context_set_fill_color(ctx, GColorBlack); graphics_fill_rect(ctx, GRect(0, s_pull, 200, 22), 0, GCornerNone);
+  graphics_context_set_fill_color(ctx, GColorBlack); graphics_fill_rect(ctx, GRect(0, s_pull, 200, 28), 0, GCornerNone);
   if (s_note[0]) { graphics_context_set_fill_color(ctx, GColorWindsorTan); graphics_fill_rect(ctx, GRect(0, s_pull, 200, 24), 0, GCornerNone); line_at(ctx, s_note, FONT_KEY_GOTHIC_18_BOLD, 0, -1, 200, 22, GColorWhite, GTextAlignmentCenter); return; }
   line_at(ctx, s_at == AT_TODAY ? "Today" : PASSAGES[s_pass].ref, FONT_KEY_GOTHIC_18, 6, -3, 110, 22, GColorLightGray, GTextAlignmentLeft);
   line_at(ctx, hm[0] == ' ' ? hm + 1 : hm, FONT_KEY_GOTHIC_18_BOLD, 104, -3, 90, 22, GColorWhite, GTextAlignmentRight);
