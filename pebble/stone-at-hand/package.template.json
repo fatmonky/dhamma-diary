@@ -1,7 +1,7 @@
 {
   "name": "@SLUG@",
   "author": "Dhamma Diary",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "keywords": ["pebble-app"],
   "private": true,
   "dependencies": {},
@@ -10,6 +10,7 @@
     "uuid": "@UUID@",
     "sdkVersion": "3",
     "enableMultiJS": false,
+    "capabilities": ["health"],
     "targetPlatforms": ["emery"],
     "watchapp": { "watchface": false },
     "resources": { "media": [] }

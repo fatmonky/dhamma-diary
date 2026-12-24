@@ -406,7 +406,7 @@ static void draw(Layer *layer, GContext *ctx) {
   int cy = (s_sliding ? SLIDE_CY : CY) + s_offset; bool confirm = now_ms() < s_confirm_until;
   if (s_sliding && s_look == LOOK_GRAIN) draw_grain(ctx, s_noise);
   if (s_sliding && s_look == LOOK_RINGS) draw_rings(ctx, cy, s_noise);
-  if (!s_sliding && s_awake) { arrow(ctx, CX - 68, CY, -1, 0); arrow(ctx, CX + 68, CY, 1, 0); arrow(ctx, CX, CY - 60, 0, -1); if (now_ms() >= s_confirm_until) arrow(ctx, CX, CY + 60, 0, 1); }
+  if (!s_sliding && s_awake) { arrow(ctx, CX - 68, CY, -1, 0); arrow(ctx, CX + 68, CY, 1, 0); arrow(ctx, CX, CY - (FACE ? 54 : 60), 0, -1); if (now_ms() >= s_confirm_until) arrow(ctx, CX, CY + 60, 0, 1); }
 
   int r = R;
   if (s_pressed && !s_sliding && !s_fired) r += clampi((int)(now_ms() - s_t0) * 6 / LOG_MS, 0, 6);  // grows while held
@@ -428,11 +428,17 @@ static void draw(Layer *layer, GContext *ctx) {
     return;
   }
   if (!(FACE && confirm)) {
-    char hm[8], date[24]; time_t t = time(NULL); struct tm *l = localtime(&t);
+    char hm[8], date[48]; time_t t = time(NULL); struct tm *l = localtime(&t);
     strftime(hm, sizeof hm, clock_is_24h_style() ? "%H:%M" : "%l:%M", l); strftime(date, sizeof date, "%a %e %b", l);
     if (FACE) {
       text(ctx, hm[0] == ' ' ? hm + 1 : hm, FONT_KEY_BITHAM_42_LIGHT, GRect(0, 0, 200, 50), GColorWhite, GTextAlignmentCenter);
-      if (!s_awake) text(ctx, date, FONT_KEY_GOTHIC_18, GRect(0, 50, 200, 24), GColorLightGray, GTextAlignmentCenter);
+      time_t now = time(NULL);   // steps come from the watch itself; left out if Pebble Health is off
+      if (health_service_metric_accessible(HealthMetricStepCount, time_start_of_today(), now) & HealthServiceAccessibilityMaskAvailable) {
+        int n = health_service_sum_today(HealthMetricStepCount), at = strlen(date);
+        if (n >= 1000) snprintf(date + at, sizeof date - at, " \u00b7 %d,%03d steps", n / 1000, n % 1000);
+        else snprintf(date + at, sizeof date - at, " \u00b7 %d steps", n);
+      }
+      text(ctx, date, FONT_KEY_GOTHIC_18, GRect(0, 45, 200, 24), GColorLightGray, GTextAlignmentCenter);
     } else text(ctx, hm[0] == ' ' ? hm + 1 : hm, FONT_KEY_GOTHIC_18_BOLD, GRect(0, 0, 200, 24), GColorLightGray, GTextAlignmentCenter);
   }
   if (confirm) {
