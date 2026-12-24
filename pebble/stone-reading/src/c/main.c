@@ -119,7 +119,7 @@ static void snooze(void *u) {
   if (busy()) { s_awake_timer = app_timer_register(1000, snooze, NULL); return; }
   s_awake = false; touch_sync(); layer_mark_dirty(s_layer);
 }
-static void leave(void) { exit_reason_set(APP_EXIT_ACTION_PERFORMED_SUCCESSFULLY); window_stack_pop_all(true); }
+static void leave(void) { window_stack_pop_all(true); }   // to the app list if opened from there, else to the watchface
 static void leave_later(void *u) {
   s_leave_timer = NULL;
   if (busy()) s_leave_timer = app_timer_register(300, leave_later, NULL); else leave();
@@ -307,7 +307,8 @@ static void up_up(ClickRecognizerRef r, void *c) { updown(true, false); }
 static void down_down(ClickRecognizerRef r, void *c) { updown(false, true); }
 static void down_up(ClickRecognizerRef r, void *c) { updown(false, false); }
 static void back(ClickRecognizerRef r, void *c) {
-  if (s_at) open_at(AT_FACE); else if (s_sliding) cancel(); else if (FACE) window_stack_push(s_menu_win, true); else leave();
+  if (s_at) open_at(AT_FACE); else if (s_sliding) cancel();
+  else leave();   // the firmware decides where that goes
 }
 static void clicks(void *c) {
   window_raw_click_subscribe(BUTTON_ID_SELECT, select_down, select_up, NULL);
@@ -492,7 +493,7 @@ static void row(GContext *ctx, const Layer *cell, MenuIndex *i, void *c) {
   else if (i->row == 1) {
     strftime(at, sizeof at, "%H:%M", localtime(&s_batt_t));
     strcpy(a, "Battery"); snprintf(b, sizeof b, "%d%%, was %d%% at %s", battery_state_service_peek().charge_percent, s_batt0, at);
-  } else if (i->row == 2) { strcpy(a, "Leave"); strcpy(b, "Back to the watchface"); }
+  } else if (i->row == 2) { strcpy(a, "Leave"); strcpy(b, "To the app list"); }
   else {
     Log *g = &s_day.log[s_day.n - 1 - (i->row - 3)]; clock_of(at, sizeof at, g->min);
     snprintf(a, sizeof a, "%s %s", at, (g->what & 3) == 1 ? "white" : (g->what & 3) == 2 ? "black" : "no stone");

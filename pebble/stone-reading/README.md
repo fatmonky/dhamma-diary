@@ -9,5 +9,8 @@ Build with `./build.sh`, giving `build/stone-face.pbw`. It has the same app ID a
 - Today returns to the face after 20 s, the passage after 90 s.
 - Logs made on the watch are real and kept there. The "phone's" logs and the eight passages are samples.
 
-PJ's choices (24 Dec 2026): the chart for Today; for the passage, the excerpt the phone's passage widget shows, at size 28, scrolled, without the question.
+PJ's choices (24 Dec 2026): the chart for Today; for the passage, the excerpt the phone's passage widget shows, then its question, both at size 28, scrolled.
 The first version, with three looks for each screen, is in commit f3b950b.
+
+Back on the stone closes the app and the firmware decides what shows next: the app list if Stone Face was opened from there, else the watchface.
+For testing, Select on Today opens the touch guard, battery and last logs.

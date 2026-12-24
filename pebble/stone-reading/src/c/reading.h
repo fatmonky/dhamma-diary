@@ -55,7 +55,7 @@ static void next_sample(void *u) {
 static void reading_select(bool down) {
   keep_open();
   if (down) { s_held_sel = false; if (s_hold) app_timer_cancel(s_hold); s_hold = app_timer_register(600, next_sample, NULL); return; }
-  if (s_hold) { app_timer_cancel(s_hold); s_hold = NULL; }
+  if (s_hold) { app_timer_cancel(s_hold); s_hold = NULL; if (s_at == AT_TODAY) window_stack_push(s_menu_win, true); }   // for testing: touch guard, battery, last logs
 }
 static void turn(int by) {   // -1 up, 1 down
   keep_open();
@@ -126,11 +126,14 @@ static void draw_today(GContext *ctx) {
   line_at(ctx, t, FONT_KEY_GOTHIC_18, 0, 202, 200, 24, GColorWhite, GTextAlignmentCenter);
 }
 
-static void draw_passage(GContext *ctx) {   // what the phone's passage widget shows, large, scrolled; no question
-  const char *p = PASSAGES[s_pass].text;
-  int h = graphics_text_layout_get_content_size(p, fonts_get_system_font(FONT_KEY_GOTHIC_28), GRect(0, 0, 188, 2000), GTextOverflowModeWordWrap, GTextAlignmentLeft).h;
-  s_scroll_max = h > 190 ? (h - 190 + 27) / 28 * 28 : 0;   // whole lines, 28 high
+static int height(const char *s, const char *font) { return graphics_text_layout_get_content_size(s, fonts_get_system_font(font), GRect(0, 0, 188, 2000), GTextOverflowModeWordWrap, GTextAlignmentLeft).h; }
+static void draw_passage(GContext *ctx) {   // as the phone's large passage widget: the excerpt, a rule, the question; all size 28, scrolled
+  const char *p = PASSAGES[s_pass].text, *q = PASSAGES[s_pass].question;
+  int at = (height(p, FONT_KEY_GOTHIC_28) + 14) / 28 * 28 + 28, h = at + height(q, FONT_KEY_GOTHIC_28_BOLD);   // whole lines, 28 high
+  s_scroll_max = h > 190 ? (h - 190 + 27) / 28 * 28 : 0;
   line_at(ctx, p, FONT_KEY_GOTHIC_28, 6, 22 - s_scroll, 188, 2000, GColorWhite, GTextAlignmentLeft);
+  line_at(ctx, q, FONT_KEY_GOTHIC_28_BOLD, 6, 22 + at - s_scroll, 188, 2000, GColorWhite, GTextAlignmentLeft);
+  graphics_context_set_fill_color(ctx, GColorWindsorTan); graphics_fill_rect(ctx, GRect(6, 22 + at - 9 - s_scroll + s_pull, 188, 2), 0, GCornerNone);
   if (s_scroll < s_scroll_max) { graphics_context_set_fill_color(ctx, GColorBlack); graphics_fill_rect(ctx, GRect(0, 198 + s_pull, 200, 30), 0, GCornerNone); arrow(ctx, 100, 217 + s_pull, 0, 1); }
 }
 static void draw_reading(GContext *ctx) {
