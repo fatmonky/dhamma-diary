@@ -2,7 +2,7 @@
 #include "passages.h"
 #define TODAY_MS 20000      // goes back to the face when left alone this long
 #define PASSAGE_MS 90000
-static int s_today_look, s_pass_look, s_sample, s_pass, s_page, s_scroll, s_scroll_max;
+static int s_sample, s_pass, s_scroll, s_scroll_max;
 static AppTimer *s_home, *s_hold, *s_note_timer; static char s_note[40];
 static bool s_held_sel; static int s_ry, s_rx, s_rscroll;
 
@@ -38,7 +38,7 @@ static void open_at(int where) {
   if (where == s_at) return;
   if (where) { s_pull = where == AT_TODAY ? -228 : 228; s_confirm_until = 0; new_day(); }
   if (s_hold) { app_timer_cancel(s_hold); s_hold = NULL; }
-  s_at = where; s_page = s_scroll = 0; s_note[0] = 0; s_pressed = s_touching = false;
+  s_at = where; s_scroll = 0; s_note[0] = 0; s_pressed = s_touching = false;
   keep_open(); if (s_visible) { layer_mark_dirty(s_layer); wake(); }
 }
 static void note_gone(void *u) { s_note_timer = NULL; s_note[0] = 0; layer_mark_dirty(s_layer); }
@@ -50,23 +50,18 @@ static void next_sample(void *u) {
   static const char *names[] = { "Phone just heard from", "Phone quiet for hours", "A busy day", "This watch's logs only" };
   s_hold = NULL; s_held_sel = true; pulse(20);
   if (s_at == AT_TODAY) { s_sample = (s_sample + 1) % 4; sample(); note(names[s_sample]); }
-  else { s_pass = (s_pass + 1) % ARRAY_LENGTH(PASSAGES); s_page = s_scroll = 0; note("Another passage"); }
+  else { s_pass = (s_pass + 1) % ARRAY_LENGTH(PASSAGES); s_scroll = 0; note("Another passage"); }
 }
 static void reading_select(bool down) {
   keep_open();
   if (down) { s_held_sel = false; if (s_hold) app_timer_cancel(s_hold); s_hold = app_timer_register(600, next_sample, NULL); return; }
-  if (!s_hold || s_held_sel) return;
-  app_timer_cancel(s_hold); s_hold = NULL;
-  static const char *t[] = { "Look 1: chart", "Look 2: white and black", "Look 3: counts" }, *p[] = { "Look 1: one page", "Look 2: two pages", "Look 3: large, scrolls" };
-  if (s_at == AT_TODAY) { s_today_look = (s_today_look + 1) % 3; note(t[s_today_look]); }
-  else { s_pass_look = (s_pass_look + 1) % 3; s_page = s_scroll = 0; note(p[s_pass_look]); }
+  if (s_hold) { app_timer_cancel(s_hold); s_hold = NULL; }
 }
 static void turn(int by) {   // -1 up, 1 down
   keep_open();
   if (s_at == AT_TODAY) { if (by > 0) open_at(AT_FACE); return; }
-  if (by < 0 && !s_page && s_scroll <= 0) { open_at(AT_FACE); return; }
-  if (s_pass_look == 1) s_page = by > 0;
-  if (s_pass_look == 2) s_scroll = clampi(s_scroll + by * 120, 0, s_scroll_max);
+  if (by < 0 && s_scroll <= 0) { open_at(AT_FACE); return; }
+  s_scroll = clampi(s_scroll + by * 140, 0, s_scroll_max);
   layer_mark_dirty(s_layer);
 }
 static void reading_button(ButtonId id) { turn(id == BUTTON_ID_UP ? -1 : 1); }
@@ -74,7 +69,7 @@ static bool reading_touch(const TouchEvent *e) {
   static bool on; int dx = e->x - s_rx, dy = e->y - s_ry;
   if (e->type == TouchEvent_Touchdown) { on = true; s_rx = e->x; s_ry = e->y; s_rscroll = s_scroll; keep_open(); return true; }
   if (!on) return true;      // the end of the swipe that opened this screen
-  bool drags = s_at == AT_PASSAGE && s_pass_look == 2;
+  bool drags = s_at == AT_PASSAGE;
   if (e->type == TouchEvent_PositionUpdate) { if (drags) { s_scroll = clampi(s_rscroll - dy, 0, s_scroll_max); layer_mark_dirty(s_layer); } return true; }
   on = false;
   if (abs(dx) >= 30 && abs(dx) * 2 > abs(dy) * 3) open_at(AT_FACE);
@@ -106,14 +101,14 @@ static void hours(GContext *ctx, int y) {
 static void rule(GContext *ctx, int y, GColor c) { graphics_context_set_stroke_color(ctx, c); graphics_context_set_stroke_width(ctx, 1); graphics_draw_line(ctx, GPoint(8, y + s_pull), GPoint(192, y + s_pull)); }
 
 static void draw_today(GContext *ctx) {
-  static Log g[MAXLOG + 48]; int n = all(g), w, b, last = -1, lo = -1, hi = -1, checks = 0; char t[64], a1[8], a2[8]; totals(&w, &b);
+  static Log g[MAXLOG + 48]; int n = all(g), w, b, lo = -1, hi = -1, checks = 0; char t[64], a1[8], a2[8]; totals(&w, &b);
   for (int i = 0; i < n; i++) {
-    last = i; if (g[i].noise == PLAIN) continue;
+    if (g[i].noise == PLAIN) continue;
     checks++; if (lo < 0 || g[i].noise < g[lo].noise) lo = i;
     if (hi < 0 || g[i].noise > g[hi].noise) hi = i;
   }
   int small = n > 30 ? 4 : 6;
-  if (s_today_look == 0) {          // as on the phone: check-ins only, by time and noise
+  {   // as on the phone: check-ins only, by time and noise
     rule(ctx, 32, GColorDarkGray); rule(ctx, 82, GColorDarkGray); rule(ctx, 132, GColorDarkGray);
     line_at(ctx, "Noisy", FONT_KEY_GOTHIC_14, 8, 32, 60, 16, GColorLightGray, GTextAlignmentLeft);
     line_at(ctx, "Still", FONT_KEY_GOTHIC_14, 8, 114, 60, 16, GColorLightGray, GTextAlignmentLeft);
@@ -123,26 +118,6 @@ static void draw_today(GContext *ctx) {
     if (checks > 1) { clock_of(a1, 8, g[lo].min); clock_of(a2, 8, g[hi].min); snprintf(t, sizeof t, "Stillest %s, noisiest %s", a1, a2); }
     else snprintf(t, sizeof t, checks ? "1 check-in today" : "No check-ins yet today");
     line_at(ctx, t, FONT_KEY_GOTHIC_18, 0, 178, 200, 22, GColorLightGray, GTextAlignmentCenter);
-  } else if (s_today_look == 1) {   // every stone: white ones pile up from the line, black ones hang below it, by the hour
-    int up[24] = { 0 }, down[24] = { 0 }, step = 12, r = 5;
-    for (int i = 0; i < n; i++) { int h = clampi(g[i].min / 60, 0, 23); if ((g[i].what & 3) == 1) up[h]++; if ((g[i].what & 3) == 2) down[h]++; }
-    for (int h = 0; h < 24; h++) while (r > 2 && (up[h] > 60 / step || down[h] > 60 / step)) { step -= 2; r--; }
-    memset(up, 0, sizeof up); memset(down, 0, sizeof down);
-    rule(ctx, 102, GColorLightGray);
-    for (int i = 0; i < n; i++) {
-      int h = clampi(g[i].min / 60, 0, 23), x = x_of(h * 60 + 30), k = g[i].what & 3;
-      mini(ctx, x, k == 1 ? 102 - 7 - step * up[h]++ : k == 2 ? 102 + 7 + step * down[h]++ : 102, r, shade_of(&g[i]));
-    }
-    hours(ctx, 172);
-    snprintf(t, sizeof t, "%d white", w); line_at(ctx, t, FONT_KEY_GOTHIC_18_BOLD, 8, 22, 90, 22, GColorWhite, GTextAlignmentLeft);
-    snprintf(t, sizeof t, "%d black", b); line_at(ctx, t, FONT_KEY_GOTHIC_18_BOLD, 8, 154, 90, 22, GColorWhite, GTextAlignmentLeft);
-  } else {                          // a glance: two stones, two numbers, the last log
-    mini(ctx, 54, 66, 26, 255); mini(ctx, 146, 66, 26, 0);
-    snprintf(t, sizeof t, "%d", w); line_at(ctx, t, FONT_KEY_BITHAM_42_BOLD, 4, 92, 100, 50, GColorWhite, GTextAlignmentCenter);
-    snprintf(t, sizeof t, "%d", b); line_at(ctx, t, FONT_KEY_BITHAM_42_BOLD, 96, 92, 100, 50, GColorWhite, GTextAlignmentCenter);
-    if (last < 0) strcpy(t, "No stones yet today");
-    else { clock_of(a1, 8, g[last].min); int k = g[last].what & 3; snprintf(t, sizeof t, "Last at %s: %s", a1, g[last].noise == PLAIN ? k == 1 ? "white stone" : "black stone" : WORDS[word_of(g[last].noise)]); }
-    line_at(ctx, t, FONT_KEY_GOTHIC_18, 0, 154, 200, 24, GColorLightGray, GTextAlignmentCenter);
   }
   // Said only when the phone has been quiet for over an hour, since its logs may be missing.
   if (s_phone_seen < 0) strcpy(t, "Nothing from the phone yet today");
@@ -151,27 +126,12 @@ static void draw_today(GContext *ctx) {
   line_at(ctx, t, FONT_KEY_GOTHIC_18, 0, 202, 200, 24, GColorWhite, GTextAlignmentCenter);
 }
 
-static int height(const char *s, const char *font) { return graphics_text_layout_get_content_size(s, fonts_get_system_font(font), GRect(0, 0, 188, 1000), GTextOverflowModeWordWrap, GTextAlignmentLeft).h; }
-static void draw_passage(GContext *ctx) {
-  static const char *fonts[] = { FONT_KEY_GOTHIC_28, FONT_KEY_GOTHIC_24, FONT_KEY_GOTHIC_18, FONT_KEY_GOTHIC_14 };
-  const char *l = PASSAGES[s_pass].line, *q = PASSAGES[s_pass].question; int f = 0;
-  if (s_pass_look == 0) {           // the largest size that fits both on one page
-    while (f < 3 && height(l, fonts[f]) + height(q, fonts[f]) + 18 > 200) f++;
-    int h = height(l, fonts[f]);
-    APP_LOG(APP_LOG_LEVEL_INFO, "passage %s size %d height %d", PASSAGES[s_pass].ref, f, h + height(q, fonts[f]) + 18);
-    line_at(ctx, l, fonts[f], 6, 22, 188, h + 8, GColorLightGray, GTextAlignmentLeft);
-    line_at(ctx, q, fonts[f], 6, 22 + h + 12, 188, 228, GColorWhite, GTextAlignmentLeft);
-  } else if (s_pass_look == 1) {    // the line on its own, then the question
-    const char *s = s_page ? q : l; while (f < 3 && height(s, fonts[f]) > 172) f++;
-    int h = height(s, fonts[f]);
-    line_at(ctx, s, fonts[f], 6, 24 + (172 - h) / 2, 188, h + 8, s_page ? GColorWhite : GColorLightGray, GTextAlignmentLeft);
-    for (int i = 0; i < 2; i++) { graphics_context_set_fill_color(ctx, i == s_page ? GColorWhite : GColorDarkGray); graphics_fill_circle(ctx, GPoint(94 + i * 12, 218 + s_pull), 3); }
-  } else {                          // both at the largest size, scrolled
-    int h = height(l, fonts[0]), all_h = h + 16 + height(q, fonts[0]); s_scroll_max = all_h > 196 ? all_h - 196 : 0;
-    line_at(ctx, l, fonts[0], 6, 22 - s_scroll, 188, h + 8, GColorLightGray, GTextAlignmentLeft);
-    line_at(ctx, q, fonts[0], 6, 22 - s_scroll + h + 16, 188, 1000, GColorWhite, GTextAlignmentLeft);
-    if (s_scroll < s_scroll_max) { graphics_context_set_fill_color(ctx, GColorBlack); graphics_fill_rect(ctx, GRect(0, 214 + s_pull, 200, 14), 0, GCornerNone); arrow(ctx, 100, 217 + s_pull, 0, 1); }
-  }
+static void draw_passage(GContext *ctx) {   // what the phone's passage widget shows, large, scrolled; no question
+  const char *p = PASSAGES[s_pass].text;
+  int h = graphics_text_layout_get_content_size(p, fonts_get_system_font(FONT_KEY_GOTHIC_28), GRect(0, 0, 188, 2000), GTextOverflowModeWordWrap, GTextAlignmentLeft).h;
+  s_scroll_max = h > 190 ? (h - 190 + 27) / 28 * 28 : 0;   // whole lines, 28 high
+  line_at(ctx, p, FONT_KEY_GOTHIC_28, 6, 22 - s_scroll, 188, 2000, GColorWhite, GTextAlignmentLeft);
+  if (s_scroll < s_scroll_max) { graphics_context_set_fill_color(ctx, GColorBlack); graphics_fill_rect(ctx, GRect(0, 198 + s_pull, 200, 30), 0, GCornerNone); arrow(ctx, 100, 217 + s_pull, 0, 1); }
 }
 static void draw_reading(GContext *ctx) {
   char hm[8]; time_t t = time(NULL); strftime(hm, sizeof hm, clock_is_24h_style() ? "%H:%M" : "%l:%M", localtime(&t));

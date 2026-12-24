@@ -1,6 +1,6 @@
 // PROTOTYPE, throwaway. Question: what do the watch's two reading screens show, and how do you reach them from the stone?
 //   Up (or a quick swipe down) opens Today; Down (or a quick swipe up) opens tonight's passage.
-//   On either: Select = next look, hold Select = next sample. See reading.h.
+//   On either: hold Select = next sample. See reading.h.
 // Grown from ../stone-at-hand (Stone Face). Your own logs are real and kept on the watch; the "phone's" logs and passages are samples.
 #include <pebble.h>
 #include "variant.h"

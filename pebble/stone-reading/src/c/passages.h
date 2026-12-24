@@ -1,19 +1,11 @@
-// Sample passages, copied from passages.json: ordinary, long and short ones.
-static const struct { const char *ref, *line, *question; } PASSAGES[] = {
-  { "AN 10.51", "…checking is very helpful for a mendicant’s skillful qualities.",
-    "Look back at today as if in a clear mirror: which of these qualities did you see in yourself, and which did you not?" },
-  { "MN 19", "Whatever a mendicant frequently thinks about and considers becomes their heart’s inclination.",
-    "Which were the sensual, malicious and cruel thoughts you had? Which were the thoughts of renunciation, good will and harmlessness?" },
-  { "MN 19", "Whatever a mendicant frequently thinks about and considers becomes their heart’s inclination…",
-    "What did you think about most today? Which way is it inclining your heart: towards letting go, kindness and gentleness, or towards sensuality, ill will and cruelty?" },
-  { "MN 10", "…how the awakening factor of mindfulness that has not arisen comes to arise…",
-    "Which awakening factor was in you today: mindfulness, investigation, energy, rapture, tranquillity, immersion or equanimity? What might help strengthen the arisen awakening factors?" },
-  { "SN 12.67", "If the first of those sheaves of reeds were to be pulled away, the other would collapse.",
-    "Think of a moment of suffering today. What was it leaning on, like one sheaf of reeds on another? What would have happened if that had been pulled away?" },
-  { "MN 21", "We will remain full of sympathy, with a heart of love and no secret hate.",
-    "Was there someone today you felt ill will towards? Did they treat you as badly as bandits sawing off your limbs? What would it take to keep a heart of love for them, even then?" },
-  { "SN 46.55", "…sensual desire…",
-    "When was a moment today when desire clouded the water, so you couldn't see what was good for you or for others? What was it like once it settled?" },
-  { "SN 46.55", "…ill will…",
-    "Was your mind boiling with ill will today? What couldn't you see clearly while it was?" },
+// Sample passages: the excerpts the phone's passage widget shows, from passages.json. Ordinary, longest and shortest.
+static const struct { const char *ref, *text; } PASSAGES[] = {
+  { "AN 10.51", "Suppose there was a woman or man who was young, youthful, and fond of adornments, and they check their own reflection in a clean bright mirror or a clear bowl of water. If they see any dirt or blemish there, they’d try to remove it." },
+  { "AN 5.42", "Mendicants, a true person is born in a family for the benefit, welfare, and happiness of the people. For the benefit, welfare, and happiness of mother and father; children and partners; bondservants, workers, and staff; friends and colleagues;" },
+  { "SN 46.55", "Suppose there was a bowl of water that was heated by fire, boiling and bubbling. Even a person with clear eyes checking their own reflection wouldn’t truly know it or see it. In the same way, when your heart is overcome and mired in ill will … Even hymns that are long-rehearsed don’t spring to mind, let alone those that are not rehearsed." },
+  { "An 2.119", "One who takes the initiative, and one who is grateful and thankful." },
+  { "MN 2", "And what are the defilements that should be given up by developing? Take a mendicant who, reflecting rationally, develops the awakening factors of mindfulness, investigation of principles, energy, rapture, tranquility, immersion, and equanimity, which rely on seclusion, fading away, and cessation, and ripen as letting go." },
+  { "MN 19", "Whatever a mendicant frequently thinks about and considers becomes their heart’s inclination." },
+  { "MN 135", "Take some woman or man who is irritable and bad-tempered. Even when lightly criticized they lose their temper, becoming annoyed, hostile, and hard-hearted, and displaying annoyance, hate, and bitterness. Because of undertaking such deeds, after death they’re reborn in a place of loss … or if they return to the human realm, they’re ugly …" },
+  { "SN 46.55", "Suppose there was a bowl of water enveloped with moss and aquatic plants." },
 };
