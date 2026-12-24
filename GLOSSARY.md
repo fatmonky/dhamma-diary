@@ -6,6 +6,10 @@ Terms used in Dhamma Diary (the app's name on the App Store and home screen). Pl
 
 **Root**: the kind of thought a stone came from. White stones: renunciation, kindness, harmlessness. Black stones: sensual desire, ill will, harming. A stone's root must match its colour.
 
+**Check-in**: one answer to how noisy or still the mind is at that moment, from fully still to fully noisy. A check-in made by sliding the stone also logs a stone: black when noisier than in between, white when stiller, none at exactly in between.
+
+**Watch log**: a stone or a slide recorded on the Pebble watch. It becomes part of the diary once the phone has saved it; from then on the phone's version is the true one.
+
 **Passage**: a short excerpt from one sutta, shown in the evening with one reflection question. An excerpt may join several parts of the same sutta, marked with an ellipsis. Passages come from a fixed, ordered set that ships with the app.
 
 **Evening reflection**: the nightly passage, its question, and the user's optional journal entry about the day.
