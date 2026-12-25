@@ -415,6 +415,16 @@ struct TodayView: View {
                 mindNoise = value
                 stoneOffset = value >= 50 ? -CGFloat(value - 50) / 50 * slideUp : CGFloat(50 - value) / 50 * slideDown
             }
+            // `-debug.mindSlideDemo YES` plays a slide up to noisy and one down
+            // to still, each let go so it records, for screen recordings.
+            if UserDefaults.standard.bool(forKey: "debug.mindSlideDemo") {
+                Task { @MainActor in await playSlideDemo() }
+            }
+            // `-debug.addStone black` (or white) opens the Add Stone sheet.
+            if let raw = UserDefaults.standard.string(forKey: "debug.addStone"),
+               let type = StoneType(rawValue: raw) {
+                addStoneType = type
+            }
         }
         #endif
         .onChange(of: showOnboardingCoach) { _, isVisible in
@@ -525,6 +535,29 @@ extension TodayView {
         stoneOffset = min(max(dy, -slideUp), slideDown)
         haptics.update(noise: mindNoise)
     }
+
+    #if DEBUG
+    /// Drives the press-and-slide as a finger would, through the same state.
+    private func playSlideDemo() async {
+        try? await Task.sleep(for: .seconds(2))
+        for target in [94.0, 8.0] {
+            stonePressed = true
+            mindSliding = true
+            let steps = 90
+            for i in 1...steps {
+                let t = Double(i) / Double(steps)
+                let eased = t * t * (3 - 2 * t)
+                let noise = 50 + (target - 50) * eased
+                mindNoise = noise
+                stoneOffset = noise >= 50 ? -CGFloat(noise - 50) / 50 * slideUp : CGFloat(50 - noise) / 50 * slideDown
+                try? await Task.sleep(for: .milliseconds(18))
+            }
+            try? await Task.sleep(for: .milliseconds(900))
+            endPress(record: true)
+            try? await Task.sleep(for: .seconds(3.5))
+        }
+    }
+    #endif
 
     /// `record: false` when the press was cancelled rather than let go.
     private func endPress(record: Bool = true) {

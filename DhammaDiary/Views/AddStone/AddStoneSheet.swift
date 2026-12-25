@@ -19,6 +19,7 @@ struct AddStoneSheet: View {
     @State private var customRootDescriptor = ""
     @State private var selectedIntensity: StoneIntensity?
     @FocusState private var noteFocused: Bool
+    @FocusState private var descriptorFocused: Bool
 
     private var savedCustomRootDescriptors: [String] {
         customRootDescriptorStorage
@@ -108,6 +109,9 @@ struct AddStoneSheet: View {
                     TextField("Add your own root descriptor", text: $customRootDescriptor)
                         .textInputAutocapitalization(.never)
                         .autocorrectionDisabled()
+                        .focused($descriptorFocused)
+                        .submitLabel(.done)
+                        .onSubmit { descriptorFocused = false }
                 }
 
                 Section("Intensity (optional)") {
@@ -115,8 +119,10 @@ struct AddStoneSheet: View {
                         options: StoneIntensity.allCases,
                         selection: $selectedIntensity
                     )
+                    .id(Self.intensityID)
                 }
             }
+            .scrollDismissesKeyboard(.interactively)
             // Keep the note's last line above the keyboard as it grows (PJ, 22 Dec 2026).
             .onChange(of: note) { _, _ in
                 guard noteFocused else { return }
@@ -130,6 +136,24 @@ struct AddStoneSheet: View {
                     withAnimation { proxy.scrollTo(Self.noteID, anchor: .bottom) }
                 }
             }
+            // Typing a descriptor shouldn't hide Intensity under the keyboard (PJ, 25 Dec 2026).
+            .onChange(of: descriptorFocused) { _, focused in
+                guard focused else { return }
+                Task { @MainActor in
+                    try? await Task.sleep(for: .milliseconds(350))
+                    withAnimation { proxy.scrollTo(Self.intensityID, anchor: .bottom) }
+                }
+            }
+            #if DEBUG
+            // `-debug.focusDescriptor YES` focuses the root descriptor field, for screenshots.
+            .onAppear {
+                guard UserDefaults.standard.bool(forKey: "debug.focusDescriptor") else { return }
+                Task { @MainActor in
+                    try? await Task.sleep(for: .milliseconds(800))
+                    descriptorFocused = true
+                }
+            }
+            #endif
             }
             .navigationTitle("Add Stone")
             .navigationBarTitleDisplayMode(.inline)
@@ -162,6 +186,7 @@ struct AddStoneSheet: View {
     }
 
     private static let noteID = "note"
+    private static let intensityID = "intensity"
 
     private func selectedRootsInDisplayOrder() -> [StoneRoot] {
         StoneRoot.allowed(for: stoneType).filter { selectedRoots.contains($0) }

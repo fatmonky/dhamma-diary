@@ -8,6 +8,7 @@ struct StoneDetailView: View {
     @State private var isEditing = false
     @State private var editedNote = ""
     @FocusState private var noteFocused: Bool
+    @FocusState private var descriptorFocused: Bool
     @State private var editedDate = Date.now
     @State private var editedRoots: Set<StoneRoot> = []
     @State private var editedCustomRootDescriptors: Set<String> = []
@@ -105,6 +106,9 @@ struct StoneDetailView: View {
                         TextField("Add your own root descriptor", text: $customRootDescriptor)
                             .textInputAutocapitalization(.never)
                             .autocorrectionDisabled()
+                            .focused($descriptorFocused)
+                            .submitLabel(.done)
+                            .onSubmit { descriptorFocused = false }
                     }
 
                     Section("Intensity (optional)") {
@@ -112,7 +116,17 @@ struct StoneDetailView: View {
                             options: StoneIntensity.allCases,
                             selection: $editedIntensity
                         )
+                        .id("intensity")
                     }
+                }
+            }
+            .scrollDismissesKeyboard(.interactively)
+            // Typing a descriptor shouldn't hide Intensity under the keyboard (PJ, 25 Dec 2026).
+            .onChange(of: descriptorFocused) { _, focused in
+                guard focused else { return }
+                Task { @MainActor in
+                    try? await Task.sleep(for: .milliseconds(350))
+                    withAnimation { proxy.scrollTo("intensity", anchor: .bottom) }
                 }
             }
             // Keep the note's last line above the keyboard as it grows (PJ, 22 Dec 2026).
