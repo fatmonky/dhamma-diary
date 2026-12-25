@@ -28,3 +28,7 @@ PJ, from a screenshot of a slide on the phone: "as the stone slides up, it shoul
 - Shading by noise level, not starting from the displayed stone, so the stone you slide is the shade its mini stone will be in the chart, and the midline where it becomes a black stone sits at mid grey.
 - Near noisy: [slide 85](../session-artifacts/2026-12-23-mind-stones-slide-85.png); near still: [slide 20](../session-artifacts/2026-12-23-mind-stones-slide-20.png) (frozen with `-debug.mindSlide`).
 - Installed on PJ's iPhone from Xcode.
+
+## 23 Dec: screen recording
+- [2026-12-23-mind-stones-slide-demo.mp4](../session-artifacts/2026-12-23-mind-stones-slide-demo.mp4): a slide up to noisy (the stone darkens, "very noisy, with a black stone", black count 0 → 1), then down to still (white, "very still, with a white stone", white count 0 → 1).
+- The simulator can't be dragged from here, so the slides are played by a DEBUG-only launch option, `-debug.mindSlideDemo YES` (`TodayView.playSlideDemo`). It drives the same state a finger does and lets go through `endPress(record: true)`. Recorded with `xcrun simctl io … recordVideo` on a fresh install.
